@@ -6,6 +6,15 @@
 
 ---
 
+## 2026-11-28
+- XL Games: после ArcheAge Chronicles сокращения до минимума и возможное закрытие, письмо CEO 26.11 (28.11). [Eurogamer](https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure)
+- Playtonic: Yooka-Laylee and the Impossible Lair Definitive Edition 15.12 без Xbox из-за затрат (27.11). [Eurogamer](https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs)
+- GitHub: удалён пост про эмулятор AnyPS5 и GTA 6, Take-Two сносит репозитории ПК-портов (26.11). [Kotaku](https://kotaku.com/github-microsoft-ps5-anyps5-emulation-sony-grand-theft-auto-gta6-2001000617)
+- Multiplayer Play Mode: уходит в Unity 7.1, замена — Play Mode Scenarios, жалобы на регрессии в a22 (28.11). [Unity Discussions](https://discussions.unity.com/t/multiplayer-play-mode-3-0-regression/1742877)
+- Skull and Bones: иск о «AAAA» и владении игрой, Ubisoft — рекламное преувеличение (26.11). [VGC](https://www.videogameschronicle.com/news/ubisoft-defends-calling-skull-bones-a-quadruple-a-game-in-lawsuit/)
+- Into the Radius 2: модульные советские здания для VR на UE5, разбор оптимизации (27.11). [80.lv](https://80.lv/articles/breakdown-designing-large-scale-soviet-era-architectural-system-for-vr-game/)
+- Россия: Путин — «окно выбора» ИИ-модели в мобильных ОС, ограничить ИИ-агентов (27.11). [CNews](https://www.cnews.ru/news/top/2026-11-27_putin_na_smartfonah_dolzhno)
+
 ## 2026-11-27
 - Marvelous: 65 добровольных уходов в консольном подразделении, заявки 14.12–08.01, уход до 31.03.2027 (27.11). [VGC](https://www.videogameschronicle.com/news/story-of-seasons-and-rune-factory-developer-marvelous-is-offering-early-retirement-as-it-tries-to-cut-65-jobs/)
 - Steam: персональная витрина Discounts & Events, без официального фестиваля Black Friday (26.11). [Steam](https://steamcommunity.com/ogg/593110/announcements/detail/685271681278672905)
@@ -25,13 +34,3 @@
 - Exoprimal: серверы до 29.09.2027, снятие с продажи 30.03.2027 (25.11). [Capcom](https://info.exoprimal.com/en/pages/important_261125_001/)
 - Umamusume: ИИ-клон Anime Racing Academy снят с Google Play после жалоб (26.11). [Eurogamer](https://www.eurogamer.net/umamusame-pretty-derby-ai-clone-taken-off-mobile-after-reports)
 - Россия: «Мир А» ветеранов Lesta без финансирования, Game Art Pioneers (26.11). [App2Top](https://app2top.ru/news/smi-studiya-veteranov-lesty-ne-nashla-finansirovanie-chast-komandy-teper-rabotaet-s-game-art-pioneers-245882.html)
-
-## 2026-11-25
-- Gravity Well: спячка после потери финансирования, месяц назад сокращены 40 человек (24.11). [Vertical Slice](https://www.verticalslice.news/gravity-well-enters-hibernation-one-month-after-cutting-40-jobs/)
-- Java4Shell CVE-2026-114938: исправлено в Rider и ReSharper 2026.3.0.2, OpenJDK 17.0.21+9 из Unity Hub уязвим (24.11). [Unity Issue Tracker](https://issuetracker.unity.com/issues/27470)
-- Atari Homebrew Awards: премию приостановили из-за потока игр с ИИ (24.11). [Kotaku](https://kotaku.com/atari-homebrew-awards-canceled-over-torrent-of-ai-games-i-saw-no-path-forward-2001000096)
-- Unity: бесплатный проект Atrio, URP без лайтмапов, Building Blocks (25.11). [Unity Discussions](https://discussions.unity.com/t/atrio-is-here-a-new-sample-project-announced-during-unite-tokyo-2026/1742672)
-- Visual Studio 2026 18.12: Copilot Chat на Copilot SDK, Change Groups (24.11). [Visual Studio Blog](https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/)
-- Muv-Luv Girls Gaiden: в английском тексте остались отказы ИИ-переводчика (25.11). [Kotaku](https://kotaku.com/the-japanese-erotic-visual-novel-thats-filled-with-ais-prudish-refusals-to-translate-explicit-sexual-content-2001000228)
-- EA Sports FC 27: голос Джона Мотсона воссоздали с ИИ, выйдет 26.11 (25.11). [VGC](https://www.videogameschronicle.com/news/ea-sports-fc-27-is-adding-an-ai-generated-john-motson-to-its-commentary-team-three-years-after-his-death/)
-- Россия: Beget вернули аккредитацию регистратора .RU и .РФ (25.11). [Хабр](https://habr.com/ru/articles/1112348/)
