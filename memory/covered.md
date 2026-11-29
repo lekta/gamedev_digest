@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-11-29
+- Build A Rocket Boy: иск против «саботажников» MindsEye, у CyberBoi копировали устройства, решение в январе (29.11). [Eurogamer](https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home)
+- No Man's Sky: на базовой PS5 FSR меняют на QSSR Sony, выход в ближайшие недели (28.11). [Eurogamer](https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games)
+- Великобритания: с января 2027 NDA не запретят говорить о домогательствах, касается студий (27.11). [Vertical Slice](https://www.verticalslice.news/uk-employers-including-game-studios-to-be-prevented-from-using-ndas-and-settlement-agreements-to-silence-victims-of-harassment-and-discrimination/)
+- AutoCAD-CS: Counter-Strike 1.6 с Dust 2 и ботами внутри AutoCAD (26.11). [Notebookcheck](https://www.notebookcheck.net/Counter-Strike-1-6-now-runs-inside-AutoCAD-complete-with-Dust-2-and-bot-matches.1462654.0.html)
+- World of Warcraft: жена попросила игроков убивать персонажа мужа по ночам (28.11). [Dexerto](https://www.dexerto.com/gaming/wife-gets-world-of-warcraft-players-to-repeatedly-kill-her-husband-so-hell-stop-gaming-3431939/)
+- Supermassive Games: вакансия директора по дизайну психологического хоррора с крупным издателем (29.11). [Insider Gaming](https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/)
+- Дуг Боузер: удалил ИИ-картинку ко Дню благодарения (28.11). [Kotaku](https://kotaku.com/former-nintendo-of-america-president-doug-bowser-blames-friend-for-ai-thanksgiving-post-it-made-me-smile-2001001578)
+- Россия: новые прокси Telegram блокируют за минуты по отпечаткам трафика (29.11). [SecurityLab](https://www.securitylab.ru/news/584861.php)
+
 ## 2026-11-28
 - XL Games: после ArcheAge Chronicles сокращения до минимума и возможное закрытие, письмо CEO 26.11 (28.11). [Eurogamer](https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure)
 - Playtonic: Yooka-Laylee and the Impossible Lair Definitive Edition 15.12 без Xbox из-за затрат (27.11). [Eurogamer](https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs)
@@ -24,13 +34,3 @@
 - The Witcher 3: патч 5.02, 40 модов на всех платформах (26.11). [CD Projekt Red](https://www.thewitcher.com/us/en/news/52162/patch-5-02-for-the-witcher-3-wild-hunt-remastered-is-live)
 - The Simpsons: Hit & Run: Radical Games отменила неанонсированный проект, фанаты боятся за ремейк (27.11). [Kotaku](https://kotaku.com/fans-worry-the-simpsons-hit-run-remake-may-have-been-killed-amid-studio-layoffs-2001001317)
 - Россия: Минцифры — реестр «суверенных» и «национальных» ИИ-моделей с 01.03.2027 (27.11). [CNews](https://www.cnews.ru/news/line/2026-11-27_mintsifry_predlozhilo_pravila)
-
-## 2026-11-26
-- Unity 7 a22: скрипты на .NET 10 и C# 14, GetComponentData/SetComponentData, XeSS, тени QualitySettings устарели (26.11). [Unity](https://storage.googleapis.com/live-platform-resources-prd/templates/assets/7000_0_0a22_0c1cc52b6e/7000_0_0a22_0c1cc52b6e.md)
-- Rockstar: около 75% против признания профсоюза IWGB, суд по 34 увольнениям идёт (26.11). [VGC](https://www.videogameschronicle.com/news/75-of-rockstars-workers-have-voted-against-unionizing/)
-- Team Ninja: ИИ в QA и проверках, слова Кохэя Сибаты на GCON 2026 (26.11). [Kotaku](https://kotaku.com/team-ninja-ai-qa-difficulty-nioh-wo-long-koei-temco-capcom-2001000539)
-- Unity 6.6.11f1 и 6.7 b11: Update Time Budget иерархии, Burst volatile на ARM64 (26.11). [Unity](https://storage.googleapis.com/live-platform-resources-prd/templates/assets/6000_6_11f1_ecaaf96df1/6000_6_11f1_ecaaf96df1.md)
-- GitHub Copilot: код-ревью с 30.12 по умолчанию оплачивает организация (25.11). [GitHub](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization)
-- Exoprimal: серверы до 29.09.2027, снятие с продажи 30.03.2027 (25.11). [Capcom](https://info.exoprimal.com/en/pages/important_261125_001/)
-- Umamusume: ИИ-клон Anime Racing Academy снят с Google Play после жалоб (26.11). [Eurogamer](https://www.eurogamer.net/umamusame-pretty-derby-ai-clone-taken-off-mobile-after-reports)
-- Россия: «Мир А» ветеранов Lesta без финансирования, Game Art Pioneers (26.11). [App2Top](https://app2top.ru/news/smi-studiya-veteranov-lesty-ne-nashla-finansirovanie-chast-komandy-teper-rabotaet-s-game-art-pioneers-245882.html)
