@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-02
+- Ведущий — Пётр Омонов, не вёл последние 3 выпуска (Фома, Геннадий, Палыч).
+- Картинки у Next Fest и Yager (обложки Game Developer, шапки Spec Ops в Steam нет); блок Unity 7 a23 — релиз-ноты в .md, без картинки.
+- Тело поста Steamworks фетчеру не отдаётся, цитаты Valve сверены по Vertical Slice и Game Developer.
+- Yager — по GamesIndustry.biz и Game Developer, уведомление суда не открывали, численность не названа.
+- Отброшено: иск BARB к Cyberboi (кулдаун), рекорд RDR2 (GTA 6), Probably Stolen и Horses of Hoofprint Bay (старые релизы), Quantic Dream и Blizzard (слабее), Copilot для JetBrains и VS-расширения (слабо).
+- Россия: взяты ограничения Claude; по прокатным удостоверениям и УСН 1% свежих сдвигов нет.
+
 ## 2026-11-30
 - Ведущий — Фома Долговоев, не вёл последние 3 выпуска (Геннадий, Палыч, Ником) и не выходил с 21.11.
 - Картинки у Jagex и You Are Empty (шапки из Steam); блок Unity — тема форума, без картинки.
@@ -46,19 +54,3 @@
 - Team Ninja — по Kotaku, интервью INVEN Global не открывали.
 - Отброшено: Project Leonida и VIctory (кулдаун GTA 6), WoW: Forever и новые фермы золота (инерция), фонд UVW-CWA (было 25.11), Asset Store в Unity CLI (кулдаун Unity CLI), Roblox и PRS, гранты Великобритании, DocumentExtraction .NET, Codex CLI (слабо), «Google» и Франция (финансы).
 - Россия: тихо, по законопроекту об играх нового нет; взят «Мир А».
-
-## 2026-11-25
-- Ведущий — Мирча Мортяну, не вёл последние 3 выпуска (Валера, Пётр, Василиса), день закрытия студии; последний раз выходил 14.11.
-- Блок Java4Shell без картинки: у JetBrains на обложке брендированная карточка, у Unity Issue Tracker обложки нет; картинки у Gravity Well (Vertical Slice) и Atari (Kotaku).
-- Unity Issue Tracker отдаёт фетчеру только заголовок, версии Unity и позицию по риску не сверены, в выпуск не взяты. Форум AtariAge — 403, цитата по Kotaku.
-- Новых сборок Unity после a21 нет; блоги Rider, Cursor и Anthropic за 23–25.11 без нового для профиля.
-- Отброшено: UE6 (кулдаун), NTC в 6.7 (инерция, упомянуто в Atrio), Ubisoft и ИИ в питчах (кулдаун Ubisoft), ветеран CoD, фонд UVW-CWA, расценки инфлюенсеров и опрос GameDiscoverCo (по месту), Aion 2, WotC, Among Us и ФБР (вне профиля или по месту), Mundfish и премия App2Top (слабо).
-- Россия: тихо, взят только Beget.
-
-## 2026-11-24
-- Ведущий — Валера, не вёл последние 3 выпуска (Пётр, Василиса, Фома).
-- Блок Unity 7 a21 без картинки: источник — релиз-ноты в .md, попыток не тратили; у Epic страница отдаёт 403 скрипту, обложка взята с Game Developer.
-- unrealengine.com и massivelyop.com напрямую 403, прочитаны через r.jina.ai; verticalslice.news не отдаёт ленту.
-- UE6: сюжет шёл 06.11 по Epic Games Japan, сейчас официальный пост Epic — подан как подтверждение.
-- Отброшено: Phasmophobia Resonance (кулдаун 22.11, реакции игроков ещё нет), NTC в 6.7 (Unite Tokyo 18.11, инерция), Project Leonida (кулдаун GTA 6), WoW: Forever (инерция), Сбер о тратах на игры (GTA 6), MapleStory и Aion 2 (по месту).
-- Блоги .NET, Rider, VS, Cursor, Anthropic за 22–24.11 без нового для профиля; сервисных релизов .NET после 10.11 нет.

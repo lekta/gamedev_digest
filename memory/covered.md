@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-02
+- Steam Next Fest: февральский фест 2027 отменён из-за очереди проверки, цель — июнь (30.11). [Steamworks](https://store.steampowered.com/news/group/4145017/view/696530069632320391)
+- Unity 7 a23: URP Lit 1/π, AnimationStream ref struct, CompilationPipeline.GetProjects, IL2CPP LTO (01.12). [Релиз-ноты](https://storage.googleapis.com/live-platform-resources-prd/templates/assets/7000_0_0a23_5a64749945/7000_0_0a23_5a64749945.md)
+- Yager: предварительное банкротство в Берлине, Dune: Awakening (30.11). [GamesIndustry.biz](https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy)
+- Fenris Creations: сокращения в Рейкьявике и Лондоне, игры EVE не задеты (30.11). [Vertical Slice](https://www.verticalslice.news/eve-online-developer-fenris-is-cutting-jobs-reykjavik-and-london/)
+- Arkane Lyon: Xbox близка к продаже студии, Blade выйдет в Game Pass (01.12). [The Verge](https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad)
+- Platform Toolkit 1.3.0: com.unity.steamworks-api, Steam build profiles и Linux (01.12). [Unity Discussions](https://discussions.unity.com/t/1743057)
+- Россия: до 90% аккаунтов Claude получили ограничения, по данным MWS AI (01.12). [CNews](https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet)
+- miHoYo: суд против пиратского сервера Genshin Impact, 2,3 млн юаней (01.12). [Kotaku](https://kotaku.com/mihoyo-unofficial-genshin-impact-server-free-to-play-court-victory-2001002026)
+
 ## 2026-11-30
 - Jagex: взлом, утекли почты, хэши паролей и данные аутентификаторов RuneScape, сброс всех 2FA (28.11). [Jagex](https://secure.runescape.com/m=news/a=97/november-28-downtime)
 - You Are Empty: Steam снимал Absolute Edition по DMCA Дениса Волченко, страница вернулась, спор с ZOOM открыт (29.11). [Kotaku](https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716)
@@ -14,22 +24,3 @@
 - Project Orca: утекло видео отменённой открытой Star Wars от EA Vancouver (29.11). [Kotaku](https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688)
 - Extra Perk: Никольский вложился в издателя ИИ-игр, руководит Алексей Ларионов (30.11). [App2Top](https://app2top.ru/news/na-ry-nke-poyavilsya-izdatel-ii-igr-v-nego-investiroval-vladimir-nikol-skij-245952.html)
 - Россия: 220 SSL-сертификатов «дочек» российских компаний в СНГ отозваны с июня (30.11). [CNews](https://www.cnews.ru/news/top/2026-11-30_sanktsii_dobralis_do_sajtov)
-
-## 2026-11-29
-- Build A Rocket Boy: иск против «саботажников» MindsEye, у CyberBoi копировали устройства, решение в январе (29.11). [Eurogamer](https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home)
-- No Man's Sky: на базовой PS5 FSR меняют на QSSR Sony, выход в ближайшие недели (28.11). [Eurogamer](https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games)
-- Великобритания: с января 2027 NDA не запретят говорить о домогательствах, касается студий (27.11). [Vertical Slice](https://www.verticalslice.news/uk-employers-including-game-studios-to-be-prevented-from-using-ndas-and-settlement-agreements-to-silence-victims-of-harassment-and-discrimination/)
-- AutoCAD-CS: Counter-Strike 1.6 с Dust 2 и ботами внутри AutoCAD (26.11). [Notebookcheck](https://www.notebookcheck.net/Counter-Strike-1-6-now-runs-inside-AutoCAD-complete-with-Dust-2-and-bot-matches.1462654.0.html)
-- World of Warcraft: жена попросила игроков убивать персонажа мужа по ночам (28.11). [Dexerto](https://www.dexerto.com/gaming/wife-gets-world-of-warcraft-players-to-repeatedly-kill-her-husband-so-hell-stop-gaming-3431939/)
-- Supermassive Games: вакансия директора по дизайну психологического хоррора с крупным издателем (29.11). [Insider Gaming](https://insider-gaming.com/supermassive-games-unannounced-horror-adventure/)
-- Дуг Боузер: удалил ИИ-картинку ко Дню благодарения (28.11). [Kotaku](https://kotaku.com/former-nintendo-of-america-president-doug-bowser-blames-friend-for-ai-thanksgiving-post-it-made-me-smile-2001001578)
-- Россия: новые прокси Telegram блокируют за минуты по отпечаткам трафика (29.11). [SecurityLab](https://www.securitylab.ru/news/584861.php)
-
-## 2026-11-28
-- XL Games: после ArcheAge Chronicles сокращения до минимума и возможное закрытие, письмо CEO 26.11 (28.11). [Eurogamer](https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure)
-- Playtonic: Yooka-Laylee and the Impossible Lair Definitive Edition 15.12 без Xbox из-за затрат (27.11). [Eurogamer](https://www.eurogamer.net/yooka-laylee-skipping-xbox-costs)
-- GitHub: удалён пост про эмулятор AnyPS5 и GTA 6, Take-Two сносит репозитории ПК-портов (26.11). [Kotaku](https://kotaku.com/github-microsoft-ps5-anyps5-emulation-sony-grand-theft-auto-gta6-2001000617)
-- Multiplayer Play Mode: уходит в Unity 7.1, замена — Play Mode Scenarios, жалобы на регрессии в a22 (28.11). [Unity Discussions](https://discussions.unity.com/t/multiplayer-play-mode-3-0-regression/1742877)
-- Skull and Bones: иск о «AAAA» и владении игрой, Ubisoft — рекламное преувеличение (26.11). [VGC](https://www.videogameschronicle.com/news/ubisoft-defends-calling-skull-bones-a-quadruple-a-game-in-lawsuit/)
-- Into the Radius 2: модульные советские здания для VR на UE5, разбор оптимизации (27.11). [80.lv](https://80.lv/articles/breakdown-designing-large-scale-soviet-era-architectural-system-for-vr-game/)
-- Россия: Путин — «окно выбора» ИИ-модели в мобильных ОС, ограничить ИИ-агентов (27.11). [CNews](https://www.cnews.ru/news/top/2026-11-27_putin_na_smartfonah_dolzhno)
