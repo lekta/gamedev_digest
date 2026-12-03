@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-03
+- Xbox: без одобрения концепции, розничная консоль как девкит, плейтесты до 10 000, ACO в GDK (02.12). [Xbox Wire](https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/)
+- Unity uGUI: код UI Toolkit в плеере, define DISABLE_UGUI_UITK_SUPPORT, 32 КБ при stripping (02.12). [Unity Discussions](https://discussions.unity.com/t/1743121)
+- GameMaker: правила вкладов по образцу Godot, ИИ-агентам PR запрещены (01.12). [GameMaker](https://gamemaker.io/en/blog/gamemaker-ai-contributions)
+- Quantic Dream: перестройка задела около 100 человек, Star Wars Eclipse (01.12). [GamesIndustry.biz](https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring)
+- Easy Anti-Cheat v2 для Linux: Fortnite на Proton, без Steam Deck из-за Secure Boot (02.12). [PC Gamer](https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/)
+- C# Dev Kit: пре-релиз ломает сборку Unity-проектов в VS Code, откат на 3.40.215 (02.12). [Unity Discussions](https://discussions.unity.com/t/1743123)
+- Россия: Valve оштрафована на 6 млн рублей за неудалённый контент (02.12). [App2Top](https://app2top.ru/news/valve-oshtrafovali-v-rossii-na-6-mln-rublej-245999.html)
+- Россия: IGS Кельмансона «приземляет» зарубежные игры (02.12). [App2Top](https://app2top.ru/news/v-rossii-zapustili-kompaniyu-dlya-prizemleniya-zarubezhny-h-igr-245989.html)
+
 ## 2026-12-02
 - Steam Next Fest: февральский фест 2027 отменён из-за очереди проверки, цель — июнь (30.11). [Steamworks](https://store.steampowered.com/news/group/4145017/view/696530069632320391)
 - Unity 7 a23: URP Lit 1/π, AnimationStream ref struct, CompilationPipeline.GetProjects, IL2CPP LTO (01.12). [Релиз-ноты](https://storage.googleapis.com/live-platform-resources-prd/templates/assets/7000_0_0a23_5a64749945/7000_0_0a23_5a64749945.md)
@@ -15,12 +25,3 @@
 - Platform Toolkit 1.3.0: com.unity.steamworks-api, Steam build profiles и Linux (01.12). [Unity Discussions](https://discussions.unity.com/t/1743057)
 - Россия: до 90% аккаунтов Claude получили ограничения, по данным MWS AI (01.12). [CNews](https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet)
 - miHoYo: суд против пиратского сервера Genshin Impact, 2,3 млн юаней (01.12). [Kotaku](https://kotaku.com/mihoyo-unofficial-genshin-impact-server-free-to-play-court-victory-2001002026)
-
-## 2026-11-30
-- Jagex: взлом, утекли почты, хэши паролей и данные аутентификаторов RuneScape, сброс всех 2FA (28.11). [Jagex](https://secure.runescape.com/m=news/a=97/november-28-downtime)
-- You Are Empty: Steam снимал Absolute Edition по DMCA Дениса Волченко, страница вернулась, спор с ZOOM открыт (29.11). [Kotaku](https://kotaku.com/steam-temporarily-delists-cult-shooter-after-original-designer-demands-it-be-made-free-of-charge-2001001716)
-- Unity 6.7: встроенная локализация не мигрирует LocalizedString, пакет Localization удалять нельзя (30.11). [Unity Discussions](https://discussions.unity.com/t/1742890)
-- BioWare: EA стёрла блог студии, We Are Mass Effect восстановили архив (30.11). [Kotaku](https://kotaku.com/bioware-website-mass-effect-save-archive-ea-concept-art-blogs-2001001910)
-- Project Orca: утекло видео отменённой открытой Star Wars от EA Vancouver (29.11). [Kotaku](https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688)
-- Extra Perk: Никольский вложился в издателя ИИ-игр, руководит Алексей Ларионов (30.11). [App2Top](https://app2top.ru/news/na-ry-nke-poyavilsya-izdatel-ii-igr-v-nego-investiroval-vladimir-nikol-skij-245952.html)
-- Россия: 220 SSL-сертификатов «дочек» российских компаний в СНГ отозваны с июня (30.11). [CNews](https://www.cnews.ru/news/top/2026-11-30_sanktsii_dobralis_do_sajtov)
