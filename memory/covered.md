@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-04
+- Unity 6.7 Upscaling Framework: IUpscaler, список приоритетов DLSS/FSR3/MetalFX/STP, без генерации кадров (03.12). [Unity Discussions](https://discussions.unity.com/t/1743195)
+- Steam: 230 из 11 127 ноябрьских релизов раскрыли генеративный ИИ, 17% выше 10 игроков, Alinea (02.12). [Eurogamer](https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase)
+- Activision QA: первый договор AQAU-CWA, 260+ тестировщиков, три года, защита от ИИ (03.12). [Vertical Slice](https://www.verticalslice.news/activision-qa-workers-guarantee-wage-increases-recall-rights-and-more-after-ratifying-first-union-contract/)
+- Project Auditor в Unity 6.7: мастер Built-in → URP, проверки CoreCLR и Fast Enter Playmode (03.12). [Unity Discussions](https://discussions.unity.com/t/1743223)
+- PlayerUnknown Productions: банкротство в августе, 25 сотрудников, Artemis на 30% (03.12). [Kotaku](https://kotaku.com/pubg-creators-independent-studio-has-filed-for-bankruptcy-2001003374)
+- Elder Scrolls Online: официальные форумы только для чтения с 07.12, архив 05.01 (03.12). [PC Gamer](https://www.pcgamer.com/games/mmo/months-after-massive-xbox-layoffs-zenimax-online-studios-is-closing-the-official-elder-scrolls-online-forums/)
+- Subnautica 2: реклама с ИИ-надписью снята (01.12). [X](https://x.com/Subnautica/status/2127863353066283097)
+- GitHub Copilot: код-ревью проверяет уязвимости и лицензии зависимостей, превью (03.12). [GitHub](https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/)
+
 ## 2026-12-03
 - Xbox: без одобрения концепции, розничная консоль как девкит, плейтесты до 10 000, ACO в GDK (02.12). [Xbox Wire](https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/)
 - Unity uGUI: код UI Toolkit в плеере, define DISABLE_UGUI_UITK_SUPPORT, 32 КБ при stripping (02.12). [Unity Discussions](https://discussions.unity.com/t/1743121)
