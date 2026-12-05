@@ -6,6 +6,15 @@
 
 ---
 
+## 2026-12-05
+- Unity Version Control: Merge Requests в десктопе и CLI `cm`, Code Reviews уберут после интеграции в редактор (04.12). [Unity Discussions](https://discussions.unity.com/t/1743304)
+- Food Devils / Studio Daimon: проверка Steam почти месяц, флаг 18+, 17 тыс. показов вместо 1,4 млн, долг $80k (03.12). [Vertical Slice](https://www.verticalslice.news/we-were-penalized-by-steams-visibility-system-for-a-delay-caused-by-steams-own-review-process-indie-studio-slams-valve-in-open-letter/)
+- Crusader Kings III Silk & Silver: директор Ольтнер писал ивенты с ИИ без ревью, переписка до Рождества (04.12). [Kotaku](https://kotaku.com/crusader-kings-3-game-director-used-ai-to-write-silk-and-silver-dlc-content-and-it-turned-out-badly-2001004250)
+- Godot Foundation: W4 Games передала консольное портирование, бесплатно с 2027 (04.12). [Godot](https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/)
+- Playtika: второе сокращение на 15%, около 375 мест, ИИ (04.12). [GamesIndustry.biz](https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk)
+- Великобритания: план защиты детей от лутбоксов, 45% детей платили, Ukie (04.12). [GOV.UK](https://www.gov.uk/government/news/government-steps-up-industry-pressure-on-loot-box-protections)
+- Россия: ИРИ даёт гранты на игры только при инвесторе (04.12). [App2Top](https://app2top.ru/news/iri-bol-she-ne-budet-vy-delyat-granty-razrabotchikam-igr-bez-investorov-246060.html)
+
 ## 2026-12-04
 - Unity 6.7 Upscaling Framework: IUpscaler, список приоритетов DLSS/FSR3/MetalFX/STP, без генерации кадров (03.12). [Unity Discussions](https://discussions.unity.com/t/1743195)
 - Steam: 230 из 11 127 ноябрьских релизов раскрыли генеративный ИИ, 17% выше 10 игроков, Alinea (02.12). [Eurogamer](https://www.eurogamer.net/steam-generative-ai-disclosures-game-releases-increase)
@@ -25,13 +34,3 @@
 - C# Dev Kit: пре-релиз ломает сборку Unity-проектов в VS Code, откат на 3.40.215 (02.12). [Unity Discussions](https://discussions.unity.com/t/1743123)
 - Россия: Valve оштрафована на 6 млн рублей за неудалённый контент (02.12). [App2Top](https://app2top.ru/news/valve-oshtrafovali-v-rossii-na-6-mln-rublej-245999.html)
 - Россия: IGS Кельмансона «приземляет» зарубежные игры (02.12). [App2Top](https://app2top.ru/news/v-rossii-zapustili-kompaniyu-dlya-prizemleniya-zarubezhny-h-igr-245989.html)
-
-## 2026-12-02
-- Steam Next Fest: февральский фест 2027 отменён из-за очереди проверки, цель — июнь (30.11). [Steamworks](https://store.steampowered.com/news/group/4145017/view/696530069632320391)
-- Unity 7 a23: URP Lit 1/π, AnimationStream ref struct, CompilationPipeline.GetProjects, IL2CPP LTO (01.12). [Релиз-ноты](https://storage.googleapis.com/live-platform-resources-prd/templates/assets/7000_0_0a23_5a64749945/7000_0_0a23_5a64749945.md)
-- Yager: предварительное банкротство в Берлине, Dune: Awakening (30.11). [GamesIndustry.biz](https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy)
-- Fenris Creations: сокращения в Рейкьявике и Лондоне, игры EVE не задеты (30.11). [Vertical Slice](https://www.verticalslice.news/eve-online-developer-fenris-is-cutting-jobs-reykjavik-and-london/)
-- Arkane Lyon: Xbox близка к продаже студии, Blade выйдет в Game Pass (01.12). [The Verge](https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad)
-- Platform Toolkit 1.3.0: com.unity.steamworks-api, Steam build profiles и Linux (01.12). [Unity Discussions](https://discussions.unity.com/t/1743057)
-- Россия: до 90% аккаунтов Claude получили ограничения, по данным MWS AI (01.12). [CNews](https://www.cnews.ru/news/top/2026-12-01_razrabotchik_claude_uzhestochaet)
-- miHoYo: суд против пиратского сервера Genshin Impact, 2,3 млн юаней (01.12). [Kotaku](https://kotaku.com/mihoyo-unofficial-genshin-impact-server-free-to-play-court-victory-2001002026)
