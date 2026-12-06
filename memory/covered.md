@@ -6,6 +6,15 @@
 
 ---
 
+## 2026-12-06
+- Power Rangers: Battle for the Grid — снята с продажи 04.12, онлайн до 31.12, оффлайн и DLC остаются (04.12). [nWay](https://battleforthegrid.com/blogs/news/an-update-on-power-rangers-battle-for-the-grid)
+- GitHub: новые Apps и OAuth-приложения — только токены на 8 часов с 05.01.2027 (04.12). [GitHub](https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/)
+- Tabletop Simulator 2.0: открытая бета, Steam Machine/Frame, серверы; автор отрицает ИИ-ассеты (05.12). [Steam](https://store.steampowered.com/news/app/286160/view/715671636505788464)
+- Professor Layton and the New World of Steam: Level-5 ограничила публикации игроков (04.12). [Kotaku](https://kotaku.com/come-off-it-level-5-you-cant-police-what-we-post-about-the-new-professor-layton-2001004221)
+- Prison Architect 2: третий разработчик Mataboo, весна 2027 (04.12). [Eurogamer](https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date)
+- CodeQL 2.27.6: C# property patterns в потоке данных (04.12). [GitHub](https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/)
+- Россия: «Леста» — новый владелец управляющей компании АО «Промышленные сооружения» (04.12). [Фонтанка](https://www.fontanka.ru/2026/12/04/76812333/)
+
 ## 2026-12-05
 - Unity Version Control: Merge Requests в десктопе и CLI `cm`, Code Reviews уберут после интеграции в редактор (04.12). [Unity Discussions](https://discussions.unity.com/t/1743304)
 - Food Devils / Studio Daimon: проверка Steam почти месяц, флаг 18+, 17 тыс. показов вместо 1,4 млн, долг $80k (03.12). [Vertical Slice](https://www.verticalslice.news/we-were-penalized-by-steams-visibility-system-for-a-delay-caused-by-steams-own-review-process-indie-studio-slams-valve-in-open-letter/)
@@ -24,13 +33,3 @@
 - Elder Scrolls Online: официальные форумы только для чтения с 07.12, архив 05.01 (03.12). [PC Gamer](https://www.pcgamer.com/games/mmo/months-after-massive-xbox-layoffs-zenimax-online-studios-is-closing-the-official-elder-scrolls-online-forums/)
 - Subnautica 2: реклама с ИИ-надписью снята (01.12). [X](https://x.com/Subnautica/status/2127863353066283097)
 - GitHub Copilot: код-ревью проверяет уязвимости и лицензии зависимостей, превью (03.12). [GitHub](https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/)
-
-## 2026-12-03
-- Xbox: без одобрения концепции, розничная консоль как девкит, плейтесты до 10 000, ACO в GDK (02.12). [Xbox Wire](https://news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/)
-- Unity uGUI: код UI Toolkit в плеере, define DISABLE_UGUI_UITK_SUPPORT, 32 КБ при stripping (02.12). [Unity Discussions](https://discussions.unity.com/t/1743121)
-- GameMaker: правила вкладов по образцу Godot, ИИ-агентам PR запрещены (01.12). [GameMaker](https://gamemaker.io/en/blog/gamemaker-ai-contributions)
-- Quantic Dream: перестройка задела около 100 человек, Star Wars Eclipse (01.12). [GamesIndustry.biz](https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected-by-quantic-dream-restructuring)
-- Easy Anti-Cheat v2 для Linux: Fortnite на Proton, без Steam Deck из-за Secure Boot (02.12). [PC Gamer](https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/)
-- C# Dev Kit: пре-релиз ломает сборку Unity-проектов в VS Code, откат на 3.40.215 (02.12). [Unity Discussions](https://discussions.unity.com/t/1743123)
-- Россия: Valve оштрафована на 6 млн рублей за неудалённый контент (02.12). [App2Top](https://app2top.ru/news/valve-oshtrafovali-v-rossii-na-6-mln-rublej-245999.html)
-- Россия: IGS Кельмансона «приземляет» зарубежные игры (02.12). [App2Top](https://app2top.ru/news/v-rossii-zapustili-kompaniyu-dlya-prizemleniya-zarubezhny-h-igr-245989.html)

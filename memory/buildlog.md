@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-06
+- Ведущий — Мирча Мортяну: не вёл с 25.11, день закрытия Power Rangers: Battle for the Grid.
+- Тихий воскресный день: новых бет Unity, постов .NET, Rider, Cursor нет; app2top и dtf без новых записей, 3dnews 401.
+- Блок GitHub без картинки: og_image дал общую карточку changelog.
+- PC Gamer 403 и через r.jina.ai: опровержение ИИ в Tabletop Simulator — по пересказу, пост Reddit не найден.
+- Отброшено: Copilot в VS Code (кулдаун Copilot), Game Rant и ИИ (не геймдев), Toby Fox (личное), Iron Man и TGA, Игромир (слабо), аутстаффинг CNews (1С).
+
 ## 2026-12-05
 - Ведущий — Валера, не вёл последние 3 выпуска (Ником, Василиса, Пётр) и дольше всех не выходил (с 24.11).
 - Картинки у Food Devils и Crusader Kings III (шапки из Steam); блок UVCS — тема форума, без картинки.
@@ -45,11 +52,3 @@
 - Jagex — по посту Jagex, число затронутых аккаунтов не названо; You Are Empty — по Kotaku.
 - Отброшено: Probably Stolen (релиз старше окна), Тодд Ховард и TES VI (слабо), охота за сокровищами Ubisoft (кулдаун Ubisoft), рекорд RDR2 (GTA 6), Motson и CyberBoi (кулдаун), Legacy Input Manager (без позиции Unity).
 - Россия: взяты Extra Perk и отзыв SSL-сертификатов; по законопроекту об играх и УСН 1% сдвигов нет.
-
-## 2026-11-29
-- Ведущий — Геннадий, не вёл последние 3 выпуска (Игорь, Ником, Палыч) и не выходил с 18.11.
-- Картинки во всех трёх главных блоках: шапки MindsEye и No Man's Sky из Steam, обложка Vertical Slice.
-- Новых сборок Unity после 26.11 нет; блоги Unity, .NET, Rider, Cursor, Anthropic, GitHub Changelog за 27–29.11 без нового для профиля.
-- QSSR в No Man's Sky — по пересказу Eurogamer, пост Гриффитса в X не открывали; «для всех разработчиков» сверено по PlayStation Blog от 01.10.
-- 3dnews.ru отдаёт 401; app2top и cnews за выходные пусты.
-- Отброшено: Skate (было в финале 28.11), Muv-Luv (25.11), УСН 1% для IT (не подтверждено третье чтение), Summoners Union (лимит eurogamer.net), Motson (кулдаун), тема TMP SetText (без ответа Unity), Orca (тело статьи закрыто).
