@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-07
+- Ведущий — Игорь Потусторонний: не вёл последние 3 выпуска и дольше всех не выходил (с 26.11).
+- Картинки у всех трёх главных: шапка Portal 2 из Steam, обложки Vertical Slice и 3DM.
+- Требования Steam — по документации Steamworks (без даты) и пересказу 3DM, оригинал Automaton не найден.
+- Sumo Digital — материал частично за платным доступом, прямых цитат нет.
+- Новых сборок Unity после 7.0 a23 и 6.7 b11 нет; блоги .NET и VS без нового; JetBrains 403 и через r.jina.ai; 3dnews.ru 401.
+- Отброшено: Cursor в Slack (ребрендинг не проверен), рекорд концерта Drake в Fortnite и Petit Planet (место), шифрование Anthropic и OpenAI (вне профиля), РОСА (не геймдев), флаг Тайваня в Steam (нет правила Valve).
+
 ## 2026-12-06
 - Ведущий — Мирча Мортяну: не вёл с 25.11, день закрытия Power Rangers: Battle for the Grid.
 - Тихий воскресный день: новых бет Unity, постов .NET, Rider, Cursor нет; app2top и dtf без новых записей, 3dnews 401.
@@ -43,12 +51,3 @@
 - Yager — по GamesIndustry.biz и Game Developer, уведомление суда не открывали, численность не названа.
 - Отброшено: иск BARB к Cyberboi (кулдаун), рекорд RDR2 (GTA 6), Probably Stolen и Horses of Hoofprint Bay (старые релизы), Quantic Dream и Blizzard (слабее), Copilot для JetBrains и VS-расширения (слабо).
 - Россия: взяты ограничения Claude; по прокатным удостоверениям и УСН 1% свежих сдвигов нет.
-
-## 2026-11-30
-- Ведущий — Фома Долговоев, не вёл последние 3 выпуска (Геннадий, Палыч, Ником) и не выходил с 21.11.
-- Картинки у Jagex и You Are Empty (шапки из Steam); блок Unity — тема форума, без картинки.
-- Разведка .NET и AI-IDE отклонена классификатором прав, блоги .NET, Rider, Cursor, Anthropic не проверены.
-- Новых сборок Unity после 26.11 нет; Steamworks за 23–30.11 без постов; gamesindustry.biz, eurogamer.net, insider-gaming.com и 3dnews.ru фетчеру недоступны.
-- Jagex — по посту Jagex, число затронутых аккаунтов не названо; You Are Empty — по Kotaku.
-- Отброшено: Probably Stolen (релиз старше окна), Тодд Ховард и TES VI (слабо), охота за сокровищами Ubisoft (кулдаун Ubisoft), рекорд RDR2 (GTA 6), Motson и CyberBoi (кулдаун), Legacy Input Manager (без позиции Unity).
-- Россия: взяты Extra Perk и отзыв SSL-сертификатов; по законопроекту об играх и УСН 1% сдвигов нет.
