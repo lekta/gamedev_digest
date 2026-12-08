@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-08
+- Ведущий — Палыч: не вёл последние 3 выпуска и дольше всех не выходил (с 29.11).
+- Картинка у Arkheron (шапка из Steam); Rider — og_image дал генерируемую карточку релиза, не ставили; блок Unity — тема форума, без картинки.
+- Новых сборок Unity после 7.0 a23 и 6.7 b11 нет; Visual Studio, GitHub changelog, Anthropic без нового.
+- Россия: тихо, взят только Playrix (по пересказу MobileGamer.biz); 3dnews 401, dtf/news 404, igromania и kanobu за капчей.
+- Отброшено: Crusader Kings III и Tabletop Simulator (кулдаун), Cursor в Slack и Teams (слабее Rider), Persona 4 Revival на Switch 2, Square Enix Collective, запрет соцсетей до 16 лет и парламентский опрос в Великобритании (место), Unity Spark и платный промоутер (пейвол).
+
 ## 2026-12-07
 - Ведущий — Игорь Потусторонний: не вёл последние 3 выпуска и дольше всех не выходил (с 26.11).
 - Картинки у всех трёх главных: шапка Portal 2 из Steam, обложки Vertical Slice и 3DM.
