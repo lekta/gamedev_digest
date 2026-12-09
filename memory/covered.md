@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-09
+- Unity 6.7 LTS — финал Unity 6, Dictionary в инспекторе, Project Auditor для Mono, Unity 7 в начале 2027 (09.12). [Unity](https://unity.com/blog/unity-6.7-lts-is-now-available)
+- Camouflaj — снова независима после Meta, 30+ человек, Lumines Arise для Quest 3 (08.12). [Game Developer](https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta)
+- Drunken Goddess Reflux — без демо из страха ИИ-клонов, 500 тыс. копий за сутки (08.12). [Dexerto](https://www.dexerto.com/gaming/drunken-goddess-reflux-devs-respond-as-viral-steam-hit-sells-over-500000-copies-3435176/)
+- .NET 11.0.1 и 10.0.16 — 26 CVE, RCE в .NET, QUIC, NuGet (08.12). [.NET Blog](https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/)
+- Valve / Wolfire — суд присяжных с 17.05.2027 (09.12). [App2Top](https://app2top.ru/news/v-mae-valve-snova-predstanet-pered-sudom-po-delu-o-monopolizatsii-ry-nka-pk-igr-246224.html)
+- Великобритания: лутбоксы — план с UKIE, иначе закон (08.12). [App2Top](https://app2top.ru/news/velikobritaniya-prizvala-razrabotchikov-usilit-zashhitu-detej-ot-vreda-iz-za-lutboksov-inache-mogut-vmeshat-sya-vlasti-246161.html)
+- Persona 4 Revival — Switch 2 на три месяца позже из-за эффектов Unreal (08.12). [Eurogamer](https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal)
+- War Thunder — форум только для чтения с 28.12, удаление после 08.02 (07.12). [War Thunder](https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315)
+
 ## 2026-12-08
 - Bonfire Studios / Arkheron: закрытие через 10 дней после раннего доступа, серверы до 31.12, возвраты (07.12). [Arkheron](https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/)
 - Unity 7: низкоуровневый API анимации `Unity.Animations` на Burst, ECS, с a23 (08.12). [Unity Discussions](https://discussions.unity.com/t/new-unity-animation-low-level-api-in-7-0/1743526)
@@ -25,12 +35,3 @@
 - Fortnite: обвинения в ИИ-скинах, Суини — «Epic is all in on AI» (07.12). [Dexerto](https://www.dexerto.com/fortnite/epic-games-ceo-doubles-down-on-ai-use-after-fortnite-skin-backlash-3434430/)
 - Россия: Comic Con «Игромир» — 45 тыс. гостей, 150+ компаний, вернётся в 2027 (07.12). [Игромания](https://www.igromania.ru/news/170488/comic-con-igromir-posetili-45-tyisyach-gostej/)
 - Россия: фальшивый РКН требует от инди-разработчика уйти из России (05.12). [Хабр](https://habr.com/ru/articles/1116412/)
-
-## 2026-12-06
-- Power Rangers: Battle for the Grid — снята с продажи 04.12, онлайн до 31.12, оффлайн и DLC остаются (04.12). [nWay](https://battleforthegrid.com/blogs/news/an-update-on-power-rangers-battle-for-the-grid)
-- GitHub: новые Apps и OAuth-приложения — только токены на 8 часов с 05.01.2027 (04.12). [GitHub](https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/)
-- Tabletop Simulator 2.0: открытая бета, Steam Machine/Frame, серверы; автор отрицает ИИ-ассеты (05.12). [Steam](https://store.steampowered.com/news/app/286160/view/715671636505788464)
-- Professor Layton and the New World of Steam: Level-5 ограничила публикации игроков (04.12). [Kotaku](https://kotaku.com/come-off-it-level-5-you-cant-police-what-we-post-about-the-new-professor-layton-2001004221)
-- Prison Architect 2: третий разработчик Mataboo, весна 2027 (04.12). [Eurogamer](https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date)
-- CodeQL 2.27.6: C# property patterns в потоке данных (04.12). [GitHub](https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/)
-- Россия: «Леста» — новый владелец управляющей компании АО «Промышленные сооружения» (04.12). [Фонтанка](https://www.fontanka.ru/2026/12/04/76812333/)

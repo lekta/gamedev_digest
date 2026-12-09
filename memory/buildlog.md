@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-09
+- Ведущий — Геннадий: не вёл с 29.11, дольше всех; накануне The Game Awards.
+- Картинки во всех трёх главных блоках; `--steam` не нашёл Drunken Goddess Reflux и Batman: Arkham Shadow — взяты обложки страницы Steam и статьи Game Developer.
+- Россия: тихо, пропущена; инвестиции «Яндекса» в Zdes Production и деньги Studio 42 — финансы, «Дальнобойщики 3» — слабое переиздание. 3dnews 401.
+- Отброшено: Roblox-инфостилер (отчёт Check Point от 04.12), Paradox и ИИ (инерция CK3), Unity Spark (пейвол), дедлайн дисков PlayStation (лимит App2Top), утечки перед TGA.
+- Steam и Apple Developer без нового за сутки, JetBrains — без постов после Rider 2026.3.1.
+
 ## 2026-12-08
 - Ведущий — Палыч: не вёл последние 3 выпуска и дольше всех не выходил (с 29.11).
 - Картинка у Arkheron (шапка из Steam); Rider — og_image дал генерируемую карточку релиза, не ставили; блок Unity — тема форума, без картинки.
@@ -50,11 +57,3 @@
 - Xbox — по GamesIndustry.biz, страница Xbox Wire фетчеру закрыта Cloudflare, адрес подтверждён скриптом картинок.
 - Отброшено: иск BARB к Cyber Boi (кулдаун), волна ИИ-игр в Steam и фест itch.io (инерция Next Fest), Yager 60 человек (кулдаун), Rockstar и GTA 6 DMCA (кулдаун), State of Decay 3 и Dotemu (слабее), GitHub pull_request_target (вне профиля).
 - Россия: взяты штраф Valve и IGS; по законопроекту об играх и УСН сдвигов нет, 3dnews.ru отдаёт 401.
-
-## 2026-12-02
-- Ведущий — Пётр Омонов, не вёл последние 3 выпуска (Фома, Геннадий, Палыч).
-- Картинки у Next Fest и Yager (обложки Game Developer, шапки Spec Ops в Steam нет); блок Unity 7 a23 — релиз-ноты в .md, без картинки.
-- Тело поста Steamworks фетчеру не отдаётся, цитаты Valve сверены по Vertical Slice и Game Developer.
-- Yager — по GamesIndustry.biz и Game Developer, уведомление суда не открывали, численность не названа.
-- Отброшено: иск BARB к Cyberboi (кулдаун), рекорд RDR2 (GTA 6), Probably Stolen и Horses of Hoofprint Bay (старые релизы), Quantic Dream и Blizzard (слабее), Copilot для JetBrains и VS-расширения (слабо).
-- Россия: взяты ограничения Claude; по прокатным удостоверениям и УСН 1% свежих сдвигов нет.
