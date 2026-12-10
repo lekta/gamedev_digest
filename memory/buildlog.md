@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-10
+- Ведущий — Фома Долговоев: не вёл с 30.11, дольше всех.
+- Картинки у Layton и Rain World (шапки из Steam); блок UGS — тема форума, без картинки.
+- Новых сборок Unity после 7.0 a23 нет; Visual Studio, Cursor, JetBrains без нового; GamesIndustry.biz и Eurogamer через r.jina.ai — 401.
+- Россия: тихо, пропущена; опровержение «Яндекса» о Zdes Production — финансы.
+- Отброшено: Shadowverse ИИ-бот (кулдаун Cygames), Copilot и Claude Code (кулдаун с 08.12), Arkheron и Drunken Goddess (кулдаун), Paradox (инерция ИИ, программа ухода от 01.12), Untitled Goose Game с Xbox (политика), Tencent/Ubisoft и EA/Savvy (финансы).
+- Layton был строкой 06.12 — взят за сдвиг: релиз, страйки и волна отзывов.
+
 ## 2026-12-09
 - Ведущий — Геннадий: не вёл с 29.11, дольше всех; накануне The Game Awards.
 - Картинки во всех трёх главных блоках; `--steam` не нашёл Drunken Goddess Reflux и Batman: Arkham Shadow — взяты обложки страницы Steam и статьи Game Developer.
@@ -49,11 +57,3 @@
 - PlayerUnknown Productions — строкой: банкротство августовское, свежая только публикация.
 - Отброшено: DMCA против рекомпиляций (GTA 6 на кулдауне), Ubisoft RTO в Германии (Ubisoft на кулдауне), Horses на GOG, Potato Please, Playdead, Methodical Games (слабее).
 - Россия: тихо — GDev и «Яндекс 360» про финансы, отчётов с «Игромира» ещё нет; пункт пропущен.
-
-## 2026-12-03
-- Ведущий — Василиса Сасная, не вела последние 3 выпуска (Пётр, Фома, Геннадий) и не выходила с 22.11.
-- Картинки у Xbox (обложка Xbox Wire) и GameMaker (шапка из Steam); блок Unity — тема форума, без картинки.
-- Новых сборок Unity после a23 нет; Steamworks, Cursor, Rider, Anthropic за 01–03.12 без нового для профиля.
-- Xbox — по GamesIndustry.biz, страница Xbox Wire фетчеру закрыта Cloudflare, адрес подтверждён скриптом картинок.
-- Отброшено: иск BARB к Cyber Boi (кулдаун), волна ИИ-игр в Steam и фест itch.io (инерция Next Fest), Yager 60 человек (кулдаун), Rockstar и GTA 6 DMCA (кулдаун), State of Decay 3 и Dotemu (слабее), GitHub pull_request_target (вне профиля).
-- Россия: взяты штраф Valve и IGS; по законопроекту об играх и УСН сдвигов нет, 3dnews.ru отдаёт 401.

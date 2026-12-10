@@ -6,6 +6,15 @@
 
 ---
 
+## 2026-12-10
+- Unity Gaming Services — Matchmaking, Leaderboards, Lobby, Friends бесплатны при честном использовании (10.12). [Unity Discussions](https://discussions.unity.com/t/matchmaking-leaderboards-lobby-and-friends-are-now-free/1743742)
+- Professor Layton and the New World of Steam — отрицательные отзывы за запрет стримов, страйки и подозрение в ИИ (10.12). [Kotaku](https://kotaku.com/professor-layton-and-the-new-world-of-steam-is-getting-review-bombed-for-suspected-ai-use-and-a-draconian-streaming-policy-2001007056)
+- Rain World — травля художницы Thanuki за ложное обвинение в ИИ, отзывы в Steam (10.12). [Kotaku](https://kotaku.com/rain-world-dev-fans-falsely-accused-merch-artist-ai-out-2001007055)
+- Unity 6.7 LTS: Swift-проект Xcode готов к продакшену, стандарт в Unity 7.0 (10.12). [Unity Discussions](https://discussions.unity.com/t/1743710)
+- Sony — заказ дисков для новых игр PlayStation до 01.12.2027 (09.12). [GamesIndustry.biz](https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games)
+- UVW-CWA — митинг Level With Us у The Game Awards, «Билль о правах работников игр» (10.12). [Vertical Slice](https://www.verticalslice.news/union-workers-and-allies-to-stage-level-with-us-rally-outside-the-game-awards/)
+- The Fight for Beardlandia — пиратский режим против пиратских копий, AeKay (10.12). [Dexerto](https://www.dexerto.com/gaming/indie-dev-fights-piracy-by-making-pirated-copies-brutally-difficult-with-actual-pirates-3435703/)
+
 ## 2026-12-09
 - Unity 6.7 LTS — финал Unity 6, Dictionary в инспекторе, Project Auditor для Mono, Unity 7 в начале 2027 (09.12). [Unity](https://unity.com/blog/unity-6.7-lts-is-now-available)
 - Camouflaj — снова независима после Meta, 30+ человек, Lumines Arise для Quest 3 (08.12). [Game Developer](https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta)
@@ -25,13 +34,3 @@
 - Rayman Legends Retold: спрятанное послание против ИИ, Shintaro (07.12). [VGC](https://www.videogameschronicle.com/news/without-devs-there-are-no-games-rayman-legends-retold-developers-hid-an-anti-ai-message-in-the-game/)
 - WoW: Forever: удалённые таланты за экраном, покупаются через API (07.12). [PC Gamer](https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/)
 - Россия: Playrix хочет сократить штат до 700–900 человек, по MobileGamer.biz (08.12). [App2Top](https://app2top.ru/news/smi-playrix-uzhe-neskol-ko-let-sokrashhaet-shtat-kompaniya-hochet-ostavit-menee-900-sotrudnikov-246149.html)
-
-## 2026-12-07
-- Portal 2: Valve отключила Find a Partner Online, игроки подозревают RCE, опасения за TF2, L4D, CS:GO (06.12). [Steam](https://store.steampowered.com/news/app/620/view/692027738464192437)
-- Steam: минимальные системные требования обязательны для проверки страницы перед релизом (07.12). [Steamworks](https://partner.steamgames.com/doc/store/Review_Process)
-- Sumo Digital: Claude и другие ИИ почти во всех командах программистов, только с разрешения партнёров (07.12). [Vertical Slice](https://www.verticalslice.news/sumo-digital-is-using-claude-and-other-generative-ai-tools-but-only-with-permission-from-its-partners/)
-- Закрытия студий: 203 за 2022–2026 против 58, прогноз сокращений Сатвата 14 666 (07.12). [GamesIndustry.biz](https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe)
-- Games Without AI: организатора фестиваля обвинили в ИИ-картинках и платном продвижении (07.12). [Kotaku](https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493)
-- Fortnite: обвинения в ИИ-скинах, Суини — «Epic is all in on AI» (07.12). [Dexerto](https://www.dexerto.com/fortnite/epic-games-ceo-doubles-down-on-ai-use-after-fortnite-skin-backlash-3434430/)
-- Россия: Comic Con «Игромир» — 45 тыс. гостей, 150+ компаний, вернётся в 2027 (07.12). [Игромания](https://www.igromania.ru/news/170488/comic-con-igromir-posetili-45-tyisyach-gostej/)
-- Россия: фальшивый РКН требует от инди-разработчика уйти из России (05.12). [Хабр](https://habr.com/ru/articles/1116412/)
