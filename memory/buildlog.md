@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-12
+- Ведущий — Пётр Омонов: не вёл с 02.12, дольше всех.
+- Картинки у Vespertales и Destiny 2 (Steam); Armed Fantasia — Kotaku 403, в Steam игры нет.
+- Новых сборок Unity и постов .NET, Rider, Cursor за 10–11.12 нет; 3dnews.ru — 401, Kotaku частично за Cloudflare.
+- Отброшено: статьи Unity о 2D и uGUI в 6.7 LTS и Arkheron (кулдаун), TGA и Judas (без вывода для разработчика), Big Walk и бойкот Xbox (политика), EA/Savvy и Tencent/Ubisoft (финансы).
+- Россия: два пункта из CNews; опровержение «Яндекса» о Zdes Production — финансы.
+
 ## 2026-12-10
 - Ведущий — Фома Долговоев: не вёл с 30.11, дольше всех.
 - Картинки у Layton и Rain World (шапки из Steam); блок UGS — тема форума, без картинки.
@@ -40,20 +47,3 @@
 - Блок GitHub без картинки: og_image дал общую карточку changelog.
 - PC Gamer 403 и через r.jina.ai: опровержение ИИ в Tabletop Simulator — по пересказу, пост Reddit не найден.
 - Отброшено: Copilot в VS Code (кулдаун Copilot), Game Rant и ИИ (не геймдев), Toby Fox (личное), Iron Man и TGA, Игромир (слабо), аутстаффинг CNews (1С).
-
-## 2026-12-05
-- Ведущий — Валера, не вёл последние 3 выпуска (Ником, Василиса, Пётр) и дольше всех не выходил (с 24.11).
-- Картинки у Food Devils и Crusader Kings III (шапки из Steam); блок UVCS — тема форума, без картинки.
-- Форум Paradox фетчеру не открылся, CK3 — по пересказу Kotaku; dsogaming.com 403.
-- Новых альф Unity 7 после a23 и бет 6.7 нет; 6000.3.30f1 и 6000.6.12f1 — рутина; блоги .NET, Rider, Cursor без нового.
-- Отброшено: MindsEye и CyberBoi (кулдаун), Unity Spark и интервью 4Gamer (интервью от 27.11), PS5 прошивка, Level-5 и Layton, GitHub SHA-256 и Copilot в VS Code (слабее), Borderlands Science.
-- Россия: взяты гранты ИРИ; по УСН, закону об играх и реестру ИИ сдвигов нет.
-
-## 2026-12-04
-- Ведущий — Ником Дарков, не вёл последние 3 выпуска (Василиса, Пётр, Фома) и не выходил с 27.11.
-- Картинки у Steam (обложка Eurogamer) и Activision QA (обложка Vertical Slice); блок Unity — тема форума, без картинки.
-- Подстак Alinea отдаёт 403, цифры и цитата по Eurogamer; 3dnews.ru снова 401.
-- Новые Unity 6000.3.30f1 и 6000.6.12f1 — рутина, не взяты; новых альф 7 и бет 6.7 нет; Rider, Cursor, блог .NET без нового.
-- PlayerUnknown Productions — строкой: банкротство августовское, свежая только публикация.
-- Отброшено: DMCA против рекомпиляций (GTA 6 на кулдауне), Ubisoft RTO в Германии (Ubisoft на кулдауне), Horses на GOG, Potato Please, Playdead, Methodical Games (слабее).
-- Россия: тихо — GDev и «Яндекс 360» про финансы, отчётов с «Игромира» ещё нет; пункт пропущен.
