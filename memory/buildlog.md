@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-13
+- Ведущий — Ником Дарков: не вёл в последние 3 выпуска.
+- Картинки у всех трёх главных блоков (Steam, OpenAI, Хабр).
+- Новых сборок Unity и постов .NET, Rider, Cursor, Anthropic за 11–13.12 нет; Steamworks тоже без новостей.
+- 3dnews.ru — 401, dsogaming.com — 403, тело PC Gamer закрыто, GZDoom дан по пересказу.
+- Отброшено: Untitled Goose Game и бойкот Xbox (политика), Cyberpunk 2.51 (патч от 08.12), Unity MCP для промышленности (не геймдев), опрос Xbox (первоисточник от 10.12).
+
 ## 2026-12-12
 - Ведущий — Пётр Омонов: не вёл с 02.12, дольше всех.
 - Картинки у Vespertales и Destiny 2 (Steam); Armed Fantasia — Kotaku 403, в Steam игры нет.
@@ -40,10 +47,3 @@
 - Sumo Digital — материал частично за платным доступом, прямых цитат нет.
 - Новых сборок Unity после 7.0 a23 и 6.7 b11 нет; блоги .NET и VS без нового; JetBrains 403 и через r.jina.ai; 3dnews.ru 401.
 - Отброшено: Cursor в Slack (ребрендинг не проверен), рекорд концерта Drake в Fortnite и Petit Planet (место), шифрование Anthropic и OpenAI (вне профиля), РОСА (не геймдев), флаг Тайваня в Steam (нет правила Valve).
-
-## 2026-12-06
-- Ведущий — Мирча Мортяну: не вёл с 25.11, день закрытия Power Rangers: Battle for the Grid.
-- Тихий воскресный день: новых бет Unity, постов .NET, Rider, Cursor нет; app2top и dtf без новых записей, 3dnews 401.
-- Блок GitHub без картинки: og_image дал общую карточку changelog.
-- PC Gamer 403 и через r.jina.ai: опровержение ИИ в Tabletop Simulator — по пересказу, пост Reddit не найден.
-- Отброшено: Copilot в VS Code (кулдаун Copilot), Game Rant и ИИ (не геймдев), Toby Fox (личное), Iron Man и TGA, Игромир (слабо), аутстаффинг CNews (1С).
