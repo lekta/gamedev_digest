@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+{{generated}}<html lang="ru" data-date="{{date}}" data-root="{{root}}" data-home="{{home}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:type" content="{{og_type}}">
+{{og_image}}<link rel="canonical" href="{{canonical}}">
+<link rel="icon" type="image/png" href="{{root}}res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="{{root}}feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="{{root}}site.css?v={{asset_v}}">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="{{home_href}}" title="К последнему выпуску">
+      <img src="{{root}}res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+{{content}}
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="{{root}}feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="{{root}}feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="{{root}}site.js?v={{asset_v}}"></script>
+</body>
+</html>

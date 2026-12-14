@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-12" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 12.12.2026</title>
+<meta name="description" content="Студия Nebli Games добыла для Vespertales собственный свет: заливку по тайлам вместо источников URP. Три фанатских проекта по Destiny свернулись после встречи с Bungie, зато вырезанный контент…">
+<meta property="og:title" content="GameDev Digest — 12.12.2026">
+<meta property="og:description" content="Студия Nebli Games добыла для Vespertales собственный свет: заливку по тайлам вместо источников URP. Три фанатских проекта по Destiny свернулись после встречи с Bungie, зато вырезанный контент…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-12.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4214260/7e2716240582432686ca84df74b11c7224d5a839/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-12.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>Студия Nebli Games добыла для Vespertales собственный свет: заливку по тайлам вместо источников URP. Три фанатских проекта по Destiny свернулись после встречи с Bungie, зато вырезанный контент обещает вернуть сама студия. Armed Fantasia осталась без издателя, но команда держится и ищет нового.</p>
+<h3>Vespertales (вчера): свет на заливке по тайлам вместо источников URP</h3>
+<p><img alt="Vespertales" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4214260/7e2716240582432686ca84df74b11c7224d5a839/header.jpg" />
+В блоге Unity Хесус Морильо из Nebli Games Studios разобрал собственную систему освещения для action-RPG на Unity 6.
+<strong>Вывод.</strong> Стилизованный тайловый свет можно считать на CPU в фоновом потоке и отдавать шейдерам одной текстурой. Главный поток тогда почти не нагружается, а цена — кадр задержки.
+<strong>Детали.</strong> Каждый источник запускает поиск в ширину от своего тайла в окне 48×48 вокруг игрока, при 4 текселях на тайл результат пишется в текстуру 192×192. Расчёт занимает около 8,5 мс в рабочем потоке через UniTask, главный поток тратит около 0,23 мс за кадр. Источники URP автор заменил, потому что они <a href="https://unity.com/blog/vespertales-flood-fill-light#:~:text=looked%20too%20realistic%20for%20the%20style%20I%20was%20going%20for">«выглядели слишком реалистично для стиля, который я искал»</a>.</p>
+<h3>Destiny (вчера): три фанатских проекта сохранения закрылись после встречи с Bungie</h3>
+<p><img alt="Destiny 2" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1085660/0ccf0dc0a8c4ec078db7ab99ddc820b2fa884441/header.jpg" />
+Project Dawn, Project Sunrise и Project Golden Age прекратили работу после визита в студию Bungie в Белвью.
+<strong>Вывод.</strong> Фанатские проекты сохранения живут, пока игра считается законченной. Когда издатель обещает вернуть контент сам, разговор вместо иска может закрыть их без суда.
+<strong>Детали.</strong> Dawn возрождал вырезанную кампанию Red War на своём сервере, Sunrise — сборку Season of Arrivals, Golden Age переносил первую Destiny на ПК. Все три команды говорят, что решили сами; автор Sunrise назвал закрытие <a href="https://projectsunrise.dev/#:~:text=this%20is%20actually%20the%20best%20possible%20outcome">«на самом деле лучшим возможным исходом»</a>. В сентябре Bungie заявила, что не закончила с Destiny. <a href="https://80.lv/articles/3-major-destiny-preservation-projects-shut-down-after-meeting-with-bungie">80.lv</a></p>
+<h3>Armed Fantasia (вчера): преемник Wild Arms ищет нового издателя после отказа 505 Games</h3>
+<p>Wild Bunch Productions официально подтвердила, что 505 Games отказалась издавать игру.
+<strong>Вывод.</strong> Деньги с Kickstarter не страхуют от ухода издателя, а утечка раньше официального заявления бьёт по доверию спонсоров. Новости для спонсоров стоит держать наготове.
+<strong>Детали.</strong> Кампания собрала 2,35 млн долларов больше четырёх лет назад. Студия извинилась, что новость утекла раньше, и пишет, что <a href="https://wildbunchproductions.co.jp/eng/2026/12/11/an-update-on-armed-fantasia/#:~:text=actively%20exploring%20every%20possible%20avenue%20to%20move%20development%20forward">«изучает все возможные пути, чтобы продолжить разработку»</a>. Сценарист Акифуми Канэко объяснил молчание тем, что команде нужно было сверить факты со всеми сторонами. <a href="https://kotaku.com/somebody-please-save-the-spiritual-successor-to-wild-arms-2001007867">Kotaku</a></p>
+<hr />
+<ul>
+<li><strong>Unreal Engine 5.9 (10.12): ИИ-агенты в редакторе и сборка под браузер</strong> — Unreal MCP стартует вместе с редактором, Unreal Assistant запускает внутри него Claude Code, Codex, Cursor или OpenCode. Экспериментальная платформа Web работает на WebAssembly и WebGPU с мобильным рендерером. <a href="https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available">Epic Games</a></li>
+<li><strong>GitHub Copilot (10.12): агент пишет программу вместо цепочки вызовов</strong> — модель собирает короткую программу на JavaScript, которая сама вызывает инструменты, перебирает данные и возвращает только итог. Публичное превью для всех планов, по умолчанию выключено. <a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/">GitHub Changelog</a></li>
+<li><strong>Россия, «Игропром» (вчера): у организатора КРИ ушло руководство</strong> — по данным CNews, из компании ушли четыре директора, а у нового гендиректора Ивана Лозевского ИНН совпадает с ИНН человека, которого в 2018 году разыскивали по делу о мошенничестве. Сам Лозевский объясняет проблемы долгами после сентябрьской выставки. <a href="https://www.cnews.ru/news/top/2026-12-11_organizatora_videoigr_v">CNews</a></li>
+<li><strong>Россия, «Руссофт» (вчера): джунов не ищет ни одна компания из опроса</strong> — 72% софтверных компаний уже сокращали технических специалистов в 2026 году. Сеньоры нужны 39% компаний, мидлы — 16%, а 38% новые разработчики не нужны вообще. <a href="https://www.cnews.ru/news/line/2026-12-11_rossijskie_softvernye_kompanii">CNews</a></li>
+<li><strong>Hollow Knight: Silksong (вчера): бесплатное дополнение вернуло игру в топ Steam</strong> — после выхода Sea of Sorrow одновременный онлайн превысил 250 тысяч, почти половину пика на старте. <a href="https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/">PC Gamer</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">14 декабря стартует открытый плейтест «Войны миров: Сибирь» — годна ли игра, покажут первые отзывы. До 31 декабря решится, уцелеет ли Arkheron: Bonfire Studios пытается спасти игру до отключения серверов.</p>
+<p class="outro sign"><em>— Пётр Омонов</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

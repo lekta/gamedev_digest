@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-07" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 07.12.2026</title>
+<meta name="description" content="Valve сняла с эфира подбор напарников в Portal 2, а игроки говорят об уязвимости с удалённым запуском кода. Сигнал из Steam: страницы без минимальных системных требований больше не пропускают на…">
+<meta property="og:title" content="GameDev Digest — 07.12.2026">
+<meta property="og:description" content="Valve сняла с эфира подбор напарников в Portal 2, а игроки говорят об уязвимости с удалённым запуском кода. Сигнал из Steam: страницы без минимальных системных требований больше не пропускают на…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-07.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-07.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>Valve сняла с эфира подбор напарников в Portal 2, а игроки говорят об уязвимости с удалённым запуском кода. Сигнал из Steam: страницы без минимальных системных требований больше не пропускают на проверку. На линии Sumo Digital: ИИ используют почти все её команды программистов, но только с разрешения партнёров.</p>
+<h3>Portal 2 (вчера): Valve отключила подбор напарников, игроки подозревают уязвимость</h3>
+<p><img alt="Portal 2" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg" />
+Обновление Portal 2 выключило Find a Partner Online — поиск случайного напарника для кооператива.
+<strong>Вывод.</strong> Сетевой код старой игры остаётся точкой атаки на компьютеры игроков, даже когда поддержка давно закончилась. Если в вашей игре есть мультиплеер, решите заранее, кто будет закрывать в нём дыры через десять лет — или как его безопасно выключить.
+<strong>Детали.</strong> В <a href="https://store.steampowered.com/news/app/620/view/692027738464192437">патчноуте</a> — «исправления безопасности» и отключение поиска, причину Valve не назвала. Сообщество Portal 2 и Source предупреждает о взломе через удалённое выполнение кода и опасается за Team Fortress 2, обе Left 4 Dead и CS:GO, но подбор пока отключён только в Portal 2: <a href="https://kotaku.com/valve-has-shut-down-portal-2-co-op-matchmaking-2001005522#:~:text=Valve%20has%20disabled%20Portal%202%20co%2Dop%20matchmaking">«Valve отключила подбор кооператива Portal 2 в Steam»</a>.</p>
+<h3>Steam (сегодня): без минимальных системных требований игру не пропустят</h3>
+<p><img alt="Steam" src="https://img.3dmgame.com/uploads/images/news/20261207/1796631315_203077_jpg_r.jpg" />
+Valve сделала минимальные системные требования обязательными при проверке страницы игры перед релизом.
+<strong>Вывод.</strong> Требования для каждой поддерживаемой платформы надо заполнить до отправки страницы, иначе её вернут, а очередь проверки и так длинная. Для Unity-проекта это повод заранее прогнать сборку на слабом железе и честно записать результат.
+<strong>Детали.</strong> Раньше обязательной была только ОС, остальные поля можно было оставить пустыми; некоторые разработчики узнали о правиле, когда игра уже прошла проверку и ждала релиза. Отдельного анонса не было, но правило уже в документации Steamworks: <a href="https://partner.steamgames.com/doc/store/Review_Process#:~:text=We%20require%20each%20game%20to%20provide%20minimum%20system%20requirements">«Мы требуем, чтобы каждая игра указала минимальные системные требования для каждой поддерживаемой платформы»</a>. Там же — требование запускать игру через Steam хотя бы пять минут. По пересказу <a href="https://en.3dmgame.com/news/12827">3DM</a>.</p>
+<h3>Sumo Digital (сегодня): ИИ в коде — только с разрешения партнёров</h3>
+<p><img alt="Sumo Digital" src="https://storage.ghost.io/c/83/ae/83ae1391-311e-4ba5-a8ec-7a0ea72ef568/content/images/size/w1200/2026/12/Sumo.png" />
+Британская студия Sumo Digital рассказала, что пользуется Claude и другими генеративными ИИ, но только когда это разрешил партнёр.
+<strong>Вывод.</strong> В работе на подряде ИИ-ассистент становится пунктом договора с заказчиком. Если пишете код для чужой игры, выясните разрешение на ИИ до начала работы, а не после сдачи.
+<strong>Детали.</strong> У Sumo больше 700 сотрудников в Шеффилде, Ноттингеме, Лемингтон-Спа и Ньюкасле, студия принадлежит Tencent и работала над Gears of War, Sonic x Shadow и Forza Horizon. По словам компании, ИИ пользуются почти все её команды программистов. Подробности правил — в закрытой части материала. <a href="https://www.verticalslice.news/sumo-digital-is-using-claude-and-other-generative-ai-tools-but-only-with-permission-from-its-partners/">Vertical Slice</a></p>
+<hr />
+<ul>
+<li><strong>Закрытия студий (сегодня): больше 200 за четыре года</strong> — по подсчёту Амира Сатвата, в 2022–2026 годах закрылось 203 студии против 58 в 2017–2021-м, 89% — в Северной Америке и Европе. Средняя закрытая студия — 11 лет и 58 человек; прогноз сокращений на 2026 год Сатват поднял с 7500 до 14 666 человек. <a href="https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe">GamesIndustry.biz</a></li>
+<li><strong>Games Without AI (сегодня): фестиваль игр без ИИ обвинили в ИИ</strong> — в сторонней акции в Steam с 25 ноября по 6 декабря было около 100 инди-игр; организатора Dev Land Marketing обвинили в ИИ-картинках для рассылок и платных пакетах продвижения примерно от $100 до $500. Организатор признала, что делала обложки в Canva, соорганизаторы от фестиваля отстранились. <a href="https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493">Kotaku</a></li>
+<li><strong>Fortnite (сегодня): Тим Суини ответил на обвинения в ИИ-скинах</strong> — игроки заподозрили генеративный ИИ в скинах боевого пропуска и графике новой карты; Epic это не подтверждала. Суини ответил: <a href="https://www.dexerto.com/fortnite/epic-games-ceo-doubles-down-on-ai-use-after-fortnite-skin-backlash-3434430/#:~:text=Anything%20we%20can%20make%20better%20and%20faster%20with%20AI">«Всё, что мы можем сделать с ИИ лучше и быстрее, мы так и сделаем»</a>.</li>
+<li><strong>Россия, Comic Con «Игромир» (сегодня): 45 тысяч гостей и продолжение в 2027 году</strong> — фестиваль 3–6 декабря посетили 45 тысяч человек, участвовали больше 150 компаний. Из российских игр показали «Войну миров: Сибирь» с плейтестом с 14 декабря, балетный слэшер TSAREVNA. Age of Tales на 2027 год и «Сатурн. Наследие». <a href="https://www.igromania.ru/news/170488/comic-con-igromir-posetili-45-tyisyach-gostej/">Игромания</a></li>
+<li><strong>Россия, фальшивый Роскомнадзор (05.12): инди-разработчику потребовали уйти из России</strong> — автору Android-галереи пришло письмо с адреса на inbox.eu: убрать приложение из российских магазинов и заблокировать пользователей из России по SIM, почте, IP и VPN. Настоящие требования РКН приходят официально и магазинам приложений; автор считает письмо заходом на вымогательство. <a href="https://habr.com/ru/articles/1116412/">Хабр</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">В эфире 10 декабря — The Game Awards: Джефф Кили обещает показать новую технологию. До 12 декабря на линии торги за архив Game Informer на eBay.</p>
+<p class="outro sign"><em>— Игорь Потусторонний</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

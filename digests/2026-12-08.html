@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-08" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 08.12.2026</title>
+<meta name="description" content="Bonfire Studios Роба Пардо закрывается: смета не сошлась через десять дней после выхода Arkheron в ранний доступ. В Unity 7 завезли низкоуровневый API анимации на Burst. Rider 2026.3.1 одним кликом…">
+<meta property="og:title" content="GameDev Digest — 08.12.2026">
+<meta property="og:description" content="Bonfire Studios Роба Пардо закрывается: смета не сошлась через десять дней после выхода Arkheron в ранний доступ. В Unity 7 завезли низкоуровневый API анимации на Burst. Rider 2026.3.1 одним кликом…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-08.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-08.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>Bonfire Studios Роба Пардо закрывается: смета не сошлась через десять дней после выхода Arkheron в ранний доступ. В Unity 7 завезли низкоуровневый API анимации на Burst. Rider 2026.3.1 одним кликом ставит в Unity-проект всё хозяйство для ИИ-агентов.</p>
+<h3>Bonfire Studios (07.12): студия закрывается через 10 дней после запуска Arkheron</h3>
+<p><img alt="Arkheron" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333850/30aa0db1b4ee4eb19c72add82f8453f17053d309/header.jpg" />
+Студия бывшего креативного директора Blizzard Роба Пардо закрывается: командный PvP Arkheron вышел 27 ноября и не набрал игроков.
+<strong>Вывод.</strong> Хорошие отзывы в Steam не спасают, если об игре никто не знает: маркетинг надо закладывать в план наравне с разработкой.
+<strong>Детали.</strong> Студия признала: <a href="https://arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/#:~:text=much%20better%20at%20making%20games%20than%20we%20are%20at%20marketing%20them">«Мы явно гораздо лучше делаем игры, чем их продаём»</a>. Деньги кончились, серверы отключат 31 декабря, все покупки вернут, последнее обновление выйдет 9 декабря. По данным Kotaku, в студии было около 100 человек, игру делали около шести лет; в Steam ранний доступ, ещё Game Pass и PS5.</p>
+<h3>Unity 7 (сегодня): новый низкоуровневый API анимации на Burst</h3>
+<p>Unity открыла с 7000.0.0a23 низкоуровневый API анимации в пространстве имён <code>Unity.Animations</code>, совместимый с ECS.
+<strong>Вывод.</strong> Анимацию можно гонять из Burst-кода без Animator, но только из скриптов и пока не в продакшен; старые проекты работают как раньше.
+<strong>Детали.</strong> API поддерживает Transforms, Sprites и Properties, Unity обещает более чем двукратный прирост в тяжёлых сценах. Сотрудник Unity пишет, что <a href="https://discussions.unity.com/t/new-unity-animation-low-level-api-in-7-0/1743526#:~:text=Further%20updates%20are%20planned%20later%20in%207%2C%20including%20a%20swappable%20Animator%20backend">«дальнейшие обновления запланированы позже в 7, включая сменный бэкенд Animator»</a>. Отзывы о тестах просят оставлять в теме.</p>
+<h3>Rider 2026.3.1 (вчера): Unity-проект под ИИ-агентов в один клик</h3>
+<p>Rider при открытии Unity-проекта предлагает поставить Unity CLI, пакет Pipeline и навык <code>unity-cli</code> для ИИ-агентов.
+<strong>Вывод.</strong> Junie, Claude Code, Codex и Copilot CLI получают управление живым редактором без ручной настройки в каждом проекте.
+<strong>Детали.</strong> <a href="https://blog.jetbrains.com/dotnet/2026/12/07/rider-263-1/#:~:text=Controlling%20the%20Editor%20requires%20Unity%206.0%20LTS%20or%20later">«Для управления редактором нужна Unity 6.0 LTS или новее»</a>. MCP опционален — для агентов, которые плохо работают с командной строкой; Rider подключает сервер из Unity CLI, а не устаревший внутри редактора. Ещё в релизе: неблокирующее окно настроек, тесты в WSL Native (бета) и отказ от старого движка форматирования C# и Razor.</p>
+<hr />
+<ul>
+<li><strong>Cygames (07.12): все мобильные игры офлайн после взлома NHN Cloud</strong> — по данным NHN, атакующие вошли через уязвимость драйверов GPU Nvidia 29 ноября; Umamusume, Granblue Fantasy и другие игры ушли в самое долгое обслуживание в истории. Утечку данных не подтвердили, драйвер не назван. <a href="https://kotaku.com/nvidia-gpu-vulnerability-cygames-umamusume-pretty-derby-offline-hack-2001005694">Kotaku</a></li>
+<li><strong>Marvel's Iron Man (07.12): пометка об ИИ в Steam исчезла и вернулась</strong> — EA убрала со страницы игры раскрытие генеративного ИИ, а через несколько часов вернула слово в слово. Объяснить удаление в EA не смогли, текст назвали стандартным. <a href="https://aftermath.site/ea-iron-man-ai-disclosure-steam/">Aftermath</a></li>
+<li><strong>Rayman Legends Retold (07.12): разработчики спрятали послание против ИИ</strong> — комбинация в меню паузы с включённой озвучкой меню запускает «отладочную строку» о том, что без разработчиков игр нет, с подписью Shintaro. Ubisoft может убрать её патчем. <a href="https://www.videogameschronicle.com/news/without-devs-there-are-no-games-rayman-legends-retold-developers-hid-an-anti-ai-message-in-the-game/">VGC</a></li>
+<li><strong>WoW: Forever (07.12): удалённые таланты спрятали за экран, а не отключили</strong> — их сдвинули на 10 000 пикселей, и вызов API из макроса покупает талант, а сервер его принимает. Хрестоматийный пример: спрятать в UI — не значит проверить на сервере. <a href="https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/">PC Gamer</a></li>
+<li><strong>Россия: Playrix (08.12): штат хотят сократить до 700–900 человек</strong> — по данным MobileGamer.biz, четыре года назад в компании было около 4500 сотрудников, последняя волна сокращений прошла в октябре, среди причин — автоматизация через ИИ. Компания не комментирует. <a href="https://app2top.ru/news/smi-playrix-uzhe-neskol-ko-let-sokrashhaet-shtat-kompaniya-hochet-ostavit-menee-900-sotrudnikov-246149.html">App2Top</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">9 декабря Arkheron получит последнее обновление, а 31-го его серверы спишут. На 10 декабря по смете — The Game Awards с новой технологией, которую обещал Кили.</p>
+<p class="outro sign"><em>— Палыч</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

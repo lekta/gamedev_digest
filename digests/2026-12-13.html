@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-13" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 13.12.2026</title>
+<meta name="description" content="Зафиксировано: Fenris Creations, бывшая CCP Games, сообщила об утечке почт и имён персонажей игроков EVE Online. По смене передали GPT-6.3 Astra — новую модель OpenAI, она уже в Copilot для Visual…">
+<meta property="og:title" content="GameDev Digest — 13.12.2026">
+<meta property="og:description" content="Зафиксировано: Fenris Creations, бывшая CCP Games, сообщила об утечке почт и имён персонажей игроков EVE Online. По смене передали GPT-6.3 Astra — новую модель OpenAI, она уже в Copilot для Visual…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-13.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-13.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>Зафиксировано: Fenris Creations, бывшая CCP Games, сообщила об утечке почт и имён персонажей игроков EVE Online. По смене передали GPT-6.3 Astra — новую модель OpenAI, она уже в Copilot для Visual Studio и IDE JetBrains. Из России pypi.org отвечает лишь с одного адреса из четырёх, остальные три поглотило нечто, и pip ждёт до 46 секунд.</p>
+<h3>EVE Online (11.12): утечка связала аккаунты игроков с их персонажами</h3>
+<p><img alt="EVE Online" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg" />
+Fenris Creations сообщила, что посторонний через служебный ключ сервиса входа массово собрал данные аккаунтов.
+<strong>Вывод.</strong> Один внутренний ключ с широкими правами открыл всю базу аккаунтов. Служебные ключи стоит держать с минимальными правами и следить за аномальным объёмом запросов.
+<strong>Детали.</strong> Ключ получили 5 декабря, инцидент нашли 9-го и в тот же день закрыли. У большинства аккаунтов утекли почта, логин и имена персонажей, у части — полное имя и дата рождения; пароли, платёжные данные и имущество в игре не затронуты. Компания пишет, что <a href="https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026#:~:text=a%20third%20party%20obtained%20an%20internal%20credential%20for%20our%20login%20service">«третья сторона получила внутренний ключ нашего сервиса входа»</a>. Игроки опасаются, что теперь можно связать между собой персонажей одного владельца, включая шпионских. <a href="https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names">Eurogamer</a></p>
+<h3>GPT-6.3 Astra (11.12): новая модель OpenAI для агентного кода вышла в Copilot</h3>
+<p><img alt="GPT-6.3 Astra" src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" />
+OpenAI выпустила GPT-6.3 Astra, и в тот же день модель появилась в GitHub Copilot.
+<strong>Вывод.</strong> Модель доступна в Visual Studio, VS Code и IDE JetBrains, включая Rider, на тарифах Pro+, Max, Business и Enterprise. В Codex и API добавили режим Persistent: модель дольше работает над одним запросом, это полезно для крупных миграций кода.
+<strong>Детали.</strong> На Terminal-Bench 4.1 у модели 67,3%, на Vals AI Code Migration — рекордные 89,6%. Цены API не изменились: 8 долларов за миллион входных токенов и 40 за миллион выходных. GitHub пишет, что модель <a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/#:~:text=agentic%20coding%2C%20long%2Drunning%20tasks%2C%20and%20terminal%20work">«создана для агентного программирования, долгих задач и работы в терминале»</a>, а в ревью кода находит почти вдвое больше реальных проблем, чем GPT-6.1 Sol. <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></p>
+<h3>Россия, PyPI (сегодня): pip из России ждёт до 46 секунд — открыт один адрес из четырёх</h3>
+<p><img alt="PyPI из России" src="https://habrastorage.org/extt/86/a8/53/86a853f24685a196594a1718b4146aaa.jpg" />
+Из четырёх адресов pypi.org в сети Fastly из России отвечает только один, последний пропал 11 декабря.
+<strong>Вывод.</strong> Python-инструменты в сборке и CI замедляются молча, без ошибок pip. Для CI авторы советуют свой кэширующий прокси пакетов — devpi, Nexus или Artifactory — либо короткий таймаут <code>pip config set global.timeout 3</code>.
+<strong>Детали.</strong> По замерам RIPE Atlas рабочий адрес открывается у 99 домашних зондов из 100, остальные три — лишь у 5. <code>pip download requests</code> на 73 КБ шёл из российского дата-центра 16–46 секунд, из Финляндии — около секунды. Причину авторы не называют. <a href="https://habr.com/ru/companies/redatlas/articles/1119566/">Хабр</a></p>
+<hr />
+<ul>
+<li><strong>GZDoom (12.12): репозиторий ушёл в архив через год после раскола из-за ИИ-кода</strong> — осенью 2025 года создатель порта Graf Zahl влил коммиты, которые участники назвали написанными ИИ, и сообщество ушло в форк UZDoom. Теперь, по пересказу PC Gamer, оригинальный репозиторий на GitHub переведён в архив. <a href="https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/">PC Gamer</a></li>
+<li><strong>Moon Active (11.12): разработчик Coin Master сокращает около 200 человек</strong> — это около 10% штата и третья волна сокращений за год, всего около 365 мест. Компания называет это перестройкой структуры. <a href="https://www.calcalistech.com/ctechnews/article/3k4g03qhm">Calcalist</a></li>
+<li><strong>IO Interactive Barcelona (11.12): сотрудники создали профсоюзную секцию</strong> — студия работает над Hitman World of Assassination и 007 First Light, секция вошла в профсоюз CGT. Ранее в 2026 году IOI сокращала людей и закрыла офис в Стамбуле. <a href="https://www.verticalslice.news/ioi-barcelona-workers-form-union-section-to-guarantee-their-rights-in-a-tempestuous-industry/">Vertical Slice</a></li>
+<li><strong>Россия, Google (11.12): агентство отбилось от иска банкротной «дочки» Google на 700 млн рублей</strong> — ООО «Гугл» требовало долг за рекламу, но проиграло во всех трёх инстанциях. Решение может стать прецедентом: управляющий подал около 70 похожих исков к участникам рынка. <a href="https://www.cnews.ru/news/top/2026-12-11_rossijskie_reklamshchiki_vpervye">CNews</a></li>
+<li><strong>Armored Core VI (сегодня): стримерша 799 дней подряд побеждала одного босса</strong> — Lilie каждый день уничтожала Balteus, часто на новых мехах, и остановилась после анонса Armored Core Prisoner's Vigil на The Game Awards. <a href="https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/">PC Gamer</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">По журналу на 14 декабря стоит открытый плейтест «Войны миров: Сибирь». С 28 декабря форум War Thunder сдают в режим только для чтения.</p>
+<p class="outro sign"><em>— Ником Дарков</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

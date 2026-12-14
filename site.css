@@ -1,0 +1,84 @@
+/* Стили сайта GameDev Digest. Подключаются из scripts/page.template.html. */
+:root {
+  --bg: #12141a; --fg: #d8dce6; --muted: #8a92a6;
+  --accent: #6ea8fe; --card: #1a1d26; --border: #2a2e3d;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #fafafa; --fg: #23262f; --muted: #6b7280; --accent: #1d63d8; --card: #fff; --border: #e5e7eb; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 760px; margin: 0 auto; padding: 24px 20px 60px; }
+header { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
+header img { width: 28px; height: 28px; border-radius: 7px; }
+header h1 { font-size: 22px; margin: 0; }
+header a.home { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
+header .sub { color: var(--muted); font-size: 14px; }
+/* Переключатель выпусков: « + 10 дат + » — сетка из 12 равных ячеек, на узких экранах 6×2 */
+nav { margin: 12px 0 24px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; }
+nav button {
+  background: var(--card); color: var(--fg); border: 1px solid var(--border);
+  border-radius: 8px; padding: 4px 0; font-size: 13px; cursor: pointer;
+  min-width: 0; white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums;
+}
+nav button.active { border-color: var(--accent); color: var(--accent); }
+nav button.read { opacity: .5; }                                   /* дочитан до конца */
+nav button.last { box-shadow: inset 0 -3px 0 var(--accent); opacity: 1; } /* начат и не дочитан */
+nav button.pg { font-weight: bold; }
+nav button.pg:last-child { grid-column: -2 / -1; } /* «»» всегда в последней ячейке, даже если дат меньше 10 */
+nav button:disabled { opacity: .35; cursor: default; }
+@media (max-width: 600px) {
+  nav { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+#digest { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 8px 28px 20px; }
+#digest h1 { font-size: 24px; } #digest h2 { font-size: 19px; margin-top: 28px; }
+#digest h3 { font-size: 16px; }
+#digest a { color: var(--accent); text-decoration: none; }
+#digest a:hover { text-decoration: underline; }
+#digest hr { border: 0; border-top: 1px solid var(--border); }
+#digest code { background: var(--bg); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+#digest img { display: block; width: 100%; max-height: 220px; object-fit: cover; border-radius: 10px; margin: 12px 0 6px; }
+#digest .outro { color: var(--muted); font-size: 13.5px; }
+#digest h2.outro { font-size: 14px; margin-top: 24px; }
+#digest .sign { text-align: right; }
+#status { color: var(--muted); padding: 24px 0; }
+footer { margin-top: 28px; color: var(--muted); font-size: 13px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+footer button {
+  background: none; color: var(--muted); border: 1px solid var(--border);
+  border-radius: 8px; padding: 3px 10px; font-size: 13px; cursor: pointer;
+}
+footer button:hover { color: var(--accent); border-color: var(--accent); }
+footer a.rss { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted); }
+footer a.rss:hover { color: var(--accent); border-color: var(--accent); }
+footer #topBtn { margin-left: auto; }
+dialog#about {
+  max-width: 560px; padding: 24px 28px; font-size: 14.5px; line-height: 1.6;
+  background: var(--card); color: var(--fg); border: 1px solid var(--border); border-radius: 14px;
+}
+dialog#about::backdrop { background: rgba(0,0,0,.55); }
+dialog#about h2 { margin-top: 0; font-size: 18px; }
+dialog#about a { color: var(--accent); }
+dialog#about .close { float: right; background: none; border: 0; color: var(--muted); font-size: 20px; cursor: pointer; }
+.votes { display: flex; gap: 8px; margin: 2px 0 22px; }
+.votes .v {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--bg); color: var(--muted);
+  border: 1px solid var(--border); border-radius: 8px;
+  padding: 3px 11px; font-size: 14px; line-height: 1; cursor: pointer;
+  transition: border-color .15s, color .15s;
+}
+.votes .v:hover { border-color: var(--accent); color: var(--fg); }
+.votes .v .n { font-variant-numeric: tabular-nums; min-width: 8px; text-align: left; }
+.votes .like.on { color: #3fb950; border-color: #3fb950; }
+.votes .dislike.on { color: #e5534b; border-color: #e5534b; }
+#digest p:has(+ .votes) { margin-bottom: 3px; } /* прижать оценку к тексту новости «Главное» */
+#digest li .votes { margin-bottom: 14px; }       /* в диагональных пунктах отступ чуть меньше */
+#status:empty { display: none; }                 /* пустой статус не оставляет дыру над выпуском */
+html.arch #digest { display: none; }             /* на главной открыт архивный #дата — запечённый выпуск не показываем */
+@media (max-width: 600px) {                      /* цели для пальца крупнее; блок стоит в конце, чтобы перебить базовые правила */
+  nav button { padding: 9px 0; }
+  .votes .v { padding: 8px 14px; }
+}

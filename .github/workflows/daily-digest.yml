@@ -104,7 +104,7 @@ jobs:
       # или записав файл-заглушку и оборвав ход (так пропал выпуск 30.08.2026: 160 байт с пометкой
       # «ЧЕРНОВИК», прогон зелёный, заглушка уехала в фид). Проверка `-s` такое пропускает, поэтому
       # смотрим не факт существования файла, а его содержимое. Провал здесь останавливает и сборку
-      # фида, и коммит: у следующих шагов условие без status-функции, значит действует неявный
+      # страниц и фида, и коммит: у следующих шагов условие без status-функции, значит действует неявный
       # success() — черновик до репозитория не доедет.
       - name: Проверить, что выпуск записан
         if: steps.guard.outputs.skip != 'true'
@@ -145,7 +145,7 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
         run: python3 scripts/trim_memory.py
 
-      - name: Собрать RSS-фид
+      - name: Собрать страницы и RSS-фид
         if: steps.guard.outputs.skip != 'true'
         run: |
           pip install --quiet markdown
@@ -158,6 +158,6 @@ jobs:
         run: |
           git config user.name "digest-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add digests memory feed.xml
+          git add digests memory feed.xml index.html
           git diff --cached --quiet || git commit -m "Выпуск $(TZ=Europe/Moscow date +%F)"
           git push "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" HEAD:master

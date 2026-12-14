@@ -1,97 +1,34 @@
 <!DOCTYPE html>
-<html lang="ru">
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-13" data-root="" data-home="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GameDev Digest</title>
+<title>GameDev Digest — 13.12.2026</title>
+<meta name="description" content="Зафиксировано: Fenris Creations, бывшая CCP Games, сообщила об утечке почт и имён персонажей игроков EVE Online. По смене передали GPT-6.3 Astra — новую модель OpenAI, она уже в Copilot для Visual…">
+<meta property="og:title" content="GameDev Digest — 13.12.2026">
+<meta property="og:description" content="Зафиксировано: Fenris Creations, бывшая CCP Games, сообщила об утечке почт и имён персонажей игроков EVE Online. По смене передали GPT-6.3 Astra — новую модель OpenAI, она уже в Copilot для Visual…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/">
 <link rel="icon" type="image/png" href="res/favicon.png">
-<meta property="og:title" content="GameDev Digest">
-<meta property="og:description" content="Ежедневная сводка новостей геймдева для Unity/C#-разработчика: движок, язык, инженерные кейсы студий — коротко и по делу, на русском.">
-<meta name="description" content="Ежедневная сводка новостей геймдева для Unity/C#-разработчика: движок, язык, инженерные кейсы студий — коротко и по делу, на русском.">
 <link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
-<style>
-  :root {
-    --bg: #12141a; --fg: #d8dce6; --muted: #8a92a6;
-    --accent: #6ea8fe; --card: #1a1d26; --border: #2a2e3d;
-  }
-  @media (prefers-color-scheme: light) {
-    :root { --bg: #fafafa; --fg: #23262f; --muted: #6b7280; --accent: #1d63d8; --card: #fff; --border: #e5e7eb; }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--fg);
-    font: 16px/1.6 "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 20px 60px; }
-  header { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
-  header img { width: 28px; height: 28px; border-radius: 7px; }
-  header h1 { font-size: 22px; margin: 0; }
-  header a.home { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
-  header .sub { color: var(--muted); font-size: 14px; }
-  /* Переключатель выпусков: « + 10 дат + » — сетка из 12 равных ячеек, на узких экранах 6×2 */
-  nav { margin: 12px 0 24px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; }
-  nav button {
-    background: var(--card); color: var(--fg); border: 1px solid var(--border);
-    border-radius: 8px; padding: 4px 0; font-size: 13px; cursor: pointer;
-    min-width: 0; white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums;
-  }
-  nav button.active { border-color: var(--accent); color: var(--accent); }
-  nav button.read { opacity: .5; }                                   /* дочитан до конца */
-  nav button.last { box-shadow: inset 0 -3px 0 var(--accent); opacity: 1; } /* начат и не дочитан */
-  nav button.pg { font-weight: bold; }
-  nav button.pg:last-child { grid-column: -2 / -1; } /* «»» всегда в последней ячейке, даже если дат меньше 10 */
-  nav button:disabled { opacity: .35; cursor: default; }
-  @media (max-width: 600px) {
-    nav { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-  }
-  #digest { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 8px 28px 20px; }
-  #digest h1 { font-size: 24px; } #digest h2 { font-size: 19px; margin-top: 28px; }
-  #digest h3 { font-size: 16px; }
-  #digest a { color: var(--accent); text-decoration: none; }
-  #digest a:hover { text-decoration: underline; }
-  #digest hr { border: 0; border-top: 1px solid var(--border); }
-  #digest code { background: var(--bg); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
-  #digest img { display: block; width: 100%; max-height: 220px; object-fit: cover; border-radius: 10px; margin: 12px 0 6px; }
-  #digest .outro { color: var(--muted); font-size: 13.5px; }
-  #digest h2.outro { font-size: 14px; margin-top: 24px; }
-  #digest .sign { text-align: right; }
-  #status { color: var(--muted); padding: 24px 0; }
-  footer { margin-top: 28px; color: var(--muted); font-size: 13px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
-  footer button {
-    background: none; color: var(--muted); border: 1px solid var(--border);
-    border-radius: 8px; padding: 3px 10px; font-size: 13px; cursor: pointer;
-  }
-  footer button:hover { color: var(--accent); border-color: var(--accent); }
-  footer a.rss { color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--muted); }
-  footer a.rss:hover { color: var(--accent); border-color: var(--accent); }
-  footer #topBtn { margin-left: auto; }
-  dialog#about {
-    max-width: 560px; padding: 24px 28px; font-size: 14.5px; line-height: 1.6;
-    background: var(--card); color: var(--fg); border: 1px solid var(--border); border-radius: 14px;
-  }
-  dialog#about::backdrop { background: rgba(0,0,0,.55); }
-  dialog#about h2 { margin-top: 0; font-size: 18px; }
-  dialog#about a { color: var(--accent); }
-  dialog#about .close { float: right; background: none; border: 0; color: var(--muted); font-size: 20px; cursor: pointer; }
-  .votes { display: flex; gap: 8px; margin: 2px 0 22px; }
-  .votes .v {
-    display: inline-flex; align-items: center; gap: 6px;
-    background: var(--bg); color: var(--muted);
-    border: 1px solid var(--border); border-radius: 8px;
-    padding: 3px 11px; font-size: 14px; line-height: 1; cursor: pointer;
-    transition: border-color .15s, color .15s;
-  }
-  .votes .v:hover { border-color: var(--accent); color: var(--fg); }
-  .votes .v .n { font-variant-numeric: tabular-nums; min-width: 8px; text-align: left; }
-  .votes .like.on { color: #3fb950; border-color: #3fb950; }
-  .votes .dislike.on { color: #e5534b; border-color: #e5534b; }
-  #digest p:has(+ .votes) { margin-bottom: 3px; } /* прижать оценку к тексту новости «Главное» */
-  #digest li .votes { margin-bottom: 14px; }       /* в диагональных пунктах отступ чуть меньше */
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
@@ -103,8 +40,36 @@
     </a>
   </header>
   <nav id="issues"></nav>
-  <div id="status">Загружаю последний выпуск…</div>
-  <article id="digest"></article>
+  <div id="status"></div>
+  <article id="digest">
+<p>Зафиксировано: Fenris Creations, бывшая CCP Games, сообщила об утечке почт и имён персонажей игроков EVE Online. По смене передали GPT-6.3 Astra — новую модель OpenAI, она уже в Copilot для Visual Studio и IDE JetBrains. Из России pypi.org отвечает лишь с одного адреса из четырёх, остальные три поглотило нечто, и pip ждёт до 46 секунд.</p>
+<h3>EVE Online (11.12): утечка связала аккаунты игроков с их персонажами</h3>
+<p><img alt="EVE Online" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8500/fed1ea9b01dd6564101518a5201740fb44929fb4/header.jpg" />
+Fenris Creations сообщила, что посторонний через служебный ключ сервиса входа массово собрал данные аккаунтов.
+<strong>Вывод.</strong> Один внутренний ключ с широкими правами открыл всю базу аккаунтов. Служебные ключи стоит держать с минимальными правами и следить за аномальным объёмом запросов.
+<strong>Детали.</strong> Ключ получили 5 декабря, инцидент нашли 9-го и в тот же день закрыли. У большинства аккаунтов утекли почта, логин и имена персонажей, у части — полное имя и дата рождения; пароли, платёжные данные и имущество в игре не затронуты. Компания пишет, что <a href="https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026#:~:text=a%20third%20party%20obtained%20an%20internal%20credential%20for%20our%20login%20service">«третья сторона получила внутренний ключ нашего сервиса входа»</a>. Игроки опасаются, что теперь можно связать между собой персонажей одного владельца, включая шпионских. <a href="https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names">Eurogamer</a></p>
+<h3>GPT-6.3 Astra (11.12): новая модель OpenAI для агентного кода вышла в Copilot</h3>
+<p><img alt="GPT-6.3 Astra" src="https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg" />
+OpenAI выпустила GPT-6.3 Astra, и в тот же день модель появилась в GitHub Copilot.
+<strong>Вывод.</strong> Модель доступна в Visual Studio, VS Code и IDE JetBrains, включая Rider, на тарифах Pro+, Max, Business и Enterprise. В Codex и API добавили режим Persistent: модель дольше работает над одним запросом, это полезно для крупных миграций кода.
+<strong>Детали.</strong> На Terminal-Bench 4.1 у модели 67,3%, на Vals AI Code Migration — рекордные 89,6%. Цены API не изменились: 8 долларов за миллион входных токенов и 40 за миллион выходных. GitHub пишет, что модель <a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/#:~:text=agentic%20coding%2C%20long%2Drunning%20tasks%2C%20and%20terminal%20work">«создана для агентного программирования, долгих задач и работы в терминале»</a>, а в ревью кода находит почти вдвое больше реальных проблем, чем GPT-6.1 Sol. <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></p>
+<h3>Россия, PyPI (сегодня): pip из России ждёт до 46 секунд — открыт один адрес из четырёх</h3>
+<p><img alt="PyPI из России" src="https://habrastorage.org/extt/86/a8/53/86a853f24685a196594a1718b4146aaa.jpg" />
+Из четырёх адресов pypi.org в сети Fastly из России отвечает только один, последний пропал 11 декабря.
+<strong>Вывод.</strong> Python-инструменты в сборке и CI замедляются молча, без ошибок pip. Для CI авторы советуют свой кэширующий прокси пакетов — devpi, Nexus или Artifactory — либо короткий таймаут <code>pip config set global.timeout 3</code>.
+<strong>Детали.</strong> По замерам RIPE Atlas рабочий адрес открывается у 99 домашних зондов из 100, остальные три — лишь у 5. <code>pip download requests</code> на 73 КБ шёл из российского дата-центра 16–46 секунд, из Финляндии — около секунды. Причину авторы не называют. <a href="https://habr.com/ru/companies/redatlas/articles/1119566/">Хабр</a></p>
+<hr />
+<ul>
+<li><strong>GZDoom (12.12): репозиторий ушёл в архив через год после раскола из-за ИИ-кода</strong> — осенью 2025 года создатель порта Graf Zahl влил коммиты, которые участники назвали написанными ИИ, и сообщество ушло в форк UZDoom. Теперь, по пересказу PC Gamer, оригинальный репозиторий на GitHub переведён в архив. <a href="https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/">PC Gamer</a></li>
+<li><strong>Moon Active (11.12): разработчик Coin Master сокращает около 200 человек</strong> — это около 10% штата и третья волна сокращений за год, всего около 365 мест. Компания называет это перестройкой структуры. <a href="https://www.calcalistech.com/ctechnews/article/3k4g03qhm">Calcalist</a></li>
+<li><strong>IO Interactive Barcelona (11.12): сотрудники создали профсоюзную секцию</strong> — студия работает над Hitman World of Assassination и 007 First Light, секция вошла в профсоюз CGT. Ранее в 2026 году IOI сокращала людей и закрыла офис в Стамбуле. <a href="https://www.verticalslice.news/ioi-barcelona-workers-form-union-section-to-guarantee-their-rights-in-a-tempestuous-industry/">Vertical Slice</a></li>
+<li><strong>Россия, Google (11.12): агентство отбилось от иска банкротной «дочки» Google на 700 млн рублей</strong> — ООО «Гугл» требовало долг за рекламу, но проиграло во всех трёх инстанциях. Решение может стать прецедентом: управляющий подал около 70 похожих исков к участникам рынка. <a href="https://www.cnews.ru/news/top/2026-12-11_rossijskie_reklamshchiki_vpervye">CNews</a></li>
+<li><strong>Armored Core VI (сегодня): стримерша 799 дней подряд побеждала одного босса</strong> — Lilie каждый день уничтожала Balteus, часто на новых мехах, и остановилась после анонса Armored Core Prisoner's Vigil на The Game Awards. <a href="https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/">PC Gamer</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">По журналу на 14 декабря стоит открытый плейтест «Войны миров: Сибирь». С 28 декабря форум War Thunder сдают в режим только для чтения.</p>
+<p class="outro sign"><em>— Ником Дарков</em></p>
+</article>
   <footer>
     <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
     <button id="aboutBtn" type="button">О проекте</button>
@@ -122,292 +87,6 @@
     <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="feed.xml">RSS</a>.</p>
   </dialog>
 </div>
-<script>
-const REPO = "lekta/gamedev_digest";
-const BRANCH = "master";
-const SHOWN = 10; // сколько последних выпусков в переключателе
-const VOTE_API = "https://likes-api.zopa.workers.dev"; // API лайков/дизлайков
-
-// Короткий стабильный хеш заголовка (djb2) → id новости "дата_хеш".
-// Переживает перестановку новостей; меняется, только если переписать сам заголовок.
-function voteId(date, headline) {
-  let h = 5381;
-  const s = headline.trim();
-  for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
-  return date + "_" + h.toString(36);
-}
-
-// Вешает 👍/👎 со счётчиками под каждую новость выпуска: и «Главное» (h3), и «по диагонали» (пункты списка).
-async function attachVotes(date) {
-  const digest = document.getElementById("digest");
-  const bars = {};
-  const paint = (id, likes, dislikes, my) => {
-    const b = bars[id];
-    if (!b) return;
-    b.like.querySelector(".n").textContent = likes;
-    b.dislike.querySelector(".n").textContent = dislikes;
-    b.like.classList.toggle("on", my === 1);
-    b.dislike.classList.toggle("on", my === -1);
-  };
-
-  const addBar = (headline, place) => {
-    const id = voteId(date, headline);
-    const bar = document.createElement("div");
-    bar.className = "votes";
-    bar.innerHTML =
-      '<button class="v like" type="button"><span class="ic">👍</span><span class="n">0</span></button>' +
-      '<button class="v dislike" type="button"><span class="ic">👎</span><span class="n">0</span></button>';
-    place(bar);
-    const like = bar.querySelector(".like"), dislike = bar.querySelector(".dislike");
-    bars[id] = { like, dislike };
-    const vote = async value => {
-      try {
-        const r = await fetch(VOTE_API + "/vote", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ itemId: id, value })
-        });
-        if (!r.ok) return;
-        const d = await r.json();
-        paint(id, d.likes, d.dislikes, d.my);
-      } catch {}
-    };
-    like.onclick = () => vote(1);
-    dislike.onclick = () => vote(-1);
-  };
-
-  // «Главное» — заголовки h3: бар в конец блока, перед следующим заголовком/разделителем
-  digest.querySelectorAll("h3").forEach(h => {
-    addBar(h.textContent, bar => {
-      let stop = null;
-      for (let el = h.nextElementSibling; el; el = el.nextElementSibling) {
-        if (el.tagName === "H3" || el.tagName === "H2" || el.tagName === "HR") { stop = el; break; }
-      }
-      stop ? digest.insertBefore(bar, stop) : digest.appendChild(bar);
-    });
-  });
-
-  // «По диагонали» — пункты верхнего списка: заголовок в жирном, бар внутрь пункта.
-  // Списки ДО разделителя <hr> — это части блоков «Главного» (буллеты внутри новости),
-  // они не отдельные новости и оценку не получают: у главного блока свой бар от h3.
-  const hr = digest.querySelector(":scope > hr");
-  digest.querySelectorAll(":scope > ul > li").forEach(li => {
-    if (hr && (hr.compareDocumentPosition(li.parentElement) & Node.DOCUMENT_POSITION_PRECEDING)) return;
-    const headline = (li.querySelector("strong") || li).textContent;
-    addBar(headline, bar => li.appendChild(bar));
-  });
-
-  if (!Object.keys(bars).length) return;
-
-  // подтянуть текущие счётчики и мой голос одним запросом на весь выпуск
-  try {
-    const r = await fetch(VOTE_API + "/counts?date=" + date, { cache: "no-store" });
-    if (!r.ok) return;
-    const d = await r.json();
-    for (const id in bars) {
-      const it = d.items[id] || { likes: 0, dislikes: 0, my: 0 };
-      paint(id, it.likes, it.dislikes, it.my);
-    }
-  } catch {}
-}
-
-// fetch с таймаутом: на слабой мобильной сети запрос может повиснуть навсегда,
-// и страница вечно «загружает» без ошибки
-async function fetchT(url, opts = {}, ms = 10000) {
-  const ctl = new AbortController();
-  const t = setTimeout(() => ctl.abort(), ms);
-  try { return await fetch(url, { ...opts, signal: ctl.signal }); }
-  catch (e) { throw new Error(e.name === "AbortError" ? "таймаут " + url : e.message); }
-  finally { clearTimeout(t); }
-}
-
-const RAW = `https://raw.githubusercontent.com/${REPO}/${BRANCH}/digests/`;
-
-// Список выпусков: сначала digests/index.json со своего домена (собирает build_feed.py),
-// запасной путь — GitHub API (лимит 60/час на IP, на мобильном операторе легко выбить)
-async function listIssues() {
-  try {
-    const r = await fetchT("digests/index.json", { cache: "no-store" });
-    if (!r.ok) throw new Error();
-    const dates = await r.json();
-    if (!Array.isArray(dates) || !dates.length) throw new Error();
-    return dates.map(d => ({ name: d + ".md", download_url: RAW + d + ".md" }));
-  } catch {
-    const r = await fetchT(`https://api.github.com/repos/${REPO}/contents/digests?ref=${BRANCH}`);
-    if (!r.ok) throw new Error("GitHub API: " + r.status);
-    return r.json();
-  }
-}
-
-async function main() {
-  const status = document.getElementById("status");
-  try {
-    const files = (await listIssues())
-      .filter(f => /^\d{4}-\d{2}-\d{2}\.md$/.test(f.name))
-      .sort((a, b) => b.name.localeCompare(a.name));
-    if (!files.length) throw new Error("В digests/ пока нет выпусков");
-
-    const nav = document.getElementById("issues");
-    const digest = document.getElementById("digest");
-
-    // Память чтения: на каком месте остановился в каждом выпуске и какие выпуски дочитаны.
-    // localStorage — данные не покидают браузер, на сервер ничего не уходит, cookies нет.
-    // Нужна потому, что мобильный Chrome выгружает вкладку и при возврате грузит страницу с нуля.
-    const mem = {
-      get(k, d) { try { const v = localStorage.getItem("gd_" + k); return v ? JSON.parse(v) : d; } catch { return d; } },
-      set(k, v) { try { localStorage.setItem("gd_" + k, JSON.stringify(v)); } catch {} }
-    };
-    if ("scrollRestoration" in history) history.scrollRestoration = "manual"; // место восстанавливаем сами
-    let ready = false;      // выпуск отрисован и место восстановлено — можно запоминать прокрутку
-    let touched = false;    // читатель уже сам двигал страницу после загрузки выпуска
-    const dateOf = f => f.name.replace(".md", "");
-
-    // Место = номер верхнего видимого блока выпуска + сколько пикселей от него уже прокручено.
-    // Пиксели от начала страницы не годятся: картинки и кнопки оценок догружаются и сдвигают текст.
-    function savePos() {
-      if (!ready || !current) return;
-      const date = dateOf(current), pos = mem.get("pos", {});
-      const box = digest.getBoundingClientRect();
-      if (box.bottom < innerHeight + 60) {            // дочитал до конца
-        const read = mem.get("read", []);
-        if (!read.includes(date)) { read.push(date); mem.set("read", read.sort().slice(-120)); }
-        delete pos[date];
-      } else if (box.top > -40) {
-        return;                                       // у шапки (например, пришёл переключить выпуск) — прежнее место не трогаем
-      } else {
-        const kids = digest.children;
-        let i = 0;
-        while (i < kids.length - 1 && kids[i].getBoundingClientRect().bottom <= 0) i++;
-        pos[date] = [i, Math.round(-kids[i].getBoundingClientRect().top)];
-      }
-      const keep = Object.keys(pos).sort().slice(-30);
-      mem.set("pos", Object.fromEntries(keep.map(k => [k, pos[k]])));
-      markNav();
-    }
-    function restorePos() {
-      const p = mem.get("pos", {})[dateOf(current)];
-      const el = p && digest.children[p[0]];
-      if (el) window.scrollTo(0, window.scrollY + el.getBoundingClientRect().top + p[1]);
-    }
-    // Отметки в переключателе: дочитанные приглушены, начатые и недочитанные подчёркнуты
-    function markNav() {
-      const read = mem.get("read", []), pos = mem.get("pos", {});
-      nav.querySelectorAll("button[data-date]").forEach(b => {
-        b.classList.toggle("read", read.includes(b.dataset.date));
-        b.classList.toggle("last", b.dataset.date in pos);
-      });
-    }
-    let saveTimer = 0;
-    window.addEventListener("scroll", () => { clearTimeout(saveTimer); saveTimer = setTimeout(savePos, 250); }, { passive: true });
-    document.addEventListener("visibilitychange", () => { if (document.hidden) savePos(); });
-    window.addEventListener("pagehide", savePos);
-    ["touchstart", "wheel", "keydown", "mousedown"].forEach(ev =>
-      window.addEventListener(ev, () => { touched = true; }, { passive: true }));
-    let offset = 0;        // с какого выпуска (от самого свежего) начинается окно кнопок
-    let current = null;    // открытый выпуск
-
-    // Дата в адресе (#2026-09-12) — только для архивных выпусков; последний открывается по чистому адресу.
-    // Так «главная» не залипает на дате: ни вкладка, ни ярлык на экране телефона не запоминают старый #хеш.
-    const byHash = () => files.find(f => f.name === location.hash.slice(1) + ".md") || files[0];
-    window.addEventListener("hashchange", () => { const f = byHash(); if (f !== current) show(f); });
-
-    // Клик по логотипу/названию — к последнему выпуску без перезагрузки
-    document.getElementById("home").onclick = e => {
-      e.preventDefault();
-      show(files[0]);
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    };
-
-    // Окно из SHOWN дат (свежие слева) + ««» — на 10 свежее, «»» — на 10 старше
-    function renderNav() {
-      nav.innerHTML = "";
-      const newer = document.createElement("button");
-      newer.className = "pg"; newer.textContent = "«"; newer.title = "На 10 выпусков свежее";
-      newer.disabled = offset === 0;
-      newer.onclick = () => { offset = Math.max(0, offset - SHOWN); renderNav(); };
-      const older = document.createElement("button");
-      older.className = "pg"; older.textContent = "»"; older.title = "На 10 выпусков старше";
-      older.disabled = offset + SHOWN >= files.length;
-      older.onclick = () => { offset += SHOWN; renderNav(); };
-      nav.appendChild(newer);
-      files.slice(offset, offset + SHOWN).forEach(f => {
-        const b = document.createElement("button");
-        const [y, m, d] = f.name.replace(".md", "").split("-");
-        b.textContent = `${d}.${m}`;
-        b.title = f.name;
-        b.dataset.date = dateOf(f);
-        if (f === current) b.classList.add("active");
-        b.onclick = () => show(f);
-        nav.appendChild(b);
-      });
-      nav.appendChild(older);
-      markNav();
-    }
-    show(byHash());
-
-    async function show(file) {
-      const date = file.name.replace(".md", "");
-      // Адрес = текущий выпуск. replaceState, а не pushState: в истории вкладки одна запись,
-      // и мобильный Chrome при восстановлении/перезапуске не может вернуть «застрявшую» дату.
-      const hash = file === files[0] ? "" : "#" + date;
-      if (location.hash !== hash)
-        history.replaceState(null, "", location.pathname + location.search + hash);
-      savePos();           // место в выпуске, с которого уходим
-      ready = false; touched = false;
-      current = file;
-      offset = Math.floor(files.indexOf(file) / SHOWN) * SHOWN; // окно кнопок — туда, где открытая дата
-      renderNav();
-      status.textContent = "Загружаю " + file.name + "…";
-      let md;
-      try { // сначала относительный путь (на Pages — тот же сайт, всегда свежее)
-        const r = await fetchT("digests/" + file.name, { cache: "no-store" });
-        if (!r.ok) throw new Error();
-        md = await r.text();
-      } catch { // локальный file:// или сбой — забрать с GitHub напрямую
-        try {
-          md = await (await fetchT(file.download_url)).text();
-        } catch (e) {
-          status.textContent = "Не получилось загрузить " + file.name + ": " + e.message;
-          return;
-        }
-      }
-      if (file !== current) return; // пока грузился этот выпуск, открыли другой
-      digest.innerHTML = marked.parse(md);
-      // Картинок в выпуске 1–3, грузим сразу: ленивая догрузка сдвигала бы текст после восстановления места.
-      // Пока читатель сам не тронул страницу — после каждой картинки возвращаем его на сохранённое место.
-      const settle = () => { if (!touched && file === current) restorePos(); };
-      digest.querySelectorAll("img").forEach(img => {
-        img.onload = settle;
-        img.onerror = () => { img.remove(); settle(); }; // не загрузилась — тихо убрать, без битых квадратов
-      });
-      // Финал — всё после второго разделителя; в старых выпусках — от заголовка «На горизонте» / «На разбор дальше».
-      // Его приглушаем, а подпись ведущего (последний абзац из одного курсива) уводим вправо.
-      const hrs = digest.querySelectorAll(":scope > hr");
-      const hz = hrs.length > 1 ? hrs[hrs.length - 1]
-        : [...digest.querySelectorAll("h2")].find(h => /горизонте|разбор/i.test(h.textContent));
-      for (let el = hz; el; el = el.nextElementSibling) el.classList.add("outro");
-      const sign = digest.lastElementChild;
-      if (sign && sign.tagName === "P" && sign.children.length === 1 && sign.firstElementChild.tagName === "EM"
-          && sign.textContent.trim() === sign.firstElementChild.textContent.trim()) sign.classList.add("sign");
-      attachVotes(date);
-      status.textContent = "";
-      restorePos();
-      ready = true;
-      markNav();
-    }
-  } catch (e) {
-    status.textContent = "Не получилось загрузить выпуск: " + e.message;
-  }
-}
-main();
-
-document.getElementById("year").textContent = new Date().getFullYear();
-document.getElementById("topBtn").onclick = () =>
-  document.getElementById("issues").scrollIntoView({ behavior: "smooth", block: "start" });
-const about = document.getElementById("about");
-document.getElementById("aboutBtn").onclick = () => about.showModal();
-about.querySelector(".close").onclick = () => about.close();
-about.onclick = e => { if (e.target === about) about.close(); };
-</script>
+<script src="site.js?v=d2048749"></script>
 </body>
 </html>
