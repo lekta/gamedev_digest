@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-15
+- Ведущая — Василиса Сасная: не вела с 03.12, дольше всех.
+- Картинки у Nintendo (Game Developer) и GitHub (Коммерсантъ); у Unity 7 og_image дал логотип — блок без картинки.
+- Новых постов .NET, VS, Cursor, Anthropic за 12–14.12 нет; Steamworks без новостей с 09.12; 3dnews.ru — 401, gamesindustry.biz только через r.jina.ai.
+- Правила Nintendo — по скриншоту портала, подлинность подтвердил Game Developer.
+- Отброшено: санкции ЕС против Cats Who Play и Untitled Goose Game с Xbox (политика), Cloud Behaviours и Netcode (лимит ссылок на форум), Rider HoverBot (инерция 08.12), Path of Exile 2 и Pragmata (место), иск к Microsoft и Valve (решение от 10.12).
+- Лимит мобильного зарубежного трафика — пока концепция, не взят.
+
 ## 2026-12-13
 - Ведущий — Ником Дарков: не вёл в последние 3 выпуска.
 - Картинки у всех трёх главных блоков (Steam, OpenAI, Хабр).
@@ -32,18 +40,3 @@
 - Россия: тихо, пропущена; инвестиции «Яндекса» в Zdes Production и деньги Studio 42 — финансы, «Дальнобойщики 3» — слабое переиздание. 3dnews 401.
 - Отброшено: Roblox-инфостилер (отчёт Check Point от 04.12), Paradox и ИИ (инерция CK3), Unity Spark (пейвол), дедлайн дисков PlayStation (лимит App2Top), утечки перед TGA.
 - Steam и Apple Developer без нового за сутки, JetBrains — без постов после Rider 2026.3.1.
-
-## 2026-12-08
-- Ведущий — Палыч: не вёл последние 3 выпуска и дольше всех не выходил (с 29.11).
-- Картинка у Arkheron (шапка из Steam); Rider — og_image дал генерируемую карточку релиза, не ставили; блок Unity — тема форума, без картинки.
-- Новых сборок Unity после 7.0 a23 и 6.7 b11 нет; Visual Studio, GitHub changelog, Anthropic без нового.
-- Россия: тихо, взят только Playrix (по пересказу MobileGamer.biz); 3dnews 401, dtf/news 404, igromania и kanobu за капчей.
-- Отброшено: Crusader Kings III и Tabletop Simulator (кулдаун), Cursor в Slack и Teams (слабее Rider), Persona 4 Revival на Switch 2, Square Enix Collective, запрет соцсетей до 16 лет и парламентский опрос в Великобритании (место), Unity Spark и платный промоутер (пейвол).
-
-## 2026-12-07
-- Ведущий — Игорь Потусторонний: не вёл последние 3 выпуска и дольше всех не выходил (с 26.11).
-- Картинки у всех трёх главных: шапка Portal 2 из Steam, обложки Vertical Slice и 3DM.
-- Требования Steam — по документации Steamworks (без даты) и пересказу 3DM, оригинал Automaton не найден.
-- Sumo Digital — материал частично за платным доступом, прямых цитат нет.
-- Новых сборок Unity после 7.0 a23 и 6.7 b11 нет; блоги .NET и VS без нового; JetBrains 403 и через r.jina.ai; 3dnews.ru 401.
-- Отброшено: Cursor в Slack (ребрендинг не проверен), рекорд концерта Drake в Fortnite и Petit Planet (место), шифрование Anthropic и OpenAI (вне профиля), РОСА (не геймдев), флаг Тайваня в Steam (нет правила Valve).
