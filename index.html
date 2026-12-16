@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
-<html lang="ru" data-date="2026-12-15" data-root="" data-home="1">
+<html lang="ru" data-date="2026-12-16" data-root="" data-home="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GameDev Digest — 15.12.2026</title>
-<meta name="description" content="Пошла Unity да и открыла всем бету Unity 7, а в настольных сборках Mono больше нет. Nintendo с 6 января станет, с**а, прятать и удалять из eShop халтуру и клоны. И завелось у GitHub в России дело…">
-<meta property="og:title" content="GameDev Digest — 15.12.2026">
-<meta property="og:description" content="Пошла Unity да и открыла всем бету Unity 7, а в настольных сборках Mono больше нет. Nintendo с 6 января станет, с**а, прятать и удалять из eShop халтуру и клоны. И завелось у GitHub в России дело…">
+<title>GameDev Digest — 16.12.2026</title>
+<meta name="description" content="Основатели 1047 Games дали показания по делу Splitgate 2: студия сжалась почти с 200 человек до 25. Roblox назначил обязательную рекламу перед запуском бесплатных мобильных игр, отказаться от неё…">
+<meta property="og:title" content="GameDev Digest — 16.12.2026">
+<meta property="og:description" content="Основатели 1047 Games дали показания по делу Splitgate 2: студия сжалась почти с 200 человек до 25. Roblox назначил обязательную рекламу перед запуском бесплатных мобильных игр, отказаться от неё…">
 <meta property="og:url" content="https://lekta.github.io/gamedev_digest/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt540724e911d274c4/6a74a04c5335bd66218dbfb3/Nintendo-Switch-2-rebajada.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918300/d122befe6378e2a0c8265e99d40d36091b9182a3/header.jpg">
 <link rel="canonical" href="https://lekta.github.io/gamedev_digest/">
 <link rel="icon" type="image/png" href="res/favicon.png">
 <link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="feed.xml">
@@ -42,32 +42,33 @@
   <nav id="issues"></nav>
   <div id="status"></div>
   <article id="digest">
-<p>Пошла Unity да и открыла всем бету Unity 7, а в настольных сборках Mono больше нет. Nintendo с 6 января станет, с**а, прятать и удалять из eShop халтуру и клоны. И завелось у GitHub в России дело: протокол за данные россиян на серверах в США, суд назначен на 21 декабря.</p>
-<h3>Unity 7 (вчера): открыта публичная бета, Mono из настольных плееров убран</h3>
-<p>Unity выпустила 7000.0.0b1 — первую публичную бету Unity 7, дальше обещает сборки раз в неделю.
-<strong>Вывод.</strong> Поддержку Mono в настольных плеерах убрали, так что код и плагины, завязанные на Mono, пора проверять на бете. WebGL-сборки на IL2CPP переходят на базовые библиотеки .NET 10.
-<strong>Детали.</strong> Задачи Jobs теперь можно планировать изнутри работающей задачи, перезагрузка кода разбита на несколько <code>AssemblyLoadContext</code>, Burst получил LLVM 23, в URP и HDRP встроен Intel XeSS. Сотрудник Unity пишет, что компания <a href="https://discussions.unity.com/t/unity-7-beta-preview-is-now-available/1743981#:~:text=will%20start%20sharing%20weekly%20builds%20with%20you%20for%20early%20testing">«начнёт выкладывать еженедельные сборки для раннего тестирования»</a>. Предыдущая альфа 7000.0.0a23 вышла 1 декабря. <a href="https://unity.com/releases/editor/beta/7000.0.0b1">Релиз-ноты</a></p>
-<h3>Nintendo eShop (вчера): с 6 января халтуру и клоны будут прятать и удалять</h3>
-<p><img alt="Nintendo eShop" src="https://eu-images.contentstack.com/v3/assets/blt740a130ae3c5d529/blt540724e911d274c4/6a74a04c5335bd66218dbfb3/Nintendo-Switch-2-rebajada.jpg?disable=upscale&amp;width=1200&amp;height=630&amp;fit=crop" />
-Nintendo обновила правила eShop против дешёвых, однотипных и вводящих в заблуждение игр.
-<strong>Вывод.</strong> Порт с нерешёнными багами, ассеты из другой игры без заметных изменений или название, подогнанное под поиск, теперь повод для санкций — даже если игра уже прошла проверку Nintendo. Издателям серий похожих игр под Switch стоит пересмотреть каталог.
-<strong>Детали.</strong> Правила действуют с 6 января 2027 года для всего контента в магазине, включая подражание чужим франшизам без согласия владельца. По правилам, <a href="https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games#:~:text=Presentation%20of%20the%20content%20on%20Nintendo%20eShop%20may%20be%20partially">«показ контента в Nintendo eShop может быть частично или полностью ограничен, временно или навсегда»</a>, вплоть до удаления игр и закрытия аккаунта издателя. Правила известны по скриншоту портала разработчиков, Game Developer подтвердил его подлинность; Nintendo на запрос не ответила. <a href="https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january">GamesIndustry.biz</a></p>
-<h3>Россия, GitHub (вчера): протокол за данные россиян в США, суд 21 декабря</h3>
-<p><img alt="GitHub в России" src="https://iv.kommersant.ru/SocialPics/9183897_49_3273870_551959389" />
-На GitHub составили протокол о нарушении закона о локализации персональных данных россиян.
-<strong>Вывод.</strong> Сам штраф к блокировке не ведёт, но один из юристов допускает, что решение суда может стать для неё основанием. Пакеты UPM по git-адресам, CI и зависимости с GitHub стоит заранее продублировать в зеркала.
-<strong>Детали.</strong> Дело по ч. 8 ст. 13.11 КоАП рассмотрит мировой суд Москвы 21 декабря, штраф — от 1 до 6 млн рублей. По данным самого GitHub, у сервиса около 5 млн пользователей из России. Кто составил протокол, не сообщается; власти тем временем снова прорабатывают «Российский кластер репозиториев», доступ к нему может быть платным. <a href="https://www.kommersant.ru/doc/9183897">Коммерсантъ</a></p>
+<p>Основатели 1047 Games дали показания по делу Splitgate 2: студия сжалась почти с 200 человек до 25. Roblox назначил обязательную рекламу перед запуском бесплатных мобильных игр, отказаться от неё разработчики не могут. Facepunch выпустила s&amp;box бесплатно — по делу проходит и собственный рендерер вместо Source 2.</p>
+<h3>1047 Games (вчера): постмортем Splitgate 2 — студия сократилась почти с 200 человек до 25</h3>
+<p><img alt="Splitgate" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918300/d122befe6378e2a0c8265e99d40d36091b9182a3/header.jpg" />
+Основатели Ян Пру и Николас Багамиан подробно разобрали, что пошло не так со Splitgate 2 и Empulse.
+<strong>Вывод.</strong> Переписывание бэкенда «на 3–4 месяца» растянулось на 9, а запуск без запаса времени уронил вход в игру. Технический долг лучше гасить до релиза, а не новой игрой поверх него.
+<strong>Детали.</strong> Splitgate 2 делали, чтобы уйти от техдолга и перейти на Unreal Engine 5. В первые 48 часов беты игроки не могли войти, а серверы обходились в 280 тысяч долларов в месяц. Основатели признают: <a href="https://www.splitgate.com/news/what-happened-at-1047-games#:~:text=In%20retrospect%2C%20we%20should%20have%20delayed">«Оглядываясь назад, нам стоило перенести релиз»</a>. В конце января подбор матчей вернётся в Splitgate 1, Arena Reloaded и Empulse, Empulse станет бесплатной 16 марта 2027 года. Новые игры студия будет продавать один раз и запускать по сети peer-to-peer.</p>
+<h3>Roblox (вчера): обязательная реклама перед запуском бесплатных игр</h3>
+<p><img alt="Roblox" src="https://storage.ghost.io/c/83/ae/83ae1391-311e-4ba5-a8ec-7a0ea72ef568/content/images/size/w1200/2026/12/Roblox-Header.png" />
+Roblox начал показывать видеорекламу при загрузке бесплатных игр на iOS и Android.
+<strong>Вывод.</strong> Вход в игру перестаёт принадлежать разработчику: первые секунды сессии теперь занимает реклама платформы. Отказаться нельзя, придётся перестраивать сценарий входа под паузу.
+<strong>Детали.</strong> Рекламу можно пропустить через 5 секунд, авторам достаётся 70% дохода. Платные игры и подписчики Roblox Plus исключены. В ответах на вопросы прямо сказано: <a href="https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249#:~:text=Pre%2Droll%20is%20rolling%20out%20across%20all%20free%2Dto%2Dplay%20games">«Реклама перед запуском включается во всех бесплатных играх»</a>. Свойство <code>Player.Presence</code> держит игрока в ожидании, пока идёт ролик. В играх, где вход нужно перестроить, реклама появится с 15 февраля 2027 года. <a href="https://www.verticalslice.news/i-hate-this-roblox-introducing-pre-roll-adverts-on-mobile-and-developers-cannot-opt-out/">Vertical Slice</a></p>
+<h3>s&amp;box (вчера): Facepunch раздаёт игру бесплатно и меняет рендерер Source 2 на свой</h3>
+<p><img alt="s&amp;box" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/950e1a6fc78471d0e622e7f1c41ef2532b0e4ec3/header.jpg" />
+Преемник Garry's Mod от Facepunch стал бесплатным в Steam раньше плана после провального апрельского запуска.
+<strong>Вывод.</strong> Игровой код в s&amp;box пишут на C#, а собственный рендерер — шаг к движку без лицензионной зависимости от Valve, которой добивается студия. Сама Facepunch признаёт, что увлеклась движком и забыла сделать игру.
+<strong>Детали.</strong> В посте студии сказано: <a href="https://steamcommunity.com/ogg/590830/announcements/detail/699909759597283364#:~:text=We%20replaced%20the%20Source%202%20renderer%20with%20our%20own">«Мы заменили рендерер Source 2 своим — Borealis»</a>. На карте Construct частота кадров, по тестам студии, выросла с 41 до 72 FPS на Steam Deck и со 170 до 329 на ПК. Вернулась Steam Workshop. Можно подключать контент купленных игр. Пиковый онлайн после перехода, по данным steamcharts, — около 9,8 тысячи против 483 в ноябре.</p>
 <hr />
 <ul>
-<li><strong>nWay (14.12): студия Power Rangers: Battle for the Grid внезапно закрылась</strong> — студия из Сан-Франциско, основанная в 2002 году, закрылась за выходные; Battle for the Grid и Legacy Wars сняты с продажи, онлайн отключат в конце месяца. По словам Стива Куроки из руководства студии, временами вся команда разработки состояла из 14 человек. <a href="https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down">Game Developer</a></li>
-<li><strong>Xbox (14.12): автомодерация банила игроков за достижение в GTA 6</strong> — достижение второй главы с ругательством в названии попадало в ленту активности, другие игроки жаловались, и система выдавала блокировку на два дня. Xbox признал ошибку, выпустил исправление и снимает блокировки. <a href="https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/">VGC</a></li>
-<li><strong>Escape from Tarkov (13–14.12): серверы ушли на обслуживание «на неопределённый срок»</strong> — внеплановые работы Battlestate Games вместо обещанных шести часов растянулись больше чем на полдня, совпав с ивентом с Twitch Drops. Серверы вернулись, игрокам обещают компенсацию, причину не назвали. <a href="https://www.dexerto.com/escape-from-tarkov/escape-from-tarkov-dev-responds-as-game-taken-offline-indefinitely-3436419/">Dexerto</a></li>
-<li><strong>Unity Pipeline 1.1.0 (14.12): команды для ИИ-агентов зафиксированы до версии 2.0</strong> — пакет, через который агенты управляют редактором, обещает не ломать команды и C#-API версии 1.0 до следующей мажорной версии. Команды с перекомпиляцией, тестами и сборкой теперь можно дождаться флагом <code>--wait</code> даже через перезагрузку домена. <a href="https://discussions.unity.com/t/unity-pipeline-1-1-0-is-out/1744000">Unity Discussions</a></li>
-<li><strong>Россия, реклама (14.12): с 1 января реклама в Telegram и YouTube запрещена полностью</strong> — ФАС напомнила, что переходный период по запрету рекламы на заблокированных ресурсах кончается 31 декабря; юрлицам грозит штраф до 500 тыс. рублей. Для российских студий это конец посевов в Telegram-каналах и интеграций у YouTube-блогеров. <a href="https://www.cnews.ru/news/top/2026-12-14_vvoditsya_polnyj_zapret_na">CNews</a></li>
+<li><strong>Apple (15.12): блокирует аккаунты разработчиков из России, в том числе уехавших</strong> — компания ссылается на сентябрьские санкции ЕС против криптосервисов, ограничения касаются и игр с такими функциями. Разработчик из Аргентины больше 69 дней ждал ответа, разработчику из Турции аккаунт вернули после документов о месте жительства. <a href="https://www.cnews.ru/news/top/2026-12-15_rossijskih_razrabotchikov">CNews</a></li>
+<li><strong>Россия, Минцифры (15.12): обсуждает с рынком меры поддержки видеоигр</strong> — студии просят разрешить рекламу на зарубежную аудиторию, в том числе в заблокированных соцсетях, и компенсировать расходы на продвижение в Steam. В министерстве говорят, что окончательных решений нет. <a href="https://www.kommersant.ru/doc/9184893">Коммерсантъ</a></li>
+<li><strong>Marvel Rivals (15.12): NetEase банит игроков, сливавших матчи в решающий момент</strong> — игроки большую часть матча играли нормально и подставлялись лишь в ключевые моменты, поэтому статистика их не выдавала. NetEase признала, что система не ловила такую схему, извинилась и обещает анализ поведения по многим матчам с ручной проверкой. <a href="https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/">PC Gamer</a></li>
+<li><strong>Square Enix (15.12): конкурс инди-игр разрешил ИИ с обязательным раскрытием</strong> — призовой фонд 1 млрд иен; участники обязаны перечислить все ИИ-инструменты и то, для чего их применяли. Компания оставляет за собой право потребовать ручную переделку ИИ-контента. <a href="https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735">Kotaku</a></li>
+<li><strong>Steam (15.12): на новинки года пришлось 10% игрового времени</strong> — по итогам Steam Replay 2026, 46% времени игроки провели в играх старше восьми лет. В 2025 году новинкам досталось 14%, в 2022-м — 17%. <a href="https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487">Kotaku</a></li>
 </ul>
 <hr class="outro" />
-<p class="outro">Пойдёт GitHub 21 декабря к мировому судье в Москве. А 28 декабря форум War Thunder переведут в режим только для чтения.</p>
-<p class="outro sign"><em>— Василиса Сасная</em></p>
+<p class="outro">На 17 декабря назначена зимняя распродажа Steam, она продлится до 4 января. 21 декабря GitHub проходит по делу у мирового судьи в Москве.</p>
+<p class="outro sign"><em>— Валера</em></p>
 </article>
   <footer>
     <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>

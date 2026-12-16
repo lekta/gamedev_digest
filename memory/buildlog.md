@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-16
+- Ведущий — Валера: не вёл с 05.12, дольше всех.
+- Картинки у всех трёх главных блоков (Steam у Splitgate и s&box, Vertical Slice у Roblox).
+- Новых сборок Unity после 7000.0.0b1 нет; JetBrains, VS, Cursor без нового; r.jina.ai — 401, GamesIndustry.biz и Eurogamer недоступны.
+- Тело поста Valve о Steam Replay рисует скрипт — прочитано через ISteamNews API; заголовок Kotaku «третий год подряд» цифрами не подтверждён, не взят.
+- Отброшено: Copilot code review и computer use (кулдаун Copilot), Cats Who Play (политика), домены .ru и РАЭК (слабо), Fortnite-петиция и GTA 6 навоз (место), IDecisionClient и Skydive (без вывода для Unity).
+
 ## 2026-12-15
 - Ведущая — Василиса Сасная: не вела с 03.12, дольше всех.
 - Картинки у Nintendo (Game Developer) и GitHub (Коммерсантъ); у Unity 7 og_image дал логотип — блок без картинки.
@@ -33,10 +40,3 @@
 - Россия: тихо, пропущена; опровержение «Яндекса» о Zdes Production — финансы.
 - Отброшено: Shadowverse ИИ-бот (кулдаун Cygames), Copilot и Claude Code (кулдаун с 08.12), Arkheron и Drunken Goddess (кулдаун), Paradox (инерция ИИ, программа ухода от 01.12), Untitled Goose Game с Xbox (политика), Tencent/Ubisoft и EA/Savvy (финансы).
 - Layton был строкой 06.12 — взят за сдвиг: релиз, страйки и волна отзывов.
-
-## 2026-12-09
-- Ведущий — Геннадий: не вёл с 29.11, дольше всех; накануне The Game Awards.
-- Картинки во всех трёх главных блоках; `--steam` не нашёл Drunken Goddess Reflux и Batman: Arkham Shadow — взяты обложки страницы Steam и статьи Game Developer.
-- Россия: тихо, пропущена; инвестиции «Яндекса» в Zdes Production и деньги Studio 42 — финансы, «Дальнобойщики 3» — слабое переиздание. 3dnews 401.
-- Отброшено: Roblox-инфостилер (отчёт Check Point от 04.12), Paradox и ИИ (инерция CK3), Unity Spark (пейвол), дедлайн дисков PlayStation (лимит App2Top), утечки перед TGA.
-- Steam и Apple Developer без нового за сутки, JetBrains — без постов после Rider 2026.3.1.
