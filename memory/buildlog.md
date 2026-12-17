@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-17
+- Ведущий — Мирча Мортяну: не вёл с 06.12, дольше всех.
+- Картинки у GameMaker (Steam) и ЕС (GamesIndustry.biz); у МТС og_image дал логотип CNews, у блога GameMaker нет og:image.
+- Unity 7000.0.0b2 (17.12) отброшена по кулдауну Unity 7 беты (15.12); остальные Unity, Rider, VS, Cursor без нового.
+- Отброшено: IDecisionClient (уже отброшен 16.12), Claude Code и Copilot в Xcode (слабо), TGA и Saber (без вывода), Playdate, Halo Studios, Witcher 4 и Gaga (место), «Риолит» и Зал славы РВИ (слабо).
+- Минцифры и компенсация продвижения в Steam — инерция сюжета от 15.12 без сдвига.
+
 ## 2026-12-16
 - Ведущий — Валера: не вёл с 05.12, дольше всех.
 - Картинки у всех трёх главных блоков (Steam у Splitgate и s&box, Vertical Slice у Roblox).
@@ -32,11 +39,3 @@
 - Новых сборок Unity и постов .NET, Rider, Cursor за 10–11.12 нет; 3dnews.ru — 401, Kotaku частично за Cloudflare.
 - Отброшено: статьи Unity о 2D и uGUI в 6.7 LTS и Arkheron (кулдаун), TGA и Judas (без вывода для разработчика), Big Walk и бойкот Xbox (политика), EA/Savvy и Tencent/Ubisoft (финансы).
 - Россия: два пункта из CNews; опровержение «Яндекса» о Zdes Production — финансы.
-
-## 2026-12-10
-- Ведущий — Фома Долговоев: не вёл с 30.11, дольше всех.
-- Картинки у Layton и Rain World (шапки из Steam); блок UGS — тема форума, без картинки.
-- Новых сборок Unity после 7.0 a23 нет; Visual Studio, Cursor, JetBrains без нового; GamesIndustry.biz и Eurogamer через r.jina.ai — 401.
-- Россия: тихо, пропущена; опровержение «Яндекса» о Zdes Production — финансы.
-- Отброшено: Shadowverse ИИ-бот (кулдаун Cygames), Copilot и Claude Code (кулдаун с 08.12), Arkheron и Drunken Goddess (кулдаун), Paradox (инерция ИИ, программа ухода от 01.12), Untitled Goose Game с Xbox (политика), Tencent/Ubisoft и EA/Savvy (финансы).
-- Layton был строкой 06.12 — взят за сдвиг: релиз, страйки и волна отзывов.

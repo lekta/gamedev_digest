@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
-<html lang="ru" data-date="2026-12-16" data-root="" data-home="1">
+<html lang="ru" data-date="2026-12-17" data-root="" data-home="1">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GameDev Digest — 16.12.2026</title>
-<meta name="description" content="Основатели 1047 Games дали показания по делу Splitgate 2: студия сжалась почти с 200 человек до 25. Roblox назначил обязательную рекламу перед запуском бесплатных мобильных игр, отказаться от неё…">
-<meta property="og:title" content="GameDev Digest — 16.12.2026">
-<meta property="og:description" content="Основатели 1047 Games дали показания по делу Splitgate 2: студия сжалась почти с 200 человек до 25. Roblox назначил обязательную рекламу перед запуском бесплатных мобильных игр, отказаться от неё…">
+<title>GameDev Digest — 17.12.2026</title>
+<meta name="description" content="GameMaker констатировала сокращения: компания меняет бизнес-модель и продолжит работу меньшей командой. Европейским студиям выписан новый протокол: правила госпомощи ЕС впервые прямо охватили игры.…">
+<meta property="og:title" content="GameDev Digest — 17.12.2026">
+<meta property="og:description" content="GameMaker констатировала сокращения: компания меняет бизнес-модель и продолжит работу меньшей командой. Европейским студиям выписан новый протокол: правила госпомощи ЕС впервые прямо охватили игры.…">
 <meta property="og:url" content="https://lekta.github.io/gamedev_digest/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918300/d122befe6378e2a0c8265e99d40d36091b9182a3/header.jpg">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670460/header.jpg">
 <link rel="canonical" href="https://lekta.github.io/gamedev_digest/">
 <link rel="icon" type="image/png" href="res/favicon.png">
 <link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="feed.xml">
@@ -42,33 +42,32 @@
   <nav id="issues"></nav>
   <div id="status"></div>
   <article id="digest">
-<p>Основатели 1047 Games дали показания по делу Splitgate 2: студия сжалась почти с 200 человек до 25. Roblox назначил обязательную рекламу перед запуском бесплатных мобильных игр, отказаться от неё разработчики не могут. Facepunch выпустила s&amp;box бесплатно — по делу проходит и собственный рендерер вместо Source 2.</p>
-<h3>1047 Games (вчера): постмортем Splitgate 2 — студия сократилась почти с 200 человек до 25</h3>
-<p><img alt="Splitgate" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2918300/d122befe6378e2a0c8265e99d40d36091b9182a3/header.jpg" />
-Основатели Ян Пру и Николас Багамиан подробно разобрали, что пошло не так со Splitgate 2 и Empulse.
-<strong>Вывод.</strong> Переписывание бэкенда «на 3–4 месяца» растянулось на 9, а запуск без запаса времени уронил вход в игру. Технический долг лучше гасить до релиза, а не новой игрой поверх него.
-<strong>Детали.</strong> Splitgate 2 делали, чтобы уйти от техдолга и перейти на Unreal Engine 5. В первые 48 часов беты игроки не могли войти, а серверы обходились в 280 тысяч долларов в месяц. Основатели признают: <a href="https://www.splitgate.com/news/what-happened-at-1047-games#:~:text=In%20retrospect%2C%20we%20should%20have%20delayed">«Оглядываясь назад, нам стоило перенести релиз»</a>. В конце января подбор матчей вернётся в Splitgate 1, Arena Reloaded и Empulse, Empulse станет бесплатной 16 марта 2027 года. Новые игры студия будет продавать один раз и запускать по сети peer-to-peer.</p>
-<h3>Roblox (вчера): обязательная реклама перед запуском бесплатных игр</h3>
-<p><img alt="Roblox" src="https://storage.ghost.io/c/83/ae/83ae1391-311e-4ba5-a8ec-7a0ea72ef568/content/images/size/w1200/2026/12/Roblox-Header.png" />
-Roblox начал показывать видеорекламу при загрузке бесплатных игр на iOS и Android.
-<strong>Вывод.</strong> Вход в игру перестаёт принадлежать разработчику: первые секунды сессии теперь занимает реклама платформы. Отказаться нельзя, придётся перестраивать сценарий входа под паузу.
-<strong>Детали.</strong> Рекламу можно пропустить через 5 секунд, авторам достаётся 70% дохода. Платные игры и подписчики Roblox Plus исключены. В ответах на вопросы прямо сказано: <a href="https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249#:~:text=Pre%2Droll%20is%20rolling%20out%20across%20all%20free%2Dto%2Dplay%20games">«Реклама перед запуском включается во всех бесплатных играх»</a>. Свойство <code>Player.Presence</code> держит игрока в ожидании, пока идёт ролик. В играх, где вход нужно перестроить, реклама появится с 15 февраля 2027 года. <a href="https://www.verticalslice.news/i-hate-this-roblox-introducing-pre-roll-adverts-on-mobile-and-developers-cannot-opt-out/">Vertical Slice</a></p>
-<h3>s&amp;box (вчера): Facepunch раздаёт игру бесплатно и меняет рендерер Source 2 на свой</h3>
-<p><img alt="s&amp;box" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590830/950e1a6fc78471d0e622e7f1c41ef2532b0e4ec3/header.jpg" />
-Преемник Garry's Mod от Facepunch стал бесплатным в Steam раньше плана после провального апрельского запуска.
-<strong>Вывод.</strong> Игровой код в s&amp;box пишут на C#, а собственный рендерер — шаг к движку без лицензионной зависимости от Valve, которой добивается студия. Сама Facepunch признаёт, что увлеклась движком и забыла сделать игру.
-<strong>Детали.</strong> В посте студии сказано: <a href="https://steamcommunity.com/ogg/590830/announcements/detail/699909759597283364#:~:text=We%20replaced%20the%20Source%202%20renderer%20with%20our%20own">«Мы заменили рендерер Source 2 своим — Borealis»</a>. На карте Construct частота кадров, по тестам студии, выросла с 41 до 72 FPS на Steam Deck и со 170 до 329 на ПК. Вернулась Steam Workshop. Можно подключать контент купленных игр. Пиковый онлайн после перехода, по данным steamcharts, — около 9,8 тысячи против 483 в ноябре.</p>
+<p>GameMaker констатировала сокращения: компания меняет бизнес-модель и продолжит работу меньшей командой. Европейским студиям выписан новый протокол: правила госпомощи ЕС впервые прямо охватили игры. МТС проверяет на жизнеспособность терминалы в московских ТЦ, через которые можно пополнить Steam наличными.</p>
+<h3>GameMaker (вчера): сокращения и смена бизнес-модели</h3>
+<p><img alt="GameMaker" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1670460/header.jpg" />
+Глава GameMaker Рассел Кей объявил о реструктуризации компании и уходе части сотрудников.
+<strong>Вывод.</strong> Ещё один движок-конкурент Unity ужимается после перехода на открытый исходный код. Кто выбирает 2D-движок на годы вперёд, должен закладывать, что обновления будет делать меньшая команда.
+<strong>Детали.</strong> Сколько человек ушло, компания не называет, причиной указаны «серьёзные трудности» индустрии. Ранее в 2026 году GameMaker перешла на модель с доступным исходным кодом и бесплатной коммерческой лицензией. Теперь, по словам Кея, компания <a href="https://gamemaker.io/en/blog/gamemaker-team-update#:~:text=continue%20this%20with%20a%20smaller%20core%20team">«продолжит это меньшей основной командой, которая сосредоточится на продуктах»</a>. Новости о планах обещаны в новом году.</p>
+<h3>ЕС (вчера): правила госпомощи впервые прямо охватили игры</h3>
+<p><img alt="Госпомощь ЕС для игр" src="https://assetsio.gnwcdn.com/alexandre-lallemand-Pcs3mOL14Sk-unsplash.jpg?width=1200&amp;height=630&amp;fit=crop&amp;enable=upscale&amp;auto=webp" />
+Еврокомиссия приняла новый Общий регламент об освобождении по категориям, с 1 января 2027 года он касается и игр.
+<strong>Вывод.</strong> Страны ЕС смогут финансировать препродакшен, производство и дистрибуцию игр без согласования с Комиссией. Для европейских инди это значит более быстрые национальные гранты в 2027 году.
+<strong>Детали.</strong> Потолок для культурных игровых программ — 22 млн евро на программу в год, у кино — до 82,5 млн. Помощь на производство по-прежнему не больше 50% бюджета. Европейская федерация разработчиков игр EGDF пишет: <a href="https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off#:~:text=Europe%20recognizes%20that%20games%20are%20part%20of%20European%20culture">«Сегодня Европа признала, что игры — часть европейской культуры»</a>, но разрывом с кино «глубоко разочарована».</p>
+<h3>Россия, МТС (сегодня): терминалы для оплаты Steam, PlayStation и Xbox наличными</h3>
+<p>МТС запустила пилот: в девяти московских торговых центрах стоят терминалы для пополнения игровых аккаунтов.
+<strong>Вывод.</strong> У российских игроков появляется ещё один легальный канал оплаты Steam, в том числе без карты. Для студий, продающих в Steam на российскую аудиторию, это аргумент держать региональные цены.
+<strong>Детали.</strong> Через терминалы пополняют Steam, PlayStation, Xbox и Roblox, а также покупают GTA VI, Fortnite, Valorant, Minecraft и другие игры. Комиссия — 50 рублей за платёж, наличными можно внести от 100 до 15 тысяч рублей. Если пилот окупится, терминалов станет около 150 в крупных городах. <a href="https://www.cnews.ru/news/line/2026-12-17_mts_zapuskaet_set_terminalov">CNews</a></p>
 <hr />
 <ul>
-<li><strong>Apple (15.12): блокирует аккаунты разработчиков из России, в том числе уехавших</strong> — компания ссылается на сентябрьские санкции ЕС против криптосервисов, ограничения касаются и игр с такими функциями. Разработчик из Аргентины больше 69 дней ждал ответа, разработчику из Турции аккаунт вернули после документов о месте жительства. <a href="https://www.cnews.ru/news/top/2026-12-15_rossijskih_razrabotchikov">CNews</a></li>
-<li><strong>Россия, Минцифры (15.12): обсуждает с рынком меры поддержки видеоигр</strong> — студии просят разрешить рекламу на зарубежную аудиторию, в том числе в заблокированных соцсетях, и компенсировать расходы на продвижение в Steam. В министерстве говорят, что окончательных решений нет. <a href="https://www.kommersant.ru/doc/9184893">Коммерсантъ</a></li>
-<li><strong>Marvel Rivals (15.12): NetEase банит игроков, сливавших матчи в решающий момент</strong> — игроки большую часть матча играли нормально и подставлялись лишь в ключевые моменты, поэтому статистика их не выдавала. NetEase признала, что система не ловила такую схему, извинилась и обещает анализ поведения по многим матчам с ручной проверкой. <a href="https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/">PC Gamer</a></li>
-<li><strong>Square Enix (15.12): конкурс инди-игр разрешил ИИ с обязательным раскрытием</strong> — призовой фонд 1 млрд иен; участники обязаны перечислить все ИИ-инструменты и то, для чего их применяли. Компания оставляет за собой право потребовать ручную переделку ИИ-контента. <a href="https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735">Kotaku</a></li>
-<li><strong>Steam (15.12): на новинки года пришлось 10% игрового времени</strong> — по итогам Steam Replay 2026, 46% времени игроки провели в играх старше восьми лет. В 2025 году новинкам досталось 14%, в 2022-м — 17%. <a href="https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487">Kotaku</a></li>
+<li><strong>Blackbird Interactive (вчера): более 160 сотрудников вступили в профсоюз</strong> — студия Hardspace: Shipbreaker и Homeworld 3 вступает в CWA Canada одним общим объединением: QA, звук, инженеры, художники, дизайнеры и продюсеры. Глава студии Эрик Торин говорит о хороших рабочих отношениях, стороны обсуждают добровольное признание профсоюза. <a href="https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/">CWA Canada</a></li>
+<li><strong>GameDiscoverCo (вчера): The Game Awards лучше всего сработала для известных брендов</strong> — после шоу у The Witcher 4 около 1,45 млн вишлистов в Steam, у ремейков BioShock и KOTOR — около 816 и 681 тысячи. Новые IP вроде Judas собрали около 250 тысяч, при этом медианный прирост вишлистов у TGA самый высокий среди шоукейсов года. <a href="https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards">GamesIndustry.biz</a></li>
+<li><strong>Path of Exile 2 (вчера): игрок 92 часа качал персонажа до 100 уровня и удалил его</strong> — первая жертва персонажа 100 уровня в версии 1.0 даёт титул Martyr of the First Edict и бесплатное очко пассивных навыков всем игрокам лиги. Первым это сделал ResurrectEndlessFlame. <a href="https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/">PC Gamer</a></li>
+<li><strong>Fortnite (вчера): часть игроков уходит из Reload в фанатский Retrac</strong> — бесплатный лаунчер запускает Chapter 2 Season 4 на частных серверах и с 13 декабря держит свой режим Reload. Игроки называют причиной стиль, звуки и движение второй главы, пост о переходе собрал больше 4,3 млн просмотров в X. <a href="https://www.dexerto.com/fortnite/fortnite-players-are-ditching-epics-reload-for-a-fan-made-chapter-2-throwback-3437234/">Dexerto</a></li>
+<li><strong>Россия (сегодня): ИТ-ипотека закрывается с 1 января 2027 года</strong> — программой под 1–5% с 2022 года воспользовались больше 100 тысяч специалистов, рыночная ставка сейчас около 20%. Минпромторг взамен готовит льготную ипотеку для разработчиков и производителей электронных компонентов, условия пока не определены. <a href="https://itsupport.cnews.ru/news/top/2026-12-17_u_programmistov_otobrali">CNews</a></li>
 </ul>
 <hr class="outro" />
-<p class="outro">На 17 декабря назначена зимняя распродажа Steam, она продлится до 4 января. 21 декабря GitHub проходит по делу у мирового судьи в Москве.</p>
-<p class="outro sign"><em>— Валера</em></p>
+<p class="outro">21 декабря мировой суд в Москве рассматривает дело GitHub — протокол по нему уже составлен. Признаки жизни форум War Thunder подаёт до 28 декабря, дальше он остаётся только для чтения.</p>
+<p class="outro sign"><em>— Мирча Мортяну</em></p>
 </article>
   <footer>
     <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
