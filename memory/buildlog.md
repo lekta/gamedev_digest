@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-18
+- Ведущий — Игорь Потусторонний: не вёл с 07.12, дольше всех.
+- Картинки у всех трёх главных блоков (Unity блог, Steam у Crusader Kings III и Delta Force).
+- bbc.com недоступен фетчеру — Delta Force по пересказу Dexerto; 3dnews.ru — 401; Unity Discussions не проверены.
+- .NET, JetBrains, VS, Cursor, OpenAI без нового; Copilot dotfiles и MCP Apps — слабо.
+- Отброшено: Maze Theory (администрирование с мая 2026, старая волна), Noita (взлом шифра не подтверждён), Savvy/EA (финансы), Halo Studios (отброшено 17.12), Зал славы РВИ (слабо), гранты РФРИТ (не геймдев).
+
 ## 2026-12-17
 - Ведущий — Мирча Мортяну: не вёл с 06.12, дольше всех.
 - Картинки у GameMaker (Steam) и ЕС (GamesIndustry.biz); у МТС og_image дал логотип CNews, у блога GameMaker нет og:image.

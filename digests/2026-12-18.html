@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-18" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 18.12.2026</title>
+<meta name="description" content="На линии Unity: ИИ-агенты вроде Claude Code теперь могут проверять и собирать проекты без открытого редактора. В эфир дозвонились сотрудники Paradox: компания объявила использование ИИ обязательным.…">
+<meta property="og:title" content="GameDev Digest — 18.12.2026">
+<meta property="og:description" content="На линии Unity: ИИ-агенты вроде Claude Code теперь могут проверять и собирать проекты без открытого редактора. В эфир дозвонились сотрудники Paradox: компания объявила использование ИИ обязательным.…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-18.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://cdn.sanity.io/images/fuvbjjlp/production/e854ad834a3896d4c04f1c92cf1764b6bed7651f-1920x1080.png">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-18.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>На линии Unity: ИИ-агенты вроде Claude Code теперь могут проверять и собирать проекты без открытого редактора. В эфир дозвонились сотрудники Paradox: компания объявила использование ИИ обязательным. Сигнал из Африки принесла BBC: китайские студии нанимают местных игроков фармить снаряжение в Delta Force.</p>
+<h3>Unity (вчера): Unity Pipeline и общий доступ к Unity CLI</h3>
+<p><img alt="Unity Pipeline" src="https://cdn.sanity.io/images/fuvbjjlp/production/e854ad834a3896d4c04f1c92cf1764b6bed7651f-1920x1080.png" />
+Unity открыла закрытую бету Pipeline: агент работает с проектом без запуска редактора.
+<strong>Вывод.</strong> Проверку ассетов, исправления и сборки можно отдать агенту в CI прямо из репозитория. Unity CLI теперь доступна всем, а официальный плагин Unity работает с Claude Code, OpenAI Codex, Grok Build и Google Antigravity.
+<strong>Детали.</strong> Pipeline подключается к GitHub и Unity Version Control без переезда репозитория, публичный релиз обещан в 2027 году. <a href="https://unity.com/blog/unity-pipeline-meet-you-where-you-work#:~:text=Unity%20Pipeline%20is%20free%20during%20closed%20beta">«Unity Pipeline бесплатна на время закрытой беты, заявку можно подать уже сегодня»</a>. В открытой бете — плагин Asset Library, который ставит отдельный префаб вместо целого пакета, и больше 60 ИИ-генераторов ассетов за кредиты платных планов.</p>
+<h3>Paradox (вчера): использование ИИ стало обязательным для сотрудников</h3>
+<p><img alt="Crusader Kings III" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1158310/8a7e814d13f8e73c0d40471f585ece908f9be282/header.jpg" />
+На внутреннем собрании издатель Crusader Kings и Stellaris объявил, что отказ от ИИ больше не принимается.
+<strong>Вывод.</strong> Крупная студия впервые открыто делает ИИ частью оценки работы, в том числе программистов. Это случилось через неделю после извинений за ошибки в DLC Silk and Silver для Crusader Kings III.
+<strong>Детали.</strong> На слайде: <a href="https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382#:~:text=Every%20one%20of%20us%20learns%20AI%20for%20our%20role">«Каждый из нас осваивает ИИ для своей роли и использует его везде, где он полезен»</a>. Сотрудники, по данным <a href="https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/">Vertical Slice</a>, боятся штрафов на ревью без отчёта о расходе токенов. Представитель Paradox признал, что <a href="https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382#:~:text=language%20and%20tone%20used%20in%20parts%20of%20the%20presentation">«часть формулировок и тон презентации были излишне агрессивными»</a>, но от требования не отказался.</p>
+<h3>Delta Force (вчера): фермы игроков в Африке качают снаряжение для китайских клиентов</h3>
+<p><img alt="Delta Force" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2507950/9fc49ea59dfef12281d3c0d5da699f2a2e6dba67/header_alt_assets_17.jpg" />
+BBC нашла не меньше 30 китайских «фарм-студий» в 10 с лишним африканских странах, больше всего — на Мадагаскаре.
+<strong>Вывод.</strong> Если редкий лут в экстракшен-шутере можно добыть часами игры и передать, рынок его добычи появится сам. Экономику и античит надо проектировать с расчётом на наёмный фарм.
+<strong>Детали.</strong> Работники играют около 10 часов в день за примерно $154 в месяц. На видео отстающих наказывают — заставляют есть сырые яйца. Владелец студии в Кении Го Пэн называет обвинения ложью, Tencent и Team Jade не ответили. По пересказу <a href="https://www.dexerto.com/gaming/chinese-delta-force-players-are-paying-african-gamers-154-a-month-to-grind-the-game-for-them-3437847/">Dexerto</a>.</p>
+<hr />
+<ul>
+<li><strong>Unity 6.7 LTS (вчера): первый патч 6000.7.1f1</strong> — 174 исправления, узел Sample Light Texture в Shader Graph, аргумент <code>-skipSceneTemplateDialog</code> и пакет Rider 3.1.2. Среди известных проблем — свои <code>ILayoutElement</code> и <code>LayoutGroup</code>, написанные под 6000.3, не компилируются на 6000.6 и новее. <a href="https://unity.com/releases/editor/whats-new/6000.7.1f1">Unity</a></li>
+<li><strong>Overwatch (вчера): рейтинговый режим 6v6 с ролями занял около 15% игрового времени</strong> — так сказал руководитель игры Аарон Келлер. Режим вернули в игру недавно, и для нового формата это заметная доля. <a href="https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/">PC Gamer</a></li>
+<li><strong>Like a Dragon (вчера): глава серии допустил уход фанаток</strong> — Масаёси Ёкояма в японском шоу ABEMA Prime сказал, что не ориентируется на женщин и не против их ухода, если играть продолжат мужчины. Фанаты возмущены, Sega молчит. <a href="https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367">Kotaku</a></li>
+<li><strong>Cyan Worlds (вчера): автор Myst Рэнд Миллер уходит на пенсию</strong> — он руководил студией с основания в 1987 году. Новым CEO стала соруководитель студии Ханна Гамиэль. <a href="https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo">Game Developer</a></li>
+<li><strong>Россия (сегодня): Roblox у детей вырос вчетверо после разблокировки</strong> — по данным приложения «Где мои дети» о 19 тысячах детей на Android, дневная аудитория упала до 35 тысяч в апреле и выросла до 123 тысяч за четыре недели после июньской разблокировки. Российский Standoff 2 — на четвёртом месте среди игр. <a href="https://habr.com/ru/articles/1121928/">Хабр</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">29 декабря на этой частоте Valve подведёт итоги «Best of Steam 2026». 31 декабря сигнал Arkheron пропадёт: Bonfire отключит серверы, если не передумает.</p>
+<p class="outro sign"><em>— Игорь Потусторонний</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

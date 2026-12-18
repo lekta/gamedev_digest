@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-18
+- Unity Pipeline — закрытая бета, агенты без редактора; Unity CLI GA, плагин для Claude Code/Codex (17.12). [Unity](https://unity.com/blog/unity-pipeline-meet-you-where-you-work)
+- Paradox — ИИ обязателен для сотрудников, тон признан агрессивным (17.12). [Kotaku](https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382)
+- Delta Force — расследование BBC о фарм-студиях в Африке (17.12). [Dexerto](https://www.dexerto.com/gaming/chinese-delta-force-players-are-paying-african-gamers-154-a-month-to-grind-the-game-for-them-3437847/)
+- Unity 6.7 LTS — патч 6000.7.1f1, 174 исправления (17.12). [Unity](https://unity.com/releases/editor/whats-new/6000.7.1f1)
+- Overwatch — ранговый 6v6 с ролями ~15% игрового времени (17.12). [PC Gamer](https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/)
+- Like a Dragon — Ёкояма о фанатках, возмущение (17.12). [Kotaku](https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367)
+- Cyan Worlds — Рэнд Миллер на пенсии, CEO Ханна Гамиэль (17.12). [Game Developer](https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo)
+- Россия: Roblox у детей вырос вчетверо после разблокировки (18.12). [Хабр](https://habr.com/ru/articles/1121928/)
+
 ## 2026-12-17
 - GameMaker — сокращения, смена бизнес-модели, меньшая команда (16.12). [GameMaker](https://gamemaker.io/en/blog/gamemaker-team-update)
 - ЕС — правила госпомощи GBER впервые охватили игры, потолок 22 млн евро, с 01.01.2027 (16.12). [GamesIndustry.biz](https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off)
