@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-19
+- Steam — отказ сторонним фестивалям демо вместо отменённого Next Fest, Demo Derby уходит из Steam (18.12). [Kotaku](https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833)
+- Россия: 22-й пакет санкций ЕС — Oplatym, Oplata.best и др. посредники оплаты JetBrains и ИИ-сервисов (18.12). [CNews](https://www.cnews.ru/news/top/2026-12-18_pod_sanktsii_es_popali_populyarnye)
+- Palworld — снята с Epic Games Store, костюм Depresso в Fortnite отменён (18.12). [Kotaku](https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459)
+- League of Legends — бан за матч, сыгранный агентом OpenAI SkyDive (15.12). [Dexerto](https://www.dexerto.com/league-of-legends/league-of-legends-player-banned-after-letting-ai-win-a-match-for-him-3438131/)
+- GameDiscoverCo — лучшие новинки 2026 на ПК и консолях (18.12). [GameDiscoverCo](https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games)
+- GDC — бесплатный отчёт об античитах (18.12). [Game Developer](https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report)
+- GitHub Copilot — Gemini Helium в общем доступе, в том числе в VS и JetBrains (18.12). [GitHub](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
+- Россия: RuStore — итоги 2026, ~140 тыс. приложений, игры >40% (18.12). [CNews](https://www.cnews.ru/news/line/2026-12-18_bolee_50_mln_zagruzok_ezhednevno)
+
 ## 2026-12-18
 - Unity Pipeline — закрытая бета, агенты без редактора; Unity CLI GA, плагин для Claude Code/Codex (17.12). [Unity](https://unity.com/blog/unity-pipeline-meet-you-where-you-work)
 - Paradox — ИИ обязателен для сотрудников, тон признан агрессивным (17.12). [Kotaku](https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382)
@@ -25,13 +35,3 @@
 - Path of Exile 2 — первый «мученик» 1.0 удалил персонажа 100 уровня (16.12). [PC Gamer](https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/)
 - Fortnite — игроки уходят из Reload в фанатский Retrac (16.12). [Dexerto](https://www.dexerto.com/fortnite/fortnite-players-are-ditching-epics-reload-for-a-fan-made-chapter-2-throwback-3437234/)
 - Россия: ИТ-ипотека закрывается с 01.01.2027 (17.12). [CNews](https://itsupport.cnews.ru/news/top/2026-12-17_u_programmistov_otobrali)
-
-## 2026-12-16
-- 1047 Games — постмортем Splitgate 2, студия с ~200 до ~25 человек, Empulse бесплатна с 16.03.2027 (15.12). [Splitgate](https://www.splitgate.com/news/what-happened-at-1047-games)
-- Roblox — обязательная реклама перед запуском бесплатных мобильных игр, 70% авторам, без отказа (14–15.12). [DevForum](https://devforum.roblox.com/t/pre-roll-ads-a-new-way-to-earn-on-roblox/5032249)
-- s&box — бесплатна в Steam, свой рендерер Borealis вместо Source 2 (15.12). [Steam](https://steamcommunity.com/ogg/590830/announcements/detail/699909759597283364)
-- Россия: Apple блокирует аккаунты российских разработчиков, в том числе уехавших (15.12). [CNews](https://www.cnews.ru/news/top/2026-12-15_rossijskih_razrabotchikov)
-- Россия: Минцифры обсуждает меры поддержки видеоигр, реклама за рубежом (15.12). [Коммерсантъ](https://www.kommersant.ru/doc/9184893)
-- Marvel Rivals — баны за слив матчей в ключевые моменты, NetEase извинилась (15.12). [PC Gamer](https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/)
-- Square Enix — конкурс инди-игр с ИИ при обязательном раскрытии (15.12). [Kotaku](https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735)
-- Steam Replay 2026 — новинкам года 10% игрового времени (15.12). [Kotaku](https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487)

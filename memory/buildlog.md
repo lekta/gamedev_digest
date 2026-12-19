@@ -4,7 +4,14 @@
 
 ---
 
-## 2026-12-18
+## 2026-12-19
+- Ведущий — Палыч: не вёл с 08.12, дольше всех.
+- Картинки у всех трёх главных блоков (PC Gamer, CNews, Steam у Palworld); у Kotaku og_image — 403.
+- Пост Steamworks о сторонних событиях не отрисовался — Valve цитируется по Kotaku; gamesindustry.biz через r.jina.ai — 403, 3dnews.ru — 401.
+- Новых сборок Unity, постов .NET, Rider, VS, Cursor за 17–19.12 нет.
+- League of Legends и SkyDive — событие 15.12, взято строкой по свежему материалу Dexerto от 19.12.
+- Отброшено: Alundra на Steam (лимит Kotaku), Sony и PS6 (корпоративное), Epic о GTA 6 силами ИИ и Кен Левин (слабо), GTA 6 в Китае (событие 12.12), ЮMoney в санкциях (один источник), гранты РФРИТ (не геймдев).
+
 - Ведущий — Игорь Потусторонний: не вёл с 07.12, дольше всех.
 - Картинки у всех трёх главных блоков (Unity блог, Steam у Crusader Kings III и Delta Force).
 - bbc.com недоступен фетчеру — Delta Force по пересказу Dexerto; 3dnews.ru — 401; Unity Discussions не проверены.
@@ -39,10 +46,3 @@
 - Новых сборок Unity и постов .NET, Rider, Cursor, Anthropic за 11–13.12 нет; Steamworks тоже без новостей.
 - 3dnews.ru — 401, dsogaming.com — 403, тело PC Gamer закрыто, GZDoom дан по пересказу.
 - Отброшено: Untitled Goose Game и бойкот Xbox (политика), Cyberpunk 2.51 (патч от 08.12), Unity MCP для промышленности (не геймдев), опрос Xbox (первоисточник от 10.12).
-
-## 2026-12-12
-- Ведущий — Пётр Омонов: не вёл с 02.12, дольше всех.
-- Картинки у Vespertales и Destiny 2 (Steam); Armed Fantasia — Kotaku 403, в Steam игры нет.
-- Новых сборок Unity и постов .NET, Rider, Cursor за 10–11.12 нет; 3dnews.ru — 401, Kotaku частично за Cloudflare.
-- Отброшено: статьи Unity о 2D и uGUI в 6.7 LTS и Arkheron (кулдаун), TGA и Judas (без вывода для разработчика), Big Walk и бойкот Xbox (политика), EA/Savvy и Tencent/Ubisoft (финансы).
-- Россия: два пункта из CNews; опровержение «Яндекса» о Zdes Production — финансы.
