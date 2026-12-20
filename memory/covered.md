@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-20
+- Megabonk — YouTuber Dani признался в авторстве (псевдоним Vedinad), 4 млн копий, разрешил пиратить (18.12). [Dexerto](https://www.dexerto.com/gaming/youtuber-dani-returns-after-four-years-to-reveal-he-made-megabonk-and-encourages-fans-to-pirate-it-3438194/)
+- Ghost Story Games — Левин: ИИ-бот гоняет уровни без рендера, пишет и назначает баги (18.12). [IGN](https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is)
+- Alundra — подозрительный ИИ-порт в Steam от имени Matrix Software, Kawasaki Studios, Team Buddies (18.12). [Kotaku](https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807)
+- Rozz Games — уход из индустрии после клона SPGP на ChatGPT, 1.0 в конце января (20.12). [Dexerto](https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/)
+- Torpedia — Дин Холл, магазин Ahwoo 85/15 на C#-фреймворке BRUTAL (19.12). [PC Gamer](https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/)
+- Queen's Domain — 500 тыс. копий у команды из двух человек (18.12). [PC Gamer](https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/)
+- GTA 6 — 55% игрового времени через три недели, данные Open World (18.12). [GamesIndustry.biz](https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data)
+- Россия: Google — вход в аккаунт для поиска дальше 3-й страницы (18.12). [CNews](https://www.cnews.ru/news/top/2026-12-18_poisk_google_okonchatelno_slomalsya)
+
 ## 2026-12-19
 - Steam — отказ сторонним фестивалям демо вместо отменённого Next Fest, Demo Derby уходит из Steam (18.12). [Kotaku](https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833)
 - Россия: 22-й пакет санкций ЕС — Oplatym, Oplata.best и др. посредники оплаты JetBrains и ИИ-сервисов (18.12). [CNews](https://www.cnews.ru/news/top/2026-12-18_pod_sanktsii_es_popali_populyarnye)
@@ -25,13 +35,3 @@
 - Like a Dragon — Ёкояма о фанатках, возмущение (17.12). [Kotaku](https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367)
 - Cyan Worlds — Рэнд Миллер на пенсии, CEO Ханна Гамиэль (17.12). [Game Developer](https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo)
 - Россия: Roblox у детей вырос вчетверо после разблокировки (18.12). [Хабр](https://habr.com/ru/articles/1121928/)
-
-## 2026-12-17
-- GameMaker — сокращения, смена бизнес-модели, меньшая команда (16.12). [GameMaker](https://gamemaker.io/en/blog/gamemaker-team-update)
-- ЕС — правила госпомощи GBER впервые охватили игры, потолок 22 млн евро, с 01.01.2027 (16.12). [GamesIndustry.biz](https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off)
-- Россия: МТС — терминалы оплаты Steam, PlayStation, Xbox, Roblox в 9 ТЦ Москвы (17.12). [CNews](https://www.cnews.ru/news/line/2026-12-17_mts_zapuskaet_set_terminalov)
-- Blackbird Interactive — 160+ сотрудников вступили в CWA Canada (16.12). [CWA Canada](https://cwacanada.ca/2026/12/16/blackbird-interactive-game-workers-unionize-with-cwa-canada/)
-- GameDiscoverCo — вишлисты после TGA, Witcher 4 ~1,45 млн (16.12). [GamesIndustry.biz](https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards)
-- Path of Exile 2 — первый «мученик» 1.0 удалил персонажа 100 уровня (16.12). [PC Gamer](https://www.pcgamer.com/games/rpg/after-92-hours-of-grinding-path-of-exile-2-player-sacrifices-level-100-character-to-become-the-first-martyr-of-its-1-0-release/)
-- Fortnite — игроки уходят из Reload в фанатский Retrac (16.12). [Dexerto](https://www.dexerto.com/fortnite/fortnite-players-are-ditching-epics-reload-for-a-fan-made-chapter-2-throwback-3437234/)
-- Россия: ИТ-ипотека закрывается с 01.01.2027 (17.12). [CNews](https://itsupport.cnews.ru/news/top/2026-12-17_u_programmistov_otobrali)

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-20" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 20.12.2026</title>
+<meta name="description" content="YouTuber Dani признался, что Megabonk — его игра, но хит на 4 млн копий он выпускал тайно, под псевдонимом. Кен Левин рассказал, что ИИ в Ghost Story Games гоняет уровни и ищет баги, но решать, что…">
+<meta property="og:title" content="GameDev Digest — 20.12.2026">
+<meta property="og:description" content="YouTuber Dani признался, что Megabonk — его игра, но хит на 4 млн копий он выпускал тайно, под псевдонимом. Кен Левин рассказал, что ИИ в Ghost Story Games гоняет уровни и ищет баги, но решать, что…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-20.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-20.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>YouTuber Dani признался, что Megabonk — его игра, но хит на 4 млн копий он выпускал тайно, под псевдонимом. Кен Левин рассказал, что ИИ в Ghost Story Games гоняет уровни и ищет баги, но решать, что весело, ему, разумеется, не доверяют. В Steam, конечно, вышел порт классики PS1 Alundra, к которому Sony, похоже, отношения не имеет.</p>
+<h3>Megabonk (вчера): автором хита на 4 млн копий оказался YouTuber Dani</h3>
+<p><img alt="Megabonk" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3405340/d06cb39a82a703e42541085fc61b42d80904b3f8/header.jpg" />
+Dani выпустил первое за четыре года видео на основном канале и признался, что Megabonk — его игра.
+<strong>Вывод.</strong> Соло-разработчик повторил успех без своей аудитории: девлоги и шортсы под псевдонимом продали игру сами. Это довод в пользу публичной разработки, даже если у вас ноль подписчиков.
+<strong>Детали.</strong> Dani работал под именем Vedinad — это Danidev задом наперёд — и менял голос в девлогах. Игра продала миллион копий за две недели, в описании ролика — уже 4 млн; номинацию TGA 2025 за лучший инди-дебют Vedinad снял, сославшись на то, что игра не первая. Тем, у кого нет денег на игру, Dani пишет: <a href="https://www.dexerto.com/gaming/youtuber-dani-returns-after-four-years-to-reveal-he-made-megabonk-and-encourages-fans-to-pirate-it-3438194/#:~:text=you%20have%20my%20full%20permission%20to%20pirate%20it">«у вас есть моё полное разрешение спиратить её»</a>.</p>
+<h3>Ghost Story Games (18.12): ИИ играет без рендера и пишет баг-репорты</h3>
+<p><img alt="Ken Levine" src="https://assets-prd.ignimgs.com/2026/12/17/ss-e9927eea07ac57dc512aa87a5cc525864d77d1d9-1920x1080-1797534571951.jpg?width=1280&amp;format=jpg&amp;auto=webp&amp;quality=80" />
+Кен Левин в интервью IGN рассказал, где его студия использует ИИ, а где — нет.
+<strong>Вывод.</strong> Автотест-бот в headless-режиме без рендера — реальная экономия на QA, и в Unity его можно собрать на batchmode-сборке. Разбор причин и назначение багов агенту отдают, геймдизайн — нет.
+<strong>Детали.</strong> По словам Левина, студия <a href="https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps#:~:text=can%20play%20the%20game%20even%20in%20a%20headless%20mode">«сделала то, что может играть в игру даже в headless-режиме»</a> — 20–50 прохождений уровня в час. ИИ пишет баг-репорт, ищет первопричину и назначает исполнителя. Правок к своим текстам Левин от ИИ не принимает: <a href="https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is#:~:text=idea%20what%20fun%20is">«Он понятия не имеет, что такое веселье»</a>.</p>
+<h3>Steam (18.12): порт Alundra вышел от имени студии, которая его, похоже, не делала</h3>
+<p><img alt="Alundra" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5678890/0dcf57702da61e2f31286b7b19c9c612b59a1754/header.jpg" />
+В Steam появилась RPG Alundra с PS1, разработчиком указана Matrix Software, а фанаты подозревают ИИ-порт.
+<strong>Вывод.</strong> Чужое имя в карточке и отсутствие раскрытия ИИ проходят проверку Steam. Если у вашей старой игры нет ПК-версии, следите за витриной сами.
+<strong>Детали.</strong> В удалённом трейлере значилась Kawasaki Studios, у которой нет ни сайта, ни регистрации; права, по данным Matrix, у Sony, а <a href="https://kotaku.com/a-ps1-rpg-classic-has-mysteriously-appeared-on-steam-and-everyones-worried-its-a-rogue-ai-port-2001010807#:~:text=is%20not%20referenced%20on%20the%20Steam%20page%20in%20any%20capacity">«Sony на странице Steam не упоминается никак»</a>. Спрайты грубо растянуты. Та же «студия» мелькала в трейлере порта Team Buddies, где тоже нет пометки об ИИ. Matrix Software на запрос Kotaku не ответила.</p>
+<hr />
+<ul>
+<li><strong>Rozz Games (сегодня): соло-разработчик уходит из индустрии после клона на ChatGPT</strong> — копию его гонки SPGP Super Polygon Grand Prix выложили бесплатно на GitHub. Автор <a href="https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/#:~:text=and%20exit%20the%20industry%20in%20Feb">«выпустит 1.0 в конце января 2027 и уйдёт из индустрии в феврале»</a>, поддержку игры обещает сохранить. <a href="https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/">Dexerto</a></li>
+<li><strong>Torpedia (19.12): Дин Холл выпустил игру в свой магазин Ahwoo вместо Steam</strong> — симулятор подлодки создателя DayZ вышел в ранний доступ после почти девяти лет разработки. По пересказу PC Gamer, Ahwoo забирает 15% выручки и построен на открытом C#-фреймворке BRUTAL. <a href="https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/">PC Gamer</a></li>
+<li><strong>Queen's Domain (18.12): метроидвания команды из двух человек продала 500 тысяч копий</strong> — игра Freshly Baked Games тихо вышла в Steam в конце октября, прямо перед GTA 6. <a href="https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/">PC Gamer</a></li>
+<li><strong>GTA 6 (18.12): через три недели после релиза — 55% игрового времени своих игроков</strong> — Open World отследила 22 585 игроков в 30 играх. Rainbow Six Siege вернула 99% часов, Call of Duty — лишь 25%. <a href="https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data">GamesIndustry.biz</a></li>
+<li><strong>Россия (18.12): Google требует вход в аккаунт для поиска дальше третьей страницы</strong> — на десктопе результаты с четвёртой страницы требуют войти, а российские номера Google при регистрации не принимает. Мобильная версия пока без ограничения. <a href="https://www.cnews.ru/news/top/2026-12-18_poisk_google_okonchatelno_slomalsya">CNews</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">29 декабря Valve, как водится, подведёт итоги «Best of Steam 2026». Сетевая игра Power Rangers: Battle for the Grid после закрытия nWay доживает пока что последние дни: онлайн отключат в конце месяца.</p>
+<p class="outro sign"><em>— Фома Долговоев</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>
