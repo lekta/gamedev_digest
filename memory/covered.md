@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-21
+- Клифф Блезински — большинство разработчиков тайно используют ИИ, пометка «с помощью ИИ» (21.12). [VGC](https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/)
+- Destiny — Макс Николс (ex-Bungie): не балансировать по Reddit (20.12). [Kotaku](https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419)
+- TeamSpeak — лицензии NPL на 512 слотов истекут к 31.12.2027 (18.12). [TeamSpeak](https://community.teamspeak.com/t/teamspeak-in-2027-what-s-coming-next/66056)
+- Cygames — без ИИ в творческой работе, CyberAgent +587 человек (21.12). [Kotaku](https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437)
+- Индия — проект запрета лутбоксов до 16 лет, обсуждение до 20.01.2027 (21.12). [App2Top](https://app2top.ru/news/v-indii-predlozhili-zapretit-lutboksy-dlya-detej-mladshe-16-let-246687.html)
+- Void Interactive — издательский лейбл, первая игра Warrants (21.12). [GamesIndustry.biz](https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story)
+- AMD FSR для Unity — исходники плагина, MIT, Unity 2022.3 (15.12). [GPUOpen](https://gpuopen.com/learn/unity-fsr/)
+- Россия: подмена ответов 8.8.8.8 и 1.1.1.1 по UDP для YouTube и WhatsApp (20.12). [Хабр](https://habr.com/ru/articles/1122314/)
+
 ## 2026-12-20
 - Megabonk — YouTuber Dani признался в авторстве (псевдоним Vedinad), 4 млн копий, разрешил пиратить (18.12). [Dexerto](https://www.dexerto.com/gaming/youtuber-dani-returns-after-four-years-to-reveal-he-made-megabonk-and-encourages-fans-to-pirate-it-3438194/)
 - Ghost Story Games — Левин: ИИ-бот гоняет уровни без рендера, пишет и назначает баги (18.12). [IGN](https://www.ign.com/articles/judas-director-ken-levine-on-ai-in-game-development-it-has-no-fcking-idea-what-fun-is)
@@ -25,13 +35,3 @@
 - GDC — бесплатный отчёт об античитах (18.12). [Game Developer](https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report)
 - GitHub Copilot — Gemini Helium в общем доступе, в том числе в VS и JetBrains (18.12). [GitHub](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
 - Россия: RuStore — итоги 2026, ~140 тыс. приложений, игры >40% (18.12). [CNews](https://www.cnews.ru/news/line/2026-12-18_bolee_50_mln_zagruzok_ezhednevno)
-
-## 2026-12-18
-- Unity Pipeline — закрытая бета, агенты без редактора; Unity CLI GA, плагин для Claude Code/Codex (17.12). [Unity](https://unity.com/blog/unity-pipeline-meet-you-where-you-work)
-- Paradox — ИИ обязателен для сотрудников, тон признан агрессивным (17.12). [Kotaku](https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382)
-- Delta Force — расследование BBC о фарм-студиях в Африке (17.12). [Dexerto](https://www.dexerto.com/gaming/chinese-delta-force-players-are-paying-african-gamers-154-a-month-to-grind-the-game-for-them-3437847/)
-- Unity 6.7 LTS — патч 6000.7.1f1, 174 исправления (17.12). [Unity](https://unity.com/releases/editor/whats-new/6000.7.1f1)
-- Overwatch — ранговый 6v6 с ролями ~15% игрового времени (17.12). [PC Gamer](https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/)
-- Like a Dragon — Ёкояма о фанатках, возмущение (17.12). [Kotaku](https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367)
-- Cyan Worlds — Рэнд Миллер на пенсии, CEO Ханна Гамиэль (17.12). [Game Developer](https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo)
-- Россия: Roblox у детей вырос вчетверо после разблокировки (18.12). [Хабр](https://habr.com/ru/articles/1121928/)
