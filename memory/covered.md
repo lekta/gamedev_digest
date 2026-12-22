@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-22
+- Unity 7 — Zstandard для Windows-сборок с 7000.0.0b4, на 15–30% меньше LZ4 (21.12). [Unity Discussions](https://discussions.unity.com/t/introducing-zstandard-compression-for-windows-players/1744522)
+- Basement to the Sky — xQc собрал с Claude подобие игры по демо в Steam (21.12). [Kotaku](https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132)
+- Epic Games — условия запрещают обучать ИИ на Fortnite и Fall Guys, Суини: движок и Fab можно (22.12). [Eurogamer](https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training)
+- TextMesh Pro — Advanced Text Generator в Unity 6.7, RTL и сложные письменности (21.12). [Unity Discussions](https://discussions.unity.com/t/advanced-text-generator-in-textmesh-pro/1744544)
+- Claude Opus 5.6 и Sonnet 5.6 — прежние цены, в GitHub Copilot (21.12). [Anthropic](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6)
+- Steam Replay 2026 — новинкам года 10% игрового времени (20.12). [Eurogamer](https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime)
+- Россия: «Игропром» — долги почти 15 млн руб., возможна продажа брендов (21.12). [App2Top](https://app2top.ru/news/vladelets-igroproma-prokommentiroval-uvol-neniya-top-menedzhmenta-246699.html)
+- Россия: «Война Миров: Сибирь» — 100 тыс. в плейтесте за неделю, 183 тыс. вишлистов (21.12). [App2Top](https://app2top.ru/news/k-plejtestu-vojny-mirov-sibir-v-steam-za-nedelyu-prisoedinilis-100-ty-syach-igrokov-246703.html)
+
 ## 2026-12-21
 - Клифф Блезински — большинство разработчиков тайно используют ИИ, пометка «с помощью ИИ» (21.12). [VGC](https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/)
 - Destiny — Макс Николс (ex-Bungie): не балансировать по Reddit (20.12). [Kotaku](https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419)
@@ -25,13 +35,3 @@
 - Queen's Domain — 500 тыс. копий у команды из двух человек (18.12). [PC Gamer](https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/)
 - GTA 6 — 55% игрового времени через три недели, данные Open World (18.12). [GamesIndustry.biz](https://www.gamesindustry.biz/gta-6-still-accounts-for-55-of-players-gaming-time-three-weeks-after-launch-according-to-new-data)
 - Россия: Google — вход в аккаунт для поиска дальше 3-й страницы (18.12). [CNews](https://www.cnews.ru/news/top/2026-12-18_poisk_google_okonchatelno_slomalsya)
-
-## 2026-12-19
-- Steam — отказ сторонним фестивалям демо вместо отменённого Next Fest, Demo Derby уходит из Steam (18.12). [Kotaku](https://kotaku.com/valve-says-demo-focused-steam-events-trying-to-fill-the-gap-left-by-the-next-fest-cancellation-wont-be-approved-2001010833)
-- Россия: 22-й пакет санкций ЕС — Oplatym, Oplata.best и др. посредники оплаты JetBrains и ИИ-сервисов (18.12). [CNews](https://www.cnews.ru/news/top/2026-12-18_pod_sanktsii_es_popali_populyarnye)
-- Palworld — снята с Epic Games Store, костюм Depresso в Fortnite отменён (18.12). [Kotaku](https://kotaku.com/epic-fortnite-cancels-planned-palworld-collaboration-we-messed-something-up-2001010459)
-- League of Legends — бан за матч, сыгранный агентом OpenAI SkyDive (15.12). [Dexerto](https://www.dexerto.com/league-of-legends/league-of-legends-player-banned-after-letting-ai-win-a-match-for-him-3438131/)
-- GameDiscoverCo — лучшие новинки 2026 на ПК и консолях (18.12). [GameDiscoverCo](https://newsletter.gamediscover.co/p/revealed-the-top-new-pcconsole-games)
-- GDC — бесплатный отчёт об античитах (18.12). [Game Developer](https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report)
-- GitHub Copilot — Gemini Helium в общем доступе, в том числе в VS и JetBrains (18.12). [GitHub](https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/)
-- Россия: RuStore — итоги 2026, ~140 тыс. приложений, игры >40% (18.12). [CNews](https://www.cnews.ru/news/line/2026-12-18_bolee_50_mln_zagruzok_ezhednevno)

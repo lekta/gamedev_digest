@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-22
+- Ведущий — Пётр Омонов: не вёл с 12.12, дольше всех.
+- Картинки у xQc (Steam) и Epic (Eurogamer); у Unity Zstandard — тема форума, без картинки.
+- Unity 7 b4 ещё не вышла, в Releases API последняя b2 от 17.12 — оговорено в блоке.
+- Unity Pipeline 1.2.0 отброшен: лимит ссылок на discussions.unity.com.
+- Destiny: Rising закрывается — кулдаун Destiny (21.12); итог суда GitHub 21.12 не опубликован.
+- Отброшено: Sony и пошлины (финансы), удалённый пост PlayStation о дисках и Dot Esports (место), сбой Xbox Live (сюжет не завершён), ИТ-ипотека (инерция 17.12).
+- 3dnews.ru — 401, dsogaming.com — 403, Insider Gaming — 403.
+
 ## 2026-12-21
 - Ведущий — Геннадий: не вёл с 09.12, дольше всех.
 - Картинка только у Destiny (Steam); у VGC og_image — 403, YouTube — 429; у Dexerto и форума TeamSpeak — логотип.
@@ -49,11 +58,3 @@
 - Новых сборок Unity после 7000.0.0b1 нет; JetBrains, VS, Cursor без нового; r.jina.ai — 401, GamesIndustry.biz и Eurogamer недоступны.
 - Тело поста Valve о Steam Replay рисует скрипт — прочитано через ISteamNews API; заголовок Kotaku «третий год подряд» цифрами не подтверждён, не взят.
 - Отброшено: Copilot code review и computer use (кулдаун Copilot), Cats Who Play (политика), домены .ru и РАЭК (слабо), Fortnite-петиция и GTA 6 навоз (место), IDecisionClient и Skydive (без вывода для Unity).
-
-## 2026-12-15
-- Ведущая — Василиса Сасная: не вела с 03.12, дольше всех.
-- Картинки у Nintendo (Game Developer) и GitHub (Коммерсантъ); у Unity 7 og_image дал логотип — блок без картинки.
-- Новых постов .NET, VS, Cursor, Anthropic за 12–14.12 нет; Steamworks без новостей с 09.12; 3dnews.ru — 401, gamesindustry.biz только через r.jina.ai.
-- Правила Nintendo — по скриншоту портала, подлинность подтвердил Game Developer.
-- Отброшено: санкции ЕС против Cats Who Play и Untitled Goose Game с Xbox (политика), Cloud Behaviours и Netcode (лимит ссылок на форум), Rider HoverBot (инерция 08.12), Path of Exile 2 и Pragmata (место), иск к Microsoft и Valve (решение от 10.12).
-- Лимит мобильного зарубежного трафика — пока концепция, не взят.
