@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-23
+- Ведущий — Ником Дарков: не вёл с 13.12, дольше всех.
+- Два главных блока: третьего крепкого кандидата из новой темы не нашлось. Картинки у обоих (PC Gamer, блог PlatinumGames).
+- Пресс-релиз FTC о Roblox не найден — блок по пересказу PC Gamer.
+- Новых сборок Unity (последние от 17.12), постов Rider, Cursor и анонсов сотрудников на форуме нет; .NET — только CameraView для MAUI.
+- Drunken Goddess Reflux — строкой: главный блок был 09.12; 3 млн по PC Gamer, Steam-пост не открыт, `--steam` дал NONE.
+- Отброшено: Next Fest и сторонние события (пост 18.12, уже было), Суини о сокращениях и Skydive в Fortnite (кулдаун Epic), Food Devils (письмо от 01.12), суд GitHub (итога нет).
+- 3dnews.ru — 401, verticalslice без ленты, тело PC Gamer обрезано.
+- Бэклог: Smart App Control блокирует DLL Burst — тема одного пользователя, ждать подтверждения.
+
 ## 2026-12-22
 - Ведущий — Пётр Омонов: не вёл с 12.12, дольше всех.
 - Картинки у xQc (Steam) и Epic (Eurogamer); у Unity Zstandard — тема форума, без картинки.
@@ -51,10 +61,3 @@
 - Unity 7000.0.0b2 (17.12) отброшена по кулдауну Unity 7 беты (15.12); остальные Unity, Rider, VS, Cursor без нового.
 - Отброшено: IDecisionClient (уже отброшен 16.12), Claude Code и Copilot в Xcode (слабо), TGA и Saber (без вывода), Playdate, Halo Studios, Witcher 4 и Gaga (место), «Риолит» и Зал славы РВИ (слабо).
 - Минцифры и компенсация продвижения в Steam — инерция сюжета от 15.12 без сдвига.
-
-## 2026-12-16
-- Ведущий — Валера: не вёл с 05.12, дольше всех.
-- Картинки у всех трёх главных блоков (Steam у Splitgate и s&box, Vertical Slice у Roblox).
-- Новых сборок Unity после 7000.0.0b1 нет; JetBrains, VS, Cursor без нового; r.jina.ai — 401, GamesIndustry.biz и Eurogamer недоступны.
-- Тело поста Valve о Steam Replay рисует скрипт — прочитано через ISteamNews API; заголовок Kotaku «третий год подряд» цифрами не подтверждён, не взят.
-- Отброшено: Copilot code review и computer use (кулдаун Copilot), Cats Who Play (политика), домены .ru и РАЭК (слабо), Fortnite-петиция и GTA 6 навоз (место), IDecisionClient и Skydive (без вывода для Unity).

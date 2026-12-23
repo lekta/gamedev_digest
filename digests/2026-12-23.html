@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-23" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 23.12.2026</title>
+<meta name="description" content="Зафиксировано: FTC вместе с Пенсильванией и Ютой подала в суд на Roblox и её главу Дэвида Базуки из-за безопасности детей. PlatinumGames сдала в журнал признание: Project G.G. заморожен, а прежний…">
+<meta property="og:title" content="GameDev Digest — 23.12.2026">
+<meta property="og:description" content="Зафиксировано: FTC вместе с Пенсильванией и Ютой подала в суд на Roblox и её главу Дэвида Базуки из-за безопасности детей. PlatinumGames сдала в журнал признание: Project G.G. заморожен, а прежний…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-23.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-2560-80.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-23.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>Зафиксировано: FTC вместе с Пенсильванией и Ютой подала в суд на Roblox и её главу Дэвида Базуки из-за безопасности детей. PlatinumGames сдала в журнал признание: Project G.G. заморожен, а прежний способ делать игры упёрся в стену. По смене передали, что на сайте ретро-игр Vimm's Lair файлы игр подменили вредоносным установщиком.</p>
+<h3>Roblox (21.12): FTC подала иск к платформе и её главе из-за безопасности детей</h3>
+<p><img alt="Roblox" src="https://cdn.mos.cms.futurecdn.net/YNHi59JkD3MbZAtUNyzFum-2560-80.jpg" />
+FTC, Пенсильвания и Юта подали в федеральный суд Юты иск к Roblox и лично к Дэвиду Базуки.
+<strong>Вывод.</strong> Если в вашей игре есть чат и дети, по логике иска личные данные, которыми ребёнок делится в чате, считаются их сбором по COPPA. Авторам на Roblox стоит ждать новых ограничений на общение и проверок возраста.
+<strong>Детали.</strong> По пересказу PC Gamer, в иске сказано, что Roblox <a href="https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/#:~:text=made%20deliberate%20design%20choices%20that%20prioritized%20user%20interaction">«сознательно принимала дизайнерские решения, ставя вовлечённость и выручку выше безопасности детей»</a>. Истцы требуют бессрочного запрета на нарушения и компенсаций. Базуки назвал иск юридически несостоятельным и предложил вместо этого единый отраслевой стандарт: проверка возраста перед доступом к рискованным функциям и ограничения на общение взрослых с детьми. <a href="https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/">PC Gamer</a></p>
+<h3>PlatinumGames (сегодня): Project G.G. заморожен, студия меняет подход к разработке</h3>
+<p><img alt="PlatinumGames" src="https://www.platinumgames.com/official-blog/wp-content/uploads/sites/2/2026/12/DSC7484_s.jpg" />
+Глава PlatinumGames Ацуси Инаба в интервью на сайте студии подтвердил, что разработку супергеройского Project G.G. остановили.
+<strong>Вывод.</strong> Большой проект держался на нескольких ведущих авторах и рассыпался, когда они ушли. Знания о проекте, которые живут в головах, а не в документации и коде, — риск для команды любого размера.
+<strong>Детали.</strong> По словам Инабы, <a href="https://www.platinumgames.com/official-blog/article/14112#:~:text=Our%20old%20way%20of%20making%20games%20had%20hit%20a%20wall">«наш прежний способ делать игры упёрся в стену»</a>, и студия решила заново продумать, как делает игры. С 2023 года ушли Хидеки Камия и режиссёры Bayonetta, Astral Chain и Metal Gear Rising, многие — в его студию Clovers. Сейчас Platinum делает заказную работу, например для Ninja Gaiden 4, и игру по TMNT с Paramount. <a href="https://www.platinumgames.com/official-blog/article/14112">PlatinumGames</a></p>
+<hr />
+<ul>
+<li><strong>GitHub Copilot (21.12): GPT-Ada от OpenAI доступна в закрытом превью</strong> — пока только для части клиентов Copilot Business и Enterprise, доступ запрашивают через менеджера GitHub. Модель рассчитана на долгие сложные задачи и координацию нескольких агентов, работает в VS Code, Visual Studio, IDE JetBrains и Copilot CLI. <a href="https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/">GitHub</a></li>
+<li><strong>Drunken Goddess Reflux (вчера): больше 3 млн копий за две недели</strong> — Alliance Arts в октябре отменила публичное демо из страха перед ИИ-клонами и устроила вместо него закрытые сессии. Игра вышла 8 декабря, клоны на Roblox всё равно появились в первую же неделю. <a href="https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/">PC Gamer</a></li>
+<li><strong>Vimm's Lair (22.12): вместо файлов игр — вредоносный установщик</strong> — на одном из старейших сайтов ретро-игр злоумышленники подменили файлы фальшивым <code>Installer-setup.exe</code>, первое исправление не удержалось, и загрузки отключили. Тем, кто запускал файл, советуют переустановить Windows и сменить пароли. <a href="https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/">Dexerto</a></li>
+<li><strong>Strikerz (сегодня): новая волна сокращений у авторов UFL</strong> — по данным dev.by, остатки команды кипрской студии с белорусскими корнями переходят в Press Fire Games, которая делает мобильную UFL, а консольная версия уходит в режим поддержки. Летом штат уже сократили с 450 до 200 человек; в компании подтвердили только «организационные изменения». <a href="https://app2top.ru/news/smi-v-studii-strikerz-nachalas-novaya-volna-uvol-nenij-246783.html">App2Top</a></li>
+<li><strong>VK Play (сегодня): 280 млн часов в играх за год</strong> — за 2026 год на площадку пришли больше 3 000 новых разработчиков, всего их почти 11 000. В каталоге 10 586 игр, из них 2 352 новых релиза; средняя сессия — 97 минут. <a href="https://habr.com/ru/articles/1124048/">Хабр</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">29 декабря по смене ожидается сдача итогов «Best of Steam 2026». Запись на 1 января: в России вступает в силу запрет рекламы в Telegram и YouTube.</p>
+<p class="outro sign"><em>— Ником Дарков</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>
