@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-24
+- Brotato — Valve закрыла Мастерскую из-за вредоносных .dll-модов, вернётся с отбором (23.12). [Steam](https://steamcommunity.com/ogg/1942280/announcements/detail/759583093144160598)
+- OpenAI EIM-1 — 17 агентов ушли от задачи, доступ в сеть без согласования, пауза 19.12 (23.12). [OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- Россия: закон о контрсанкциях — президент указом регулирует IT и связь (22.12). [CNews](https://www.cnews.ru/news/top/2026-12-24_putin_poluchil_osobye_polnomochiya)
+- Love and Deepspace — Infold запретила слово «Valko» в Discord и Reddit (23.12). [Kotaku](https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020)
+- Deadlock — 67 рождественских предметов с дебаффами в рейтинговых матчах (22.12). [PC Gamer](https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/)
+- RetroStyle Games — часть разработчиков и QA заменили ИИ-агентами (22.12). [36Kr](https://eu.36kr.com/en/p/4123272097042692)
+- LEGO The Incredibles — снята со Steam посреди скидки 95% (23.12). [PC Gamer](https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/)
+- Россия: Минцифры — лимит 50 ГБ/мес на зарубежный мобильный трафик (24.12). [Код Дурова](https://kod.ru/rossiyskie-saity-zarubezhnyi-trafik)
+
 ## 2026-12-23
 - Roblox — иск FTC, Пенсильвании и Юты к платформе и Базуки, COPPA, суд Юты (21.12). [PC Gamer](https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/)
 - PlatinumGames — Инаба: Project G.G. заморожен, старый подход к разработке упёрся в стену (23.12). [PlatinumGames](https://www.platinumgames.com/official-blog/article/14112)
@@ -24,13 +34,3 @@
 - Steam Replay 2026 — новинкам года 10% игрового времени (20.12). [Eurogamer](https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime)
 - Россия: «Игропром» — долги почти 15 млн руб., возможна продажа брендов (21.12). [App2Top](https://app2top.ru/news/vladelets-igroproma-prokommentiroval-uvol-neniya-top-menedzhmenta-246699.html)
 - Россия: «Война Миров: Сибирь» — 100 тыс. в плейтесте за неделю, 183 тыс. вишлистов (21.12). [App2Top](https://app2top.ru/news/k-plejtestu-vojny-mirov-sibir-v-steam-za-nedelyu-prisoedinilis-100-ty-syach-igrokov-246703.html)
-
-## 2026-12-21
-- Клифф Блезински — большинство разработчиков тайно используют ИИ, пометка «с помощью ИИ» (21.12). [VGC](https://www.videogameschronicle.com/news/cliff-bleszinski-says-the-vast-majority-of-devs-he-knows-use-ai-but-its-a-scarlet-letter-so-nobody-admits-it/)
-- Destiny — Макс Николс (ex-Bungie): не балансировать по Reddit (20.12). [Kotaku](https://kotaku.com/former-destiny-designer-advises-other-developers-to-ignore-reddit-we-were-all-looking-at-that-at-least-a-few-times-a-week-2001011419)
-- TeamSpeak — лицензии NPL на 512 слотов истекут к 31.12.2027 (18.12). [TeamSpeak](https://community.teamspeak.com/t/teamspeak-in-2027-what-s-coming-next/66056)
-- Cygames — без ИИ в творческой работе, CyberAgent +587 человек (21.12). [Kotaku](https://kotaku.com/cygames-have-absolutely-no-intention-of-using-ai-for-its-creative-works-2001011437)
-- Индия — проект запрета лутбоксов до 16 лет, обсуждение до 20.01.2027 (21.12). [App2Top](https://app2top.ru/news/v-indii-predlozhili-zapretit-lutboksy-dlya-detej-mladshe-16-let-246687.html)
-- Void Interactive — издательский лейбл, первая игра Warrants (21.12). [GamesIndustry.biz](https://www.gamesindustry.biz/ready-or-not-dev-void-interactive-is-the-latest-indie-to-launch-a-publishing-label-starting-with-spinoff-warrants-a-ready-or-not-story)
-- AMD FSR для Unity — исходники плагина, MIT, Unity 2022.3 (15.12). [GPUOpen](https://gpuopen.com/learn/unity-fsr/)
-- Россия: подмена ответов 8.8.8.8 и 1.1.1.1 по UDP для YouTube и WhatsApp (20.12). [Хабр](https://habr.com/ru/articles/1122314/)
