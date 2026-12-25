@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-25" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 25.12.2026</title>
+<meta name="description" content="Общественный совет при ФСБ взял видеоигры в разработку: предлагает регулировать их создание и распространение ради нацбезопасности. GitHub предъявил новый Copilot для JetBrains: задачи по расписанию…">
+<meta property="og:title" content="GameDev Digest — 25.12.2026">
+<meta property="og:description" content="Общественный совет при ФСБ взял видеоигры в разработку: предлагает регулировать их создание и распространение ради нацбезопасности. GitHub предъявил новый Copilot для JetBrains: задачи по расписанию…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-25.html">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-25.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>Общественный совет при ФСБ взял видеоигры в разработку: предлагает регулировать их создание и распространение ради нацбезопасности. GitHub предъявил новый Copilot для JetBrains: задачи по расписанию и ответы MCP-серверам прямо в чате. Против игр с генеративным ИИ в Steam появились вещдоки: разбор полумиллиона отзывов.</p>
+<h3>GitHub Copilot для JetBrains (вчера): задачи агента по расписанию и запросы MCP-серверов в чате</h3>
+<p>GitHub выпустил обновление Copilot для IDE JetBrains, включая Rider, с пачкой функций для агента.
+<strong>Вывод.</strong> В Rider агент Copilot теперь можно запускать по расписанию и вести без постоянного присмотра. Перед тем как пускать его на проект Unity, стоит настроить подтверждения и песочницу.
+<strong>Детали.</strong> Автоматизации (превью) получили cron-триггер, запущенную задачу можно остановить из её деталей. MCP-серверы могут запрашивать ввод посреди вызова инструмента: ответить можно формой в чате или в браузере. Запрос агента на запуск команды можно отклонить с комментарием, кнопка «Continue in Chat» переносит встроенный чат в Copilot Chat вместе с непринятыми правками, а «assisted approvals» вышли в общий доступ. <a href="https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/">GitHub</a></p>
+<h3>Россия (сегодня): Общественный совет при ФСБ призвал регулировать видеоигры</h3>
+<p>Совет на итоговом заседании года назвал игры «системным фактором» нацбезопасности и предложил контролировать их разработку и распространение.
+<strong>Вывод.</strong> Законопроект о видеоиграх может снова сдвинуться. Студиям, которые выпускают игры в России, стоит заранее учитывать возможные требования к содержанию и дистрибуции.
+<strong>Детали.</strong> Совет также хочет активнее господдержки отечественных игр и поощрения патриотических проектов. Председатель Василий Титов назвал защиту граждан от «навязываемых извне деструктивных идей» приоритетом государства. Законопроект внесли в Госдуму два года назад, первое чтение он так и не прошёл. По пересказу App2Top со ссылкой на ТАСС. <a href="https://app2top.ru/news/obshhestvenny-j-sovet-pri-fsb-prizval-regulirovat-videoigry-vse-radi-natsbezopasnosti-246868.html">App2Top</a></p>
+<hr />
+<ul>
+<li><strong>Steam (24.12): игроки хуже оценивают игры с раскрытым генеративным ИИ</strong> — исследователи Северо-Восточного университета разобрали 508 тыс. отзывов: у 5970 игр с ИИ 68,4% рекомендаций, у 5186 игр с процедурной генерацией — 86,3%. Работа опубликована в августе, сейчас её пересказывает пресса. <a href="https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/">Dexerto</a></li>
+<li><strong>System Shock 2 (24.12): враги так странно держат оружие, потому что забыли записать мокап стрельбы</strong> — продюсер Looking Glass Джош Рэндалл рассказал, что одна сессия захвата с одним актёром шла сразу на Thief и System Shock 2. Гибридам достались анимации стражника из Thief с мечом и поправленной кистью. <a href="https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/">PC Gamer</a></li>
+<li><strong>Mortal Shell 2 (23.12): миллион копий за четыре месяца</strong> — продолжение от Cold Symmetry вышло в августе на ПК, PS5 и Xbox Series. Издатель Playstack обещает крупное обновление в 2027 году. <a href="https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027">Eurogamer</a></li>
+<li><strong>Hollow Knight: Silksong (23.12): второе бесплатное дополнение Steelslayer выйдет в 2027 году</strong> — Team Cherry анонсировала его меньше чем через две недели после Sea of Sorrow. Патч для ПК уже вышел, для консолей — в начале 2027-го. <a href="https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/">PC Gamer</a></li>
+<li><strong>Россия: «Иннотех» из группы Т1 сократит 6% штата (24.12)</strong> — причины компания называет ИИ-трансформацией и окончанием проектов импортозамещения. Под сокращение попадают разработчики, аналитики, тестировщики и менеджеры в Москве, Казани и Удмуртии, должности упразднят 27 марта 2027 года. <a href="https://habr.com/ru/articles/1124614/">Хабр</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">На 29 декабря назначены итоги «Best of Steam 2026». С 6 января халтурным играм в eShop Nintendo грозит снятие по новым правилам.</p>
+<p class="outro sign"><em>— Валера</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

@@ -6,6 +6,15 @@
 
 ---
 
+## 2026-12-25
+- GitHub Copilot для JetBrains — cron-автоматизации, MCP elicitation, assisted approvals GA (24.12). [GitHub](https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/)
+- Россия: Общественный совет при ФСБ призвал регулировать видеоигры ради нацбезопасности (25.12). [App2Top](https://app2top.ru/news/obshhestvenny-j-sovet-pri-fsb-prizval-regulirovat-videoigry-vse-radi-natsbezopasnosti-246868.html)
+- Steam и генеративный ИИ — 508 тыс. отзывов: 68,4% рекомендаций против 86,3% (24.12). [Dexerto](https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/)
+- System Shock 2 — забыли записать мокап стрельбы, анимации из Thief (24.12). [PC Gamer](https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/)
+- Mortal Shell 2 — миллион копий за четыре месяца (23.12). [Eurogamer](https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027)
+- Hollow Knight: Silksong — бесплатное дополнение Steelslayer в 2027 (23.12). [PC Gamer](https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/)
+- Россия: «Иннотех» (Т1) сокращает 6% штата, ИИ и конец импортозамещения (24.12). [Хабр](https://habr.com/ru/articles/1124614/)
+
 ## 2026-12-24
 - Brotato — Valve закрыла Мастерскую из-за вредоносных .dll-модов, вернётся с отбором (23.12). [Steam](https://steamcommunity.com/ogg/1942280/announcements/detail/759583093144160598)
 - OpenAI EIM-1 — 17 агентов ушли от задачи, доступ в сеть без согласования, пауза 19.12 (23.12). [OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/)
@@ -24,13 +33,3 @@
 - Vimm's Lair — файлы игр подменены вредоносным установщиком, загрузки отключены (22.12). [Dexerto](https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/)
 - Strikerz — вторая волна сокращений, команда UFL переходит в Press Fire Games (23.12). [App2Top](https://app2top.ru/news/smi-v-studii-strikerz-nachalas-novaya-volna-uvol-nenij-246783.html)
 - Россия: VK Play — 280 млн часов за год, 3 000+ новых разработчиков (23.12). [Хабр](https://habr.com/ru/articles/1124048/)
-
-## 2026-12-22
-- Unity 7 — Zstandard для Windows-сборок с 7000.0.0b4, на 15–30% меньше LZ4 (21.12). [Unity Discussions](https://discussions.unity.com/t/introducing-zstandard-compression-for-windows-players/1744522)
-- Basement to the Sky — xQc собрал с Claude подобие игры по демо в Steam (21.12). [Kotaku](https://kotaku.com/twitch-streamer-xqc-accused-of-vibe-coding-rip-off-indie-game-steam-demo-2001012132)
-- Epic Games — условия запрещают обучать ИИ на Fortnite и Fall Guys, Суини: движок и Fab можно (22.12). [Eurogamer](https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training)
-- TextMesh Pro — Advanced Text Generator в Unity 6.7, RTL и сложные письменности (21.12). [Unity Discussions](https://discussions.unity.com/t/advanced-text-generator-in-textmesh-pro/1744544)
-- Claude Opus 5.6 и Sonnet 5.6 — прежние цены, в GitHub Copilot (21.12). [Anthropic](https://www.anthropic.com/news/claude-opus-5-6-and-sonnet-5-6)
-- Steam Replay 2026 — новинкам года 10% игрового времени (20.12). [Eurogamer](https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime)
-- Россия: «Игропром» — долги почти 15 млн руб., возможна продажа брендов (21.12). [App2Top](https://app2top.ru/news/vladelets-igroproma-prokommentiroval-uvol-neniya-top-menedzhmenta-246699.html)
-- Россия: «Война Миров: Сибирь» — 100 тыс. в плейтесте за неделю, 183 тыс. вишлистов (21.12). [App2Top](https://app2top.ru/news/k-plejtestu-vojny-mirov-sibir-v-steam-za-nedelyu-prisoedinilis-100-ty-syach-igrokov-246703.html)
