@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-26" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 26.12.2026</title>
+<meta name="description" content="«Яндекс Игры» вводят взнос за публикацию: с 1 февраля отправка новой игры на модерацию обойдётся в 5 000 рублей, причина — лавина заявок. В Dota 2 констатирован дюп предметов, и Valve ответила банами…">
+<meta property="og:title" content="GameDev Digest — 26.12.2026">
+<meta property="og:description" content="«Яндекс Игры» вводят взнос за публикацию: с 1 февраля отправка новой игры на модерацию обойдётся в 5 000 рублей, причина — лавина заявок. В Dota 2 констатирован дюп предметов, и Valve ответила банами…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-26.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-26.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>«Яндекс Игры» вводят взнос за публикацию: с 1 февраля отправка новой игры на модерацию обойдётся в 5 000 рублей, причина — лавина заявок. В Dota 2 констатирован дюп предметов, и Valve ответила банами до 2038 года. Unity выпустила Multiplayer Services 2.6.0: по новому протоколу лобби разделяются по версии сборки.</p>
+<h3>«Яндекс Игры» (вчера): публикация новой игры станет платной</h3>
+<p>С 1 февраля 2027 года отправка новой игры на модерацию будет стоить 5 000 рублей без НДС.
+<strong>Вывод.</strong> Для Unity-разработчиков с WebGL-сборками площадка перестаёт быть бесплатной витриной для проб. Заливать сырые прототипы станет дорого, а обновления опубликованных игр останутся бесплатными.
+<strong>Детали.</strong> В цену входят пять кругов модерации. По словам «Яндекса», заявок за год стало в 7–9 раз больше, во многом из-за ИИ-инструментов. Взнос вернётся бонусом в 5 000 рублей, когда игра заработает первые 10 тысяч. Черновики тоже останутся бесплатными. <a href="https://t.me/yangamesdevnews/543">Telegram «Яндекс Игр»</a>, <a href="https://app2top.ru/news/publikatsiya-v-yandeks-igrah-stanet-platnoj-246898.html">App2Top</a></p>
+<h3>Dota 2 (24.12): Valve забанила дюперов до 19 января 2038 года</h3>
+<p><img alt="Dota 2" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570/header.jpg" />
+После экстренных серверных исправлений 23.12 Valve начала волну банов за дюп предметов и команд.
+<strong>Вывод.</strong> Дюп команд — классическая дыра, когда сервер доверяет клиенту. Блокировка до 2038 года — это потолок 32-битного Unix-времени, то есть бан фактически навсегда.
+<strong>Детали.</strong> Дюп давал почти бесконечное золото в первую минуту матча и повторные касты Pulse Nova у Leshrac. Аналитик Team Spirit Марк sikle Лерман насчитал 98 матчей и 73 аккаунта, 43 из них забанили в первой волне. По его словам, <a href="https://www.strafe.com/news/read/valve-bans-dota-2-cheaters-until-2038-over-multiple-exploits/#:~:text=Majority%20of%20these%20cheaters%20have%20already%20been%20banned">«большинство этих читеров уже забанены»</a>. Баги, по сообщениям, в основном нашли с помощью ИИ; поста Valve нет, по пересказу Strafe. <a href="https://www.strafe.com/news/read/valve-bans-dota-2-cheaters-until-2038-over-multiple-exploits/">Strafe</a></p>
+<h3>Unity Multiplayer Services 2.6.0 (23.12): сессии по версии сборки и CancellationToken</h3>
+<p>Unity выпустила новую версию пакета Multiplayer Services с привязкой игроков сессии к Netcode.
+<strong>Вывод.</strong> Игроки на разных сборках больше не попадут в одно лобби, а долгие сетевые вызовы теперь можно отменять штатно. Это снимает две частые самописные обвязки.
+<strong>Детали.</strong> <code>SessionOptions.WithPlayerMapping</code> сопоставляет client ID из Netcode for GameObjects с игроками сессии, поиск работает в обе стороны: <code>ISession.TryGetPlayerId</code> и <code>IReadOnlyPlayer.TryGetClientId</code>. Лобби и сессии с <code>FilterByReleaseId</code> видны только игрокам того же Live Release. Большинство вызовов для сессий, выделенных серверов и добора игроков теперь принимают <code>CancellationToken</code>. <a href="https://discussions.unity.com/t/1744710">Unity Discussions</a></p>
+<hr />
+<ul>
+<li><strong>Take-Two и VODKA (24.12): после DMCA на 2 441 репозиторий закрылся фанатский ПК-порт GTA VI</strong> — VODKA не содержал файлов игры, но Take-Two настаивает, что такие порты опираются на утёкшие консольные сборки. Автор SKUZA <a href="https://www.keengamer.com/articles/news/gta-6-pc-port-vodka-is-discontinued-two-days-after-take-twos-takedown/#:~:text=I%20will%20no%20longer%20be%20developing%2C%20maintaining%20or%20distributing">«больше не будет разрабатывать, поддерживать и распространять проект»</a>. Заодно Take-Two подала заявки на товарный знак SixM: под этим именем уже работали фанатские мультиплеерные проекты. <a href="https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md">GitHub DMCA</a></li>
+<li><strong>Россия: мировой суд оштрафовал GitHub за нелокализацию данных (24.12)</strong> — решение вынесено 21.12 по части 8 статьи 13.11 КоАП, сумму не раскрыли. Штраф сам по себе не означает блокировку. <a href="https://kod.ru/github-sud-delo-zaversheno">Код Дурова</a></li>
+<li><strong>KOTOR Remake (24.12): Saber объяснила пять лет тишины</strong> — глава Saber Мэтт Карч сказал, что ремейк оказался слишком большим для Aspyr, и разработку передали Saber Serbia. Генеративный ИИ в проекте не используют, даты выхода нет. <a href="https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/">PC Gamer</a></li>
+<li><strong>LEGO Racers (25.12): новые трассы спустя 27 лет</strong> — фанат Navigator Sharp добавил в браузерный ремейк Step On It круг из четырёх трасс и улучшенный конструктор машин. Помогали разработчики оригинала из High Voltage, взяли вырезанные идеи. <a href="https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486">Kotaku</a></li>
+<li><strong>Meta (24.12): суд Амстердама запретил продажу умных очков в Нидерландах</strong> — суд счёл нарушение приватности масштабным и запретил обучать ИИ на записях жителей страны без правового основания. С 18 января штраф — 100 тыс. евро в день, Meta будет обжаловать. <a href="https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/">PC Gamer</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">С 1 января вступает в силу запрет рекламы в Telegram и YouTube, и протокол продвижения российских игр придётся переписать. 11 января Верховный суд США заслушает спор Apple и Epic о комиссии за внешние ссылки на оплату, заключение — позже.</p>
+<p class="outro sign"><em>— Мирча Мортяну</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

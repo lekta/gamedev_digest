@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-26
+- Россия: «Яндекс Игры» — взнос 5 000 ₽ за модерацию новой игры с 01.02.2027 (25.12). [Telegram](https://t.me/yangamesdevnews/543)
+- Dota 2 — баны дюперов до 19.01.2038, 73 аккаунта по подсчёту sikle (24.12). [Strafe](https://www.strafe.com/news/read/valve-bans-dota-2-cheaters-until-2038-over-multiple-exploits/)
+- Unity Multiplayer Services 2.6.0 — WithPlayerMapping, FilterByReleaseId, CancellationToken (23.12). [Unity Discussions](https://discussions.unity.com/t/1744710)
+- Take-Two — DMCA на 2 441 репозиторий, VODKA закрыт; заявка на товарный знак SixM (24.12). [GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md)
+- Россия: мировой суд оштрафовал GitHub за нелокализацию данных, сумма не раскрыта (24.12). [Код Дурова](https://kod.ru/github-sud-delo-zaversheno)
+- KOTOR Remake — Saber: проект был слишком большим для Aspyr, разработка у Saber Serbia (24.12). [PC Gamer](https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/)
+- LEGO Racers — фанатский ремейк Step On It получил четыре трассы (25.12). [Kotaku](https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486)
+- Meta — суд Амстердама запретил продажу умных очков в Нидерландах (24.12). [PC Gamer](https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/)
+
 ## 2026-12-25
 - GitHub Copilot для JetBrains — cron-автоматизации, MCP elicitation, assisted approvals GA (24.12). [GitHub](https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/)
 - Россия: Общественный совет при ФСБ призвал регулировать видеоигры ради нацбезопасности (25.12). [App2Top](https://app2top.ru/news/obshhestvenny-j-sovet-pri-fsb-prizval-regulirovat-videoigry-vse-radi-natsbezopasnosti-246868.html)
@@ -24,12 +34,3 @@
 - RetroStyle Games — часть разработчиков и QA заменили ИИ-агентами (22.12). [36Kr](https://eu.36kr.com/en/p/4123272097042692)
 - LEGO The Incredibles — снята со Steam посреди скидки 95% (23.12). [PC Gamer](https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/)
 - Россия: Минцифры — лимит 50 ГБ/мес на зарубежный мобильный трафик (24.12). [Код Дурова](https://kod.ru/rossiyskie-saity-zarubezhnyi-trafik)
-
-## 2026-12-23
-- Roblox — иск FTC, Пенсильвании и Юты к платформе и Базуки, COPPA, суд Юты (21.12). [PC Gamer](https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/)
-- PlatinumGames — Инаба: Project G.G. заморожен, старый подход к разработке упёрся в стену (23.12). [PlatinumGames](https://www.platinumgames.com/official-blog/article/14112)
-- GPT-Ada — закрытое превью в GitHub Copilot Business/Enterprise (21.12). [GitHub](https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/)
-- Drunken Goddess Reflux — 3 млн копий за две недели без публичного демо (22.12). [PC Gamer](https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/)
-- Vimm's Lair — файлы игр подменены вредоносным установщиком, загрузки отключены (22.12). [Dexerto](https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/)
-- Strikerz — вторая волна сокращений, команда UFL переходит в Press Fire Games (23.12). [App2Top](https://app2top.ru/news/smi-v-studii-strikerz-nachalas-novaya-volna-uvol-nenij-246783.html)
-- Россия: VK Play — 280 млн часов за год, 3 000+ новых разработчиков (23.12). [Хабр](https://habr.com/ru/articles/1124048/)
