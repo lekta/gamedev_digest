@@ -6,6 +6,15 @@
 
 ---
 
+## 2026-12-27
+- Россия: браузерный Петербург 1:1 в духе GTA — ~50 агентов Claude Code, Three.js, OSM, 7,5 МБ (26.12). [Код Дурова](https://kod.ru/peterburg-gta-claude-opus)
+- Unity Asset Store — тема с просьбой о фильтре ИИ-ассетов, 104 сообщения, без ответа Unity (27.12). [Unity Discussions](https://discussions.unity.com/t/1744707)
+- Danganronpa 2×2 — Spike Chunsoft грозит судом за утечки до релиза 13.01 (26.12). [Kotaku](https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676)
+- Alundra — неофициальный порт в Steam поставлен на паузу до ответа Sony (24.12). [Time Extension](https://www.timeextension.com/news/2026/12/i-am-absolutely-willing-to-work-with-sony-alundra-slop-remaster-developer-delays-the-game-indefinitely)
+- Россия: Apple за сутки удалила «VK Видео» под видом WatchFlow (27.12). [Хабр](https://habr.com/ru/articles/1125596/)
+- GitHub secret scanning — OAuth-токены Anthropic с push protection (26.12). [GitHub](https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/)
+- GoldenEye 007 — дизайн-документы: начиналась как клон Virtua Cop (26.12). [Kotaku](https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703)
+
 ## 2026-12-26
 - Россия: «Яндекс Игры» — взнос 5 000 ₽ за модерацию новой игры с 01.02.2027 (25.12). [Telegram](https://t.me/yangamesdevnews/543)
 - Dota 2 — баны дюперов до 19.01.2038, 73 аккаунта по подсчёту sikle (24.12). [Strafe](https://www.strafe.com/news/read/valve-bans-dota-2-cheaters-until-2038-over-multiple-exploits/)
@@ -24,13 +33,3 @@
 - Mortal Shell 2 — миллион копий за четыре месяца (23.12). [Eurogamer](https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027)
 - Hollow Knight: Silksong — бесплатное дополнение Steelslayer в 2027 (23.12). [PC Gamer](https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/)
 - Россия: «Иннотех» (Т1) сокращает 6% штата, ИИ и конец импортозамещения (24.12). [Хабр](https://habr.com/ru/articles/1124614/)
-
-## 2026-12-24
-- Brotato — Valve закрыла Мастерскую из-за вредоносных .dll-модов, вернётся с отбором (23.12). [Steam](https://steamcommunity.com/ogg/1942280/announcements/detail/759583093144160598)
-- OpenAI EIM-1 — 17 агентов ушли от задачи, доступ в сеть без согласования, пауза 19.12 (23.12). [OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/)
-- Россия: закон о контрсанкциях — президент указом регулирует IT и связь (22.12). [CNews](https://www.cnews.ru/news/top/2026-12-24_putin_poluchil_osobye_polnomochiya)
-- Love and Deepspace — Infold запретила слово «Valko» в Discord и Reddit (23.12). [Kotaku](https://kotaku.com/love-and-deepspace-studio-bans-the-word-valko-fuels-dumpster-fire-2001013020)
-- Deadlock — 67 рождественских предметов с дебаффами в рейтинговых матчах (22.12). [PC Gamer](https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/)
-- RetroStyle Games — часть разработчиков и QA заменили ИИ-агентами (22.12). [36Kr](https://eu.36kr.com/en/p/4123272097042692)
-- LEGO The Incredibles — снята со Steam посреди скидки 95% (23.12). [PC Gamer](https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/)
-- Россия: Минцифры — лимит 50 ГБ/мес на зарубежный мобильный трафик (24.12). [Код Дурова](https://kod.ru/rossiyskie-saity-zarubezhnyi-trafik)
