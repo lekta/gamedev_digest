@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-28" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 28.12.2026</title>
+<meta name="description" content="JetBrains завезла в ReSharper 2026.3.2.1 свои API-ключи для Claude, Codex и Junie и поиск по коду для ИИ-агентов. Marbles on Stream пометила ИИ в Steam, и стримеры списали игру из эфиров. ИТ-ипотека…">
+<meta property="og:title" content="GameDev Digest — 28.12.2026">
+<meta property="og:description" content="JetBrains завезла в ReSharper 2026.3.2.1 свои API-ключи для Claude, Codex и Junie и поиск по коду для ИИ-агентов. Marbles on Stream пометила ИИ в Steam, и стримеры списали игру из эфиров. ИТ-ипотека…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-28.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-28.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>JetBrains завезла в ReSharper 2026.3.2.1 свои API-ключи для Claude, Codex и Junie и поиск по коду для ИИ-агентов. Marbles on Stream пометила ИИ в Steam, и стримеры списали игру из эфиров. ИТ-ипотека закрывается 31 декабря, а смета на замену не сходится ни у одного из 19 опрошенных регионов.</p>
+<h3>ReSharper 2026.3.2.1 (сегодня): свои ключи для ИИ и поиск для агентов</h3>
+<p>Вышло последнее в этом году обновление ReSharper: свои API-ключи в ИИ-чате и навык поиска для агентов.
+<strong>Вывод.</strong> Кто пишет код для Unity в Visual Studio, может подключить Claude или Codex по своему ключу, без подписки JetBrains AI. Агент ищет реализации и использования через ReSharper, а не через <code>grep</code>, поэтому читает меньше лишнего и тратит меньше токенов.
+<strong>Детали.</strong> Есть готовые настройки для Anthropic, OpenAI, LiteLLM и OpenRouter, а также свой провайдер с API OpenAI, Anthropic или Gemini. <a href="https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/#:~:text=All%20requests%20go%20straight%20to%20your%20chosen%20provider">«Все запросы идут прямо к выбранному провайдеру, минуя JetBrains AI»</a>. В Codex теперь можно войти с подпиской ChatGPT. Кроме того, исправлены зависание при сочетании клавиш поверх модального окна и падение при закрытии Visual Studio 2026: обо всех трёх проблемах сообщила сама Microsoft. <a href="https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/">JetBrains</a></p>
+<h3>Marbles on Stream (27.12): пометка ИИ в Steam обернулась бойкотом стримеров</h3>
+<p><img alt="Marbles on Stream" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1170970/e966c8c9129a9de75b3e26ac27c892e7cd4c5e77/header.jpg" />
+Pixel by Pixel Studios раскрыла в Steam генеративный ИИ в артах, и стримеры начали отказываться от игры.
+<strong>Вывод.</strong> Бесплатная гонка шариков для чата Twitch живёт стримерами, и пометки ИИ даже на промо-картинках хватило, чтобы ядро аудитории развернулось. Раскрытие в Steam читают не только игроки, но и партнёры.
+<strong>Детали.</strong> По подсчёту самой студии, за первые 35 часов вышел 21 отзыв, 20 из них отрицательные, и все про ИИ. Студия возражает, что художники по-прежнему делают модели и анимации, а ИИ помог починить давний вылет: <a href="https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/#:~:text=not%20cut%20a%20single%20job%20because%20of%20AI">«Мы не сократили ни одного человека из-за ИИ»</a>. По словам студии, игру за год запускали больше 22 тысяч стримеров. MurphyObv убирает её из эфиров, а BlairBears рассказала, что её изображение для промо дважды пропустили через ИИ. <a href="https://store.steampowered.com/app/1170970/Marbles_on_Stream/">Steam</a>, <a href="https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/">Dexerto</a></p>
+<h3>Россия: ИТ-ипотека (сегодня): регионы не готовы её подхватить</h3>
+<p>Ни один из 19 регионов, ответивших «Ведомостям», не будет субсидировать ИТ-ипотеку из своего бюджета.
+<strong>Вывод.</strong> Для разработчиков в регионах льготная ставка 6% остаётся только по кредитам, выданным до 31 декабря включительно. Замены с 2027 года пока нет.
+<strong>Детали.</strong> 14 декабря Максут Шадаев попросил регионы помогать айтишникам с жильём за свой счёт. Денег на 2027–2029 годы нет у Якутии, Белгородской, Курской, Орловской, Саратовской, Тульской и Ярославской областей. Татарстан, третий по числу таких кредитов, тоже не нашёл средств. Валентин Макаров из «Руссофта» ждёт, что айтишники в регионах активнее займутся поиском работы за рубежом. Данные «Ведомостей» по пересказу Кода Дурова. <a href="https://kod.ru/it-ipoteka-regiony-2027">Код Дурова</a></p>
+<hr />
+<ul>
+<li><strong>Sonic the Hedgehog (27.12): всплыли исходники первых игр</strong> — The Hidden Palace опубликовала код Sonic 1, Sonic 2 и Dr. Robotnik's Mean Bean Machine, который когда-то отдавали подрядчикам для портов. В нём нашлись неиспользованные спрайты звериной рок-группы, потерянные уровни и текст песни Билли Джоэла. Юдзи Нака ответил, что ему стыдно: не хватило времени, и место в ROM ушло под голос «SEGA!». <a href="https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938">Kotaku</a></li>
+<li><strong>VRChat (27.12): новый рекорд онлайна в Steam</strong> — игра на Unity набрала 89 979 одновременных игроков. Почти через десять лет после выхода она снова ставит рекорды к Новому году, когда люди пробуют новые гарнитуры. <a href="https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/">PC Gamer</a></li>
+<li><strong>Jak X: Combat Racing (26.12): фанатский порт на ПК без ИИ</strong> — OpenGOAL выпустил бету четвёртой игры серии после декомпиляции Jak 1–3, с офлайн-режимами и разделённым экраном. По пересказу PC Gamer, проект не принимает код, написанный вместе с ИИ-агентами. <a href="https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/">PC Gamer</a></li>
+<li><strong>Steamworks (28.12): проверка разработчиков за пять минут</strong> — по наблюдениям Automaton Media, Valve переводит верификацию на сторонний сервис Sumsub: документы и при необходимости веб-камера вместо недель ожидания. Valve изменения не объявляла. <a href="https://app2top.ru/news/po-sluham-valve-uskorila-verifikatsiyu-razrabotchikov-v-steam-246921.html">App2Top</a></li>
+<li><strong>Doja Cat (28.12): «мошенничество» Square Enix оказалось фишингом</strong> — певица публично обвинила Square Enix в том, что потеряла доступ к аккаунту, а через полдня признала, что перешла по поддельной ссылке. <a href="https://www.dexerto.com/gaming/doja-cat-apologizes-after-wrongly-accusing-square-enix-of-scamming-her-3439593/">Dexerto</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">1 января в России вступает запрет рекламы в Telegram и YouTube, и продвижение студиям придётся латать заново. 6 января Nintendo начнёт списывать халтуру из eShop по новым правилам.</p>
+<p class="outro sign"><em>— Палыч</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

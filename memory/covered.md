@@ -6,6 +6,16 @@
 
 ---
 
+## 2026-12-28
+- ReSharper 2026.3.2.1 — свои API-ключи для Claude/Codex/Junie, навык Search для агентов, фиксы VS 2026 (28.12). [JetBrains](https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/)
+- Marbles on Stream — пометка ИИ в Steam, ревью-бомба, стримеры уходят (27.12). [Dexerto](https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/)
+- Россия: ИТ-ипотека — ни один из 19 регионов не готов субсидировать с 2027 (28.12). [Код Дурова](https://kod.ru/it-ipoteka-regiony-2027)
+- Sonic 1/2 и Mean Bean Machine — исходники от The Hidden Palace, ответ Юдзи Наки (27.12). [Kotaku](https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938)
+- VRChat — рекорд онлайна в Steam, 89 979 (27.12). [PC Gamer](https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/)
+- Jak X: Combat Racing — бета порта OpenGOAL, без ИИ-кода (26.12). [PC Gamer](https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/)
+- Steamworks — по слухам, верификация через Sumsub за ~5 минут (28.12). [App2Top](https://app2top.ru/news/po-sluham-valve-uskorila-verifikatsiyu-razrabotchikov-v-steam-246921.html)
+- Doja Cat — обвинила Square Enix, оказалось фишингом (28.12). [Dexerto](https://www.dexerto.com/gaming/doja-cat-apologizes-after-wrongly-accusing-square-enix-of-scamming-her-3439593/)
+
 ## 2026-12-27
 - Россия: браузерный Петербург 1:1 в духе GTA — ~50 агентов Claude Code, Three.js, OSM, 7,5 МБ (26.12). [Код Дурова](https://kod.ru/peterburg-gta-claude-opus)
 - Unity Asset Store — тема с просьбой о фильтре ИИ-ассетов, 104 сообщения, без ответа Unity (27.12). [Unity Discussions](https://discussions.unity.com/t/1744707)
@@ -24,12 +34,3 @@
 - KOTOR Remake — Saber: проект был слишком большим для Aspyr, разработка у Saber Serbia (24.12). [PC Gamer](https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/)
 - LEGO Racers — фанатский ремейк Step On It получил четыре трассы (25.12). [Kotaku](https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486)
 - Meta — суд Амстердама запретил продажу умных очков в Нидерландах (24.12). [PC Gamer](https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/)
-
-## 2026-12-25
-- GitHub Copilot для JetBrains — cron-автоматизации, MCP elicitation, assisted approvals GA (24.12). [GitHub](https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/)
-- Россия: Общественный совет при ФСБ призвал регулировать видеоигры ради нацбезопасности (25.12). [App2Top](https://app2top.ru/news/obshhestvenny-j-sovet-pri-fsb-prizval-regulirovat-videoigry-vse-radi-natsbezopasnosti-246868.html)
-- Steam и генеративный ИИ — 508 тыс. отзывов: 68,4% рекомендаций против 86,3% (24.12). [Dexerto](https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/)
-- System Shock 2 — забыли записать мокап стрельбы, анимации из Thief (24.12). [PC Gamer](https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/)
-- Mortal Shell 2 — миллион копий за четыре месяца (23.12). [Eurogamer](https://www.eurogamer.net/mortal-shell-2-one-million-sales-major-update-2027)
-- Hollow Knight: Silksong — бесплатное дополнение Steelslayer в 2027 (23.12). [PC Gamer](https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/)
-- Россия: «Иннотех» (Т1) сокращает 6% штата, ИИ и конец импортозамещения (24.12). [Хабр](https://habr.com/ru/articles/1124614/)
