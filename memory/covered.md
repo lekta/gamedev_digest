@@ -6,6 +6,14 @@
 
 ---
 
+## 2026-12-29
+- Tabletop Simulator — Berserk Games: ИИ-ассистент в коде из-за ухода систем Unity, ИИ-арт отрицает (24.12). [Berserk Games](https://tabletopsimulator.com/ai-statement)
+- Россия: 4A Games (Metro) — в реестре нежелательных организаций, решение ГП от 17.12 (29.12). [Код Дурова](https://kod.ru/metro-4a-games-nezhelatelnaya)
+- Gesundheit! — Matt Hammill: страница в Steam от Revolutionary Concepts без лицензии (22.12). [Kotaku](https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201)
+- Crab Game — рекорд онлайна 84 тыс. после раскрытия Megabonk (25.12). [GGRecon](https://www.ggrecon.com/articles/crab-game-steam-record-christmas/)
+- New World — Amazon закрыла фанатский сервер Project Azoth, команда делает Project Ashlight (22.12). [Gamemeca](https://www.gamemeca.com/en/view.php?gid=1786296)
+- Россия: Spotify — массовые отмены Premium у россиян (29.12). [Код Дурова](https://kod.ru/spotify-otmena-premium)
+
 ## 2026-12-28
 - ReSharper 2026.3.2.1 — свои API-ключи для Claude/Codex/Junie, навык Search для агентов, фиксы VS 2026 (28.12). [JetBrains](https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/)
 - Marbles on Stream — пометка ИИ в Steam, ревью-бомба, стримеры уходят (27.12). [Dexerto](https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/)
@@ -24,13 +32,3 @@
 - Россия: Apple за сутки удалила «VK Видео» под видом WatchFlow (27.12). [Хабр](https://habr.com/ru/articles/1125596/)
 - GitHub secret scanning — OAuth-токены Anthropic с push protection (26.12). [GitHub](https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/)
 - GoldenEye 007 — дизайн-документы: начиналась как клон Virtua Cop (26.12). [Kotaku](https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703)
-
-## 2026-12-26
-- Россия: «Яндекс Игры» — взнос 5 000 ₽ за модерацию новой игры с 01.02.2027 (25.12). [Telegram](https://t.me/yangamesdevnews/543)
-- Dota 2 — баны дюперов до 19.01.2038, 73 аккаунта по подсчёту sikle (24.12). [Strafe](https://www.strafe.com/news/read/valve-bans-dota-2-cheaters-until-2038-over-multiple-exploits/)
-- Unity Multiplayer Services 2.6.0 — WithPlayerMapping, FilterByReleaseId, CancellationToken (23.12). [Unity Discussions](https://discussions.unity.com/t/1744710)
-- Take-Two — DMCA на 2 441 репозиторий, VODKA закрыт; заявка на товарный знак SixM (24.12). [GitHub](https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md)
-- Россия: мировой суд оштрафовал GitHub за нелокализацию данных, сумма не раскрыта (24.12). [Код Дурова](https://kod.ru/github-sud-delo-zaversheno)
-- KOTOR Remake — Saber: проект был слишком большим для Aspyr, разработка у Saber Serbia (24.12). [PC Gamer](https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/)
-- LEGO Racers — фанатский ремейк Step On It получил четыре трассы (25.12). [Kotaku](https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486)
-- Meta — суд Амстердама запретил продажу умных очков в Нидерландах (24.12). [PC Gamer](https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/)
