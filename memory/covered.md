@@ -6,6 +6,14 @@
 
 ---
 
+## 2026-12-30
+- Dolphin — в обновление 2612 влили исправление от Claude вопреки запрету ИИ-кода, правила пересматривают (29.12). [Kotaku](https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491)
+- Россия: «Акелла» — Postal III, «Корсары», «Трудно быть богом» сняты с продажи в Steam по запросу издателя (29.12). [DTF](https://dtf.ru/gameindustry/5505621-igry-izdatelstva-akella-snyaty-s-prodazhi-v-steam)
+- Draw a Lie — Bluespy Studios выпустила версию в Roblox до Steam (14.01) против ИИ-клонов (27.12). [Dexerto](https://www.dexerto.com/gaming/indie-dev-fights-ai-clones-by-putting-game-on-roblox-before-steam-3439616/)
+- Steam — больше 35 тыс. релизов за 2026, колонка PC Gamer против жёсткого отбора (29.12). [PC Gamer](https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/)
+- Geometry Dash — рекорд EmpanadR на Death Corridor с паузами, спор о читерстве (29.12). [Dexerto](https://www.dexerto.com/gaming/geometry-dash-fans-debate-if-pausing-is-cheating-after-near-impossible-levels-record-run-3440029/)
+- Россия: «Игропром» — экс-директор Куценко: расходы платили из своего кармана, совет отказаться от гранта ПФКИ (29.12). [App2Top](https://app2top.ru/news/by-vshij-kommercheskij-direktor-igroproma-my-oplachivali-chast-rashodov-na-vy-stavku-iz-svoego-karmana-247039.html)
+
 ## 2026-12-29
 - Tabletop Simulator — Berserk Games: ИИ-ассистент в коде из-за ухода систем Unity, ИИ-арт отрицает (24.12). [Berserk Games](https://tabletopsimulator.com/ai-statement)
 - Россия: 4A Games (Metro) — в реестре нежелательных организаций, решение ГП от 17.12 (29.12). [Код Дурова](https://kod.ru/metro-4a-games-nezhelatelnaya)
@@ -23,12 +31,3 @@
 - Jak X: Combat Racing — бета порта OpenGOAL, без ИИ-кода (26.12). [PC Gamer](https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/)
 - Steamworks — по слухам, верификация через Sumsub за ~5 минут (28.12). [App2Top](https://app2top.ru/news/po-sluham-valve-uskorila-verifikatsiyu-razrabotchikov-v-steam-246921.html)
 - Doja Cat — обвинила Square Enix, оказалось фишингом (28.12). [Dexerto](https://www.dexerto.com/gaming/doja-cat-apologizes-after-wrongly-accusing-square-enix-of-scamming-her-3439593/)
-
-## 2026-12-27
-- Россия: браузерный Петербург 1:1 в духе GTA — ~50 агентов Claude Code, Three.js, OSM, 7,5 МБ (26.12). [Код Дурова](https://kod.ru/peterburg-gta-claude-opus)
-- Unity Asset Store — тема с просьбой о фильтре ИИ-ассетов, 104 сообщения, без ответа Unity (27.12). [Unity Discussions](https://discussions.unity.com/t/1744707)
-- Danganronpa 2×2 — Spike Chunsoft грозит судом за утечки до релиза 13.01 (26.12). [Kotaku](https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676)
-- Alundra — неофициальный порт в Steam поставлен на паузу до ответа Sony (24.12). [Time Extension](https://www.timeextension.com/news/2026/12/i-am-absolutely-willing-to-work-with-sony-alundra-slop-remaster-developer-delays-the-game-indefinitely)
-- Россия: Apple за сутки удалила «VK Видео» под видом WatchFlow (27.12). [Хабр](https://habr.com/ru/articles/1125596/)
-- GitHub secret scanning — OAuth-токены Anthropic с push protection (26.12). [GitHub](https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/)
-- GoldenEye 007 — дизайн-документы: начиналась как клон Virtua Cop (26.12). [Kotaku](https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703)
