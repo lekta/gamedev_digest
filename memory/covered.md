@@ -6,6 +6,15 @@
 
 ---
 
+## 2026-12-31
+- Game UI Database — ИИ-копия от OpenGame (Риши Прасад) под тем же именем, Эдд Коутс обвиняет в краже (29.12). [Bluesky](https://bsky.app/profile/eddcoates.bsky.social/post/3n5tbzinwlc2p)
+- Россия: Google — обязательная проверка разработчиков Android с января, регистрация до 01.03, РФ не в исключениях (30.12). [Kod.ru](https://kod.ru/ustanovka-apk-android-2027)
+- Super Mario Bros. — TAS 56,8 с через выполнение кода в 1-2, найдено с Claude/Gemini, Микола Лысенко (30.12). [0fps](https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/)
+- WoW: Forever — аддон Wuber давал приоритет донатерам Ko-fi, убрано в 3.0 (30.12). [PC Gamer](https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/)
+- Twitch — удалил «лутбоксовые» эмодзи LUL с TotalBiscuit после жалобы Дженны Бейн (30.12). [Kotaku](https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840)
+- Россия: «Яндекс» — конец рекламы в Telegram и YouTube, штрафы с 01.01 (30.12). [CNews](https://www.cnews.ru/news/top/2026-12-31_yandeks_prekratil_monetizatsiyu)
+- Даниэль Вавра — прототип RPG в одиночку на Unreal с Claude (29.12). [Dexerto](https://www.dexerto.com/gaming/kingdom-come-director-is-making-an-ai-slop-rpg-all-by-himself-in-three-weeks-3439945/)
+
 ## 2026-12-30
 - Dolphin — в обновление 2612 влили исправление от Claude вопреки запрету ИИ-кода, правила пересматривают (29.12). [Kotaku](https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491)
 - Россия: «Акелла» — Postal III, «Корсары», «Трудно быть богом» сняты с продажи в Steam по запросу издателя (29.12). [DTF](https://dtf.ru/gameindustry/5505621-igry-izdatelstva-akella-snyaty-s-prodazhi-v-steam)
@@ -21,13 +30,3 @@
 - Crab Game — рекорд онлайна 84 тыс. после раскрытия Megabonk (25.12). [GGRecon](https://www.ggrecon.com/articles/crab-game-steam-record-christmas/)
 - New World — Amazon закрыла фанатский сервер Project Azoth, команда делает Project Ashlight (22.12). [Gamemeca](https://www.gamemeca.com/en/view.php?gid=1786296)
 - Россия: Spotify — массовые отмены Premium у россиян (29.12). [Код Дурова](https://kod.ru/spotify-otmena-premium)
-
-## 2026-12-28
-- ReSharper 2026.3.2.1 — свои API-ключи для Claude/Codex/Junie, навык Search для агентов, фиксы VS 2026 (28.12). [JetBrains](https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/)
-- Marbles on Stream — пометка ИИ в Steam, ревью-бомба, стримеры уходят (27.12). [Dexerto](https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510/)
-- Россия: ИТ-ипотека — ни один из 19 регионов не готов субсидировать с 2027 (28.12). [Код Дурова](https://kod.ru/it-ipoteka-regiony-2027)
-- Sonic 1/2 и Mean Bean Machine — исходники от The Hidden Palace, ответ Юдзи Наки (27.12). [Kotaku](https://kotaku.com/yuji-naka-responds-to-alleged-sonic-the-hedgehog-source-code-leak-so-embarrassing-2001013938)
-- VRChat — рекорд онлайна в Steam, 89 979 (27.12). [PC Gamer](https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/)
-- Jak X: Combat Racing — бета порта OpenGOAL, без ИИ-кода (26.12). [PC Gamer](https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/)
-- Steamworks — по слухам, верификация через Sumsub за ~5 минут (28.12). [App2Top](https://app2top.ru/news/po-sluham-valve-uskorila-verifikatsiyu-razrabotchikov-v-steam-246921.html)
-- Doja Cat — обвинила Square Enix, оказалось фишингом (28.12). [Dexerto](https://www.dexerto.com/gaming/doja-cat-apologizes-after-wrongly-accusing-square-enix-of-scamming-her-3439593/)

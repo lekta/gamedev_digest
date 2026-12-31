@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2026-12-31" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 31.12.2026</title>
+<meta name="description" content="С подачи ИИ-сервиса у Game UI Database появился двойник: шесть лет работы Эдда Коутса скопировали под тем же названием. Google выводит на поле обязательную проверку разработчиков Android: старт в…">
+<meta property="og:title" content="GameDev Digest — 31.12.2026">
+<meta property="og:description" content="С подачи ИИ-сервиса у Game UI Database появился двойник: шесть лет работы Эдда Коутса скопировали под тем же названием. Google выводит на поле обязательную проверку разработчиков Android: старт в…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2026-12-31.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1664-80.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2026-12-31.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>С подачи ИИ-сервиса у Game UI Database появился двойник: шесть лет работы Эдда Коутса скопировали под тем же названием. Google выводит на поле обязательную проверку разработчиков Android: старт в январе, Россия в списке исключений не значится. Super Mario Bros. прошли за 56,8 секунды, и в составе исследователей играли Claude и Gemini.</p>
+<h3>Game UI Database (29.12): ИИ-копию справочника интерфейсов запустили под тем же именем</h3>
+<p><img alt="Game UI Database" src="https://cdn.mos.cms.futurecdn.net/3uWbSUCGqsw3zHsLTugTSC-1664-80.jpg" />
+Эдд Коутс, шесть лет собиравший базу скриншотов игровых интерфейсов, обвинил ИИ-платформу OpenGame в краже.
+<strong>Вывод.</strong> Открытые справочники для разработчиков становятся сырьём для ИИ-сервисов, и защитить их почти нечем, кроме огласки. Тем, кто собирает референсы UI, теперь стоит проверять, что игра на скриншоте вообще существует.
+<strong>Детали.</strong> По словам Коутса, сооснователь OpenGame Риши Прасад месяцами выкачивал базу и запустил свою под тем же именем: <a href="https://bsky.app/profile/eddcoates.bsky.social/post/3n5tbzinwlc2p#:~:text=Six%20years%20of%20work%20stolen%20from%20me">«Шесть лет работы украли у меня без моего согласия»</a>. Kotaku нашла в копии выдуманную игру Joker Hand Decision, «вдохновлённую» Balatro, со сгенерированными скриншотами. <a href="https://kotaku.com/vibe-coded-website-steals-6-years-of-work-from-beloved-game-ui-database-i-wont-lie-this-felt-like-a-knife-in-my-chest-2001014812">Kotaku</a>, <a href="https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/">PC Gamer</a></p>
+<h3>Россия: Google (30.12): с января — обязательная проверка разработчиков Android</h3>
+<p>В январе Google начинает глобальный запуск проверки: приложения незарегистрированных авторов будут ставиться только через особую процедуру.
+<strong>Вывод.</strong> Если сборка на Unity раздаётся APK-файлом вне Google Play, автору и пакету нужна регистрация. Иначе игроку придётся включать режим разработчика, ждать сутки и подтверждать установку биометрией или PIN-кодом.
+<strong>Детали.</strong> Сначала правила заработают в семи магазинах, в остальных — к марту, регистрироваться советуют до 1 марта. Аккаунт стоит $25, компаниям нужен номер D-U-N-S, его оформление занимает до 28 дней; приложения из Google Play почти все зарегистрированы автоматически. Исключения сделаны для стран под всеобъемлющими санкциями, про Россию Google отдельно ничего не сообщал; Минцифры ещё в сентябре предупреждало о рисках для российских приложений. <a href="https://kod.ru/ustanovka-apk-android-2027">Kod.ru</a></p>
+<h3>Super Mario Bros. (30.12): игру прошли за 56,8 секунды через выполнение кода, найденное с ИИ</h3>
+<p><img alt="Super Mario Bros." src="https://i0.wp.com/0fps.net/wp-content/uploads/2026/12/two-koopas.png?ssl=1" />
+Программист Микола Лысенко опубликовал разбор прохождения, в котором нажатия кнопок геймпада исполняются как код процессора.
+<strong>Вывод.</strong> Модели уже находят многошаговые цепочки эксплойтов в старом машинном коде. Переполнения буферов и «невозможные» состояния памяти в игре теперь будут искать быстрее, и не только спидраннеры.
+<strong>Детали.</strong> Когда Марио разбивает кирпичи в мире 1-2, переполняется очередь отрисовки, и после порчи памяти процессор переходит к семи инструкциям, набранным кнопками, а игра включает финал. Лысенко пишет, что <a href="https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/#:~:text=The%20research%20made%20heavy%20use%20of%20AI%20models">«исследование активно опиралось на ИИ-модели»</a> Gemini 4 Neon, Claude Opus 5.6 и Astra 6.3, а переход процессора к введённому коду придумал Claude. Прохождение длиной 3 416 кадров проверили в эмуляторах Mesen и FCEUX. Это TAS, с рекордами живых спидраннеров его не сравнивают. <a href="https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/">0fps</a></p>
+<hr />
+<ul>
+<li><strong>WoW: Forever (30.12): аддон Wuber тайно продвигал платных «водителей»</strong> — аддон для заказа платных телепортов у чернокнижников скачали больше миллиона раз. Игрок разобрал его код и нашёл приоритет в выдаче для тех, кто поддержал автора деньгами на Ko-fi. В версии 3.0 привилегии убрали. <a href="https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/">PC Gamer</a></li>
+<li><strong>Twitch (30.12): убрал «лутбоксовые» эмодзи с TotalBiscuit</strong> — редкие варианты эмодзи LUL с покойным Джоном Бейном выпадали случайно из сундука за подписки. Его вдова Дженна Бейн назвала их омерзительными и сказала, что их с ней не согласовали. Twitch извинился и удалил эмодзи. <a href="https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840">Kotaku</a></li>
+<li><strong>Россия: «Яндекс» (30.12): реклама в Telegram и YouTube закончилась</strong> — компания отключила размещение и монетизацию на заблокированных и ограниченных площадках. С 1 января такая реклама вне закона, юрлицам грозит штраф до 500 тыс. рублей. Продвигать игры и девлоги рекламой в этих каналах больше нельзя. <a href="https://www.cnews.ru/news/top/2026-12-31_yandeks_prekratil_monetizatsiyu">CNews</a></li>
+<li><strong>Даниэль Вавра (29.12): прототип RPG в одиночку с Claude</strong> — автор Kingdom Come, ушедший из Warhorse, за три недели собрал на Unreal прототип открытого мира с покупными ассетами и сам называет его ИИ-мусором. По его словам, Claude за 10 минут починил освещение леса, на которое в KCD2 ушли месяцы. <a href="https://www.dexerto.com/gaming/kingdom-come-director-is-making-an-ai-slop-rpg-all-by-himself-in-three-weeks-3439945/">Dexerto</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">С 1 января в ЕС в игру вступают новые правила господдержки игровых студий. 13 января стартовый свисток для Danganronpa 2×2, которую успели слить до релиза.</p>
+<p class="outro sign"><em>— Геннадий</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>
