@@ -4,6 +4,14 @@
 
 ---
 
+## 2027-01-01
+- Ведущий — Пётр Омонов: не вёл с 22.12, дольше всех.
+- Новых сборок Unity (последняя 6000.7.1f1 от 17.12, Unity 7 — всё ещё b2), постов .NET, Rider, VS, Cursor, Anthropic, OpenAI, Steamworks нет.
+- Блок «Россия» без картинки: у Hi-Tech Mail обложка неизвестного содержания, рисковать не стали.
+- Суини: заявление в X от 30.12, цитата по 80.lv; конвертация Blueprints в Verse уже была 24.11 — дали только как фон.
+- Отброшено: «Иннотех» (было 25.12), Queen's Domain без сиквелов (тема в ноябре и 20.12), Thick as Thieves в open source (код выложен 22–25.12), дата Skyblivion (нет подтверждения команды), иск Sony о пошлинах (финансы), «блокировка Steam с 01.01» (сатира «Панорамы»).
+- 3dnews.ru — 401, dsogaming — 403, статьи Eurogamer закрыты; VGC, Aftermath, Game Developer — праздничная пауза.
+
 ## 2026-12-31
 - Ведущий — Геннадий: не вёл с 21.12, дольше всех.
 - Новых сборок Unity (последние от 17.12), постов .NET, Rider, Anthropic, OpenAI, Steamworks нет; блог Unity — только маркетинг Unity Spark.
@@ -51,12 +59,3 @@
 - Новых сборок Unity (последние от 17.12), постов .NET, Rider, Cursor, Anthropic, OpenAI нет.
 - Отброшено: Roblox и Техас $75 млн (кулдаун Roblox), всплывающие «license revoked» в Asset Store (нет ответа сотрудника), Минцифры о суверенном ИИ (не геймдев).
 - gamesindustry.biz, Aftermath, Vertical Slice без новостей в окне; Eurogamer — 403, 3dnews.ru — 401.
-
-## 2026-12-25
-- Ведущий — Валера: не вёл с 16.12, дольше всех.
-- Два главных блока, оба без картинок: у App2Top и GitHub changelog обложки — генерируемые карточки.
-- Пост ТАСС не отрисовался — совет при ФСБ по пересказу App2Top.
-- Новых сборок Unity (последние от 17.12), постов .NET, Rider, Cursor, Anthropic и сотрудников на форуме нет.
-- Исследование ИИ-отзывов в Steam — строкой: статья на arXiv от августа, свежий только пересказ.
-- Отброшено: возвраты FTC по Fortnite (кулдаун Epic), Telegram −55% (было 24.12), OpenAI «Animating worlds» (продолжение GPT-Ada), сбои Википедии (не геймдев).
-- gamesindustry.biz, Game Developer, Vertical Slice без новостей в окне; 3dnews.ru — 401, Eurogamer и PC Gamer — только RSS.

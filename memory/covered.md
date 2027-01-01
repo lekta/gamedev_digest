@@ -6,6 +6,15 @@
 
 ---
 
+## 2027-01-01
+- Antopolis — пиратская копия оказалась хоррором, разработчик открещивается, Kotaku подозревает маркетинг (30.12). [Steam](https://steamcommunity.com/app/4910350/discussions/0/341875186465042543/)
+- Россия: патенты на ПО, нейросети и интерфейсы с 01.01, порог взносов IT 3,311 млн (01.01). [Hi-Tech Mail](https://hi-tech.mail.ru/articles/165186-izmeneniya-v-it-sfere-s-yanvarya/)
+- Тим Суини — «месяцы, а не годы» на адаптацию к ИИ (30.12). [80.lv](https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years)
+- Teamfight Tactics — Riot обещает наказывать за ИИ-ботов (01.01). [Dexerto](https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/)
+- Asmongold — джем на $100 тыс. «лучше Concord» 01–28.01 (30.12). [Dexerto](https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/)
+- Амир Сатват — прогноз 20 тыс. сокращений и 83 закрытия в 2027 (30.12). [App2Top](https://app2top.ru/news/v-2027-godu-pod-sokrashhenie-mogut-popast-eshhe-20-ty-syach-igrovy-h-spetsialistov-247077.html)
+- Калифорния AB 1043 — возрастной сигнал ОС для приложений с 01.01 (01.01). [Ashurst](https://www.ashurstperkinscoie.com/en/insights/new-state-rules-for-games-and-apps-take-effect-january-1/)
+
 ## 2026-12-31
 - Game UI Database — ИИ-копия от OpenGame (Риши Прасад) под тем же именем, Эдд Коутс обвиняет в краже (29.12). [Bluesky](https://bsky.app/profile/eddcoates.bsky.social/post/3n5tbzinwlc2p)
 - Россия: Google — обязательная проверка разработчиков Android с января, регистрация до 01.03, РФ не в исключениях (30.12). [Kod.ru](https://kod.ru/ustanovka-apk-android-2027)
@@ -22,11 +31,3 @@
 - Steam — больше 35 тыс. релизов за 2026, колонка PC Gamer против жёсткого отбора (29.12). [PC Gamer](https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/)
 - Geometry Dash — рекорд EmpanadR на Death Corridor с паузами, спор о читерстве (29.12). [Dexerto](https://www.dexerto.com/gaming/geometry-dash-fans-debate-if-pausing-is-cheating-after-near-impossible-levels-record-run-3440029/)
 - Россия: «Игропром» — экс-директор Куценко: расходы платили из своего кармана, совет отказаться от гранта ПФКИ (29.12). [App2Top](https://app2top.ru/news/by-vshij-kommercheskij-direktor-igroproma-my-oplachivali-chast-rashodov-na-vy-stavku-iz-svoego-karmana-247039.html)
-
-## 2026-12-29
-- Tabletop Simulator — Berserk Games: ИИ-ассистент в коде из-за ухода систем Unity, ИИ-арт отрицает (24.12). [Berserk Games](https://tabletopsimulator.com/ai-statement)
-- Россия: 4A Games (Metro) — в реестре нежелательных организаций, решение ГП от 17.12 (29.12). [Код Дурова](https://kod.ru/metro-4a-games-nezhelatelnaya)
-- Gesundheit! — Matt Hammill: страница в Steam от Revolutionary Concepts без лицензии (22.12). [Kotaku](https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201)
-- Crab Game — рекорд онлайна 84 тыс. после раскрытия Megabonk (25.12). [GGRecon](https://www.ggrecon.com/articles/crab-game-steam-record-christmas/)
-- New World — Amazon закрыла фанатский сервер Project Azoth, команда делает Project Ashlight (22.12). [Gamemeca](https://www.gamemeca.com/en/view.php?gid=1786296)
-- Россия: Spotify — массовые отмены Premium у россиян (29.12). [Код Дурова](https://kod.ru/spotify-otmena-premium)
