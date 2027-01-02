@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<!-- Сгенерировано scripts/build_feed.py из scripts/page.template.html — руками не править -->
+<html lang="ru" data-date="2027-01-02" data-root="../" data-home="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Digest — 02.01.2027</title>
+<meta name="description" content="Battlestate Games предъявила фанатам SPT новое требование, и офлайн-версия Escape from Tarkov закрывается 14 января. Новогодний концерт bbno$ в VRChat собрал больше 200 тысяч человек и проходит как…">
+<meta property="og:title" content="GameDev Digest — 02.01.2027">
+<meta property="og:description" content="Battlestate Games предъявила фанатам SPT новое требование, и офлайн-версия Escape from Tarkov закрывается 14 января. Новогодний концерт bbno$ в VRChat собрал больше 200 тысяч человек и проходит как…">
+<meta property="og:url" content="https://lekta.github.io/gamedev_digest/digests/2027-01-02.html">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg">
+<link rel="canonical" href="https://lekta.github.io/gamedev_digest/digests/2027-01-02.html">
+<link rel="icon" type="image/png" href="../res/favicon.png">
+<link rel="alternate" type="application/rss+xml" title="GameDev Digest" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"></noscript>
+<link rel="stylesheet" href="../site.css?v=d2048749">
+<script>
+// До отрисовки: на главной с #ГГГГ-ММ-ДД чужой даты прячем запечённый выпуск (класс arch),
+// чтобы не мигал не тот текст; с #датой самой главной — просто убираем хеш.
+(function () {
+  var d = document.documentElement, h = location.hash.slice(1);
+  if (d.dataset.home !== "1" || !/^\d{4}-\d{2}-\d{2}$/.test(h)) return;
+  if (h === d.dataset.date) history.replaceState(null, "", location.pathname + location.search);
+  else d.className += " arch";
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d74d8d284334461699e827bfc667146e"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="home" id="home" href="../" title="К последнему выпуску">
+      <img src="../res/favicon.png" alt="">
+      <h1>GameDev Digest</h1>
+    </a>
+  </header>
+  <nav id="issues"></nav>
+  <div id="status"></div>
+  <article id="digest">
+<p>Battlestate Games предъявила фанатам SPT новое требование, и офлайн-версия Escape from Tarkov закрывается 14 января. Новогодний концерт bbno$ в VRChat собрал больше 200 тысяч человек и проходит как рекорд платформы, серверы не выдержали. Тосихиро Нагоси дал показания о закрытии своей студии: деньги NetEase кончились раньше, чем игра была готова.</p>
+<h3>SPT (сегодня): Battlestate Games добила офлайн-версию Escape from Tarkov</h3>
+<p><img alt="Escape from Tarkov" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg" />
+Фанатский проект SPT, офлайновый Tarkov с ботами и квестами, закрывается после требования Battlestate Games прекратить работу.
+<strong>Вывод.</strong> Tarkov сделан на Unity, и вокруг SPT годами жила экосистема модов на C#. Второе письмо за полгода напоминает авторам модов: проект, который правообладатель терпит, живёт только на его условиях.
+<strong>Детали.</strong> Команда пишет: <a href="https://sp-mod.com/#:~:text=Battlestate%20Games%20has%20sent%20us%20a%20cease%20and%20desist">«Battlestate Games прислала нам требование прекратить работу, и из-за этого мы закрываем проект»</a>. Каталог модов The Forge и сайты закроются 14 января, обновлений больше не будет; по данным DTF, уже установленные версии продолжат работать. В августе 2026 года после претензии к товарному знаку проект уже отказался от названия Single Player Tarkov. <a href="https://sp-mod.com/">SPT</a>, <a href="https://dtf.ru/games/5512495-zakrytie-fanatskogo-proekta-spt-dlya-escape-from-tarkov">DTF</a></p>
+<h3>VRChat (01.01): концерт bbno$ поставил рекорд онлайна и уронил серверы</h3>
+<p><img alt="VRChat" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg" />
+Новогодний концерт рэпера bbno$ с VTuber Ironmouse поднял онлайн VRChat выше 200 тысяч человек против прежнего рекорда в 158 тысяч.
+<strong>Вывод.</strong> VRChat работает на Unity, и миры с аватарами игроки собирают в нём же. Одно событие превысило прошлый пик на четверть, так что запас серверов под живое событие стоит считать не по прошлым рекордам.
+<strong>Детали.</strong> Концерт начался 31 декабря в 23:40 по Нью-Йорку, сбои пошли сразу после полуночи, в 1:04 VRChat объявил их устранёнными. Глава по работе с сообществом Tupper признал: <a href="https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/#:~:text=nobody%20on%20the%20team%20guessed%20that%20high">«никто в команде не ожидал такой цифры»</a>. 1 января VRChat повторил 40-минутную раздачу бесплатного предмета с концерта и анонсировал повтор шоу на Twitch. <a href="https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/">Dexerto</a></p>
+<hr />
+<ul>
+<li><strong>Тосихиро Нагоси (01.01): впервые высказался о закрытии своей студии</strong> — Nagoshi Studio при поддержке NetEase закрылась, не выпустив Gang of Dragon; по данным Bloomberg, NetEase остановила финансирование, когда на завершение понадобилось ещё ¥7 млрд. Нагоси говорит, что держится и хотел довести игру до конца, дальше будет работать как фрилансер. <a href="https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/">VGC</a></li>
+<li><strong>Codegen Lens (01.01): C#, C++ от IL2CPP и ассемблер в одном окне</strong> — бесплатное расширение редактора показывает исходник, сгенерированный IL2CPP код и машинные инструкции готовой сборки с подсветкой соответствующих строк, включая инлайн-функции и специализации дженериков. Поддерживает Android ARM64 и Windows x86-64, проверено на Unity от 2020.3 до 6.7, лицензия MIT. <a href="https://discussions.unity.com/t/codegen-lens-il2cpp-code-and-native-assembly-inspector-for-unity/1745293">Unity Discussions</a></li>
+<li><strong>Россия (01.01): новый список обязательной предустановки, на очереди — подпись кода</strong> — с 1 января на смартфонах обязательны 18 программ, включая RuStore, а «Алиса AI» заменила «Марусю». С 1 марта Минцифры получает функции национального удостоверяющего центра и начнёт выдавать разработчикам сертификаты подписи кода: их поддержат российские ОС и RuStore, за рубежом они работать не будут. <a href="https://kod.ru/new-laws-2027">Kod.ru</a></li>
+<li><strong>Skyblivion (01.01): у фанатского ремейка Oblivion появилась дата выхода</strong> — по данным Dexerto, бесплатный ремейк на движке Skyrim выйдет на ПК 20 марта; понадобятся копии обеих игр. Проект больше 50 добровольцев делают с 2012 года, с 2016-го — как полноценный ремейк. <a href="https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/">Dexerto</a></li>
+</ul>
+<hr class="outro" />
+<p class="outro">На 13 января назначен выход Danganronpa 2×2, которую слили до релиза. 14 января на свободу в Steam выходит Draw a Lie, которую авторы заранее прятали от ИИ-клонов в Roblox.</p>
+<p class="outro sign"><em>— Валера</em></p>
+</article>
+  <footer>
+    <span>© <span id="year">2026</span> GameDev Digest — Lekta</span>
+    <button id="aboutBtn" type="button">О проекте</button>
+    <a class="rss" href="../feed.xml">RSS</a>
+    <button id="topBtn" type="button" title="Вернуться к списку выпусков">↑ К выпускам</button>
+  </footer>
+  <dialog id="about">
+    <button class="close" type="button" aria-label="Закрыть">✕</button>
+    <h2>О проекте</h2>
+    <p><strong>GameDev Digest</strong> — ежедневная сводка новостей геймдева для Unity/C#-разработчика. Коротко, по делу, на русском.</p>
+    <p><strong>Темы:</strong> Unity (релизы, DOTS/ECS, поведение на новом железе, политика компании), C#/.NET, инженерные кейсы студий и постмортемы, заметные события в играх и сообществах, AI-инструменты в разработке.</p>
+    <p><strong>Источники:</strong> официальные блоги и патчноуты, посты разработчиков, релизы на GitHub, отраслевая пресса, SteamDB и сообщества. Приоритет — первоисточники, а не пересказы.</p>
+    <p><strong>Как собирается:</strong> у каждой новости проверяется дата события (не старая ли волна подана как свежая) и правдоподобие фактов; к главным новостям — вывод «что это значит для разработчика»; повторы отсекаются трёхдневным кулдауном. Выпуск собирает автоматика (Claude + GitHub Actions) каждое утро.</p>
+    <p>Место, на котором вы остановились, и прочитанные выпуски запоминаются только в этом браузере — на сервер это не уходит.</p>
+    <p>Архив и устройство проекта — <a href="https://github.com/lekta/gamedev_digest">в репозитории</a>. Подписка — <a href="../feed.xml">RSS</a>.</p>
+  </dialog>
+</div>
+<script src="../site.js?v=d2048749"></script>
+</body>
+</html>

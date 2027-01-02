@@ -6,6 +6,14 @@
 
 ---
 
+## 2027-01-02
+- SPT (Escape from Tarkov) — второе требование Battlestate, The Forge и сайты закрываются 14.01 (02.01). [SPT](https://sp-mod.com/)
+- VRChat — концерт bbno$ с Ironmouse, онлайн выше 200 тыс. (рекорд 158 тыс.), падение серверов (01.01). [Dexerto](https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/)
+- Codegen Lens — инспектор C#/IL2CPP C++/ассемблера для Unity, MIT (01.01). [Unity Discussions](https://discussions.unity.com/t/codegen-lens-il2cpp-code-and-native-assembly-inspector-for-unity/1745293)
+- Россия: сертификаты подписи кода от Минцифры с 01.03, RuStore и «Алиса AI» в предустановке (01.01). [Kod.ru](https://kod.ru/new-laws-2027)
+- Skyblivion — дата выхода 20.03.2027, бесплатно на ПК, нужны Skyrim и Oblivion (01.01). [Dexerto](https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/)
+- Тосихиро Нагоси — о закрытии Nagoshi Studio и Gang of Dragon, уходит во фриланс (01.01). [VGC](https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/)
+
 ## 2027-01-01
 - Antopolis — пиратская копия оказалась хоррором, разработчик открещивается, Kotaku подозревает маркетинг (30.12). [Steam](https://steamcommunity.com/app/4910350/discussions/0/341875186465042543/)
 - Россия: патенты на ПО, нейросети и интерфейсы с 01.01, порог взносов IT 3,311 млн (01.01). [Hi-Tech Mail](https://hi-tech.mail.ru/articles/165186-izmeneniya-v-it-sfere-s-yanvarya/)
@@ -23,11 +31,3 @@
 - Twitch — удалил «лутбоксовые» эмодзи LUL с TotalBiscuit после жалобы Дженны Бейн (30.12). [Kotaku](https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840)
 - Россия: «Яндекс» — конец рекламы в Telegram и YouTube, штрафы с 01.01 (30.12). [CNews](https://www.cnews.ru/news/top/2026-12-31_yandeks_prekratil_monetizatsiyu)
 - Даниэль Вавра — прототип RPG в одиночку на Unreal с Claude (29.12). [Dexerto](https://www.dexerto.com/gaming/kingdom-come-director-is-making-an-ai-slop-rpg-all-by-himself-in-three-weeks-3439945/)
-
-## 2026-12-30
-- Dolphin — в обновление 2612 влили исправление от Claude вопреки запрету ИИ-кода, правила пересматривают (29.12). [Kotaku](https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491)
-- Россия: «Акелла» — Postal III, «Корсары», «Трудно быть богом» сняты с продажи в Steam по запросу издателя (29.12). [DTF](https://dtf.ru/gameindustry/5505621-igry-izdatelstva-akella-snyaty-s-prodazhi-v-steam)
-- Draw a Lie — Bluespy Studios выпустила версию в Roblox до Steam (14.01) против ИИ-клонов (27.12). [Dexerto](https://www.dexerto.com/gaming/indie-dev-fights-ai-clones-by-putting-game-on-roblox-before-steam-3439616/)
-- Steam — больше 35 тыс. релизов за 2026, колонка PC Gamer против жёсткого отбора (29.12). [PC Gamer](https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/)
-- Geometry Dash — рекорд EmpanadR на Death Corridor с паузами, спор о читерстве (29.12). [Dexerto](https://www.dexerto.com/gaming/geometry-dash-fans-debate-if-pausing-is-cheating-after-near-impossible-levels-record-run-3440029/)
-- Россия: «Игропром» — экс-директор Куценко: расходы платили из своего кармана, совет отказаться от гранта ПФКИ (29.12). [App2Top](https://app2top.ru/news/by-vshij-kommercheskij-direktor-igroproma-my-oplachivali-chast-rashodov-na-vy-stavku-iz-svoego-karmana-247039.html)
